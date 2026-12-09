@@ -1,0 +1,725 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemap.org/schemas/sitemap/0.9"
+         xmlns:xhtml="http://www.w3.org/1999/xhtml"
+         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/home/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/home/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/home/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/home/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/"/>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/spazio-lavoro-astrot.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stacking.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-strumenti-ai.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stretching.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-colore-canali.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-effetti.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-maschere.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-scripting.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-automazione.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/it/funzionalita/index.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/funzionalita/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/funzionalita/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/funzionalita/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/funzionalita/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/funzionalita/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/funzionalita/index.html"/>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stacking.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-strumenti-ai.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stretching.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-colore-canali.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-effetti.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-maschere.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-scripting.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-automazione.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/it/download/index.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/download/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/download/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/download/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/download/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/download/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/download/index.html"/>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/it/documentazione/index.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/index.html"/>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/spazio-lavoro-astrot.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stacking.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stretching.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/it/documentazione/primi-passi.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/primi-passi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/primi-passi.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/primi-passi.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/primi-passi.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/primi-passi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/primi-passi.html"/>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/it/documentazione/stacking.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/stacking.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/stacking.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/stacking.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/stacking.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/stacking.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/stacking.html"/>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/it/documentazione/stretch.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/stretch.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/stretch.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/stretch.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/stretch.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/stretch.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/stretch.html"/>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/en/home/index.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/home/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/home/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/home/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/home/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/"/>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/spazio-lavoro-astrot.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stacking.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-strumenti-ai.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stretching.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-colore-canali.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-effetti.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-maschere.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-scripting.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-automazione.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/en/funzionalita/index.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/funzionalita/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/funzionalita/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/funzionalita/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/funzionalita/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/funzionalita/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/funzionalita/index.html"/>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stacking.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-strumenti-ai.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stretching.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-colore-canali.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-effetti.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-maschere.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-scripting.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-automazione.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/en/download/index.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/download/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/download/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/download/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/download/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/download/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/download/index.html"/>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/en/documentazione/index.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/index.html"/>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/spazio-lavoro-astrot.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stacking.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stretching.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/en/documentazione/primi-passi.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/primi-passi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/primi-passi.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/primi-passi.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/primi-passi.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/primi-passi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/primi-passi.html"/>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/en/documentazione/stacking.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/stacking.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/stacking.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/stacking.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/stacking.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/stacking.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/stacking.html"/>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/en/documentazione/stretch.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/stretch.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/stretch.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/stretch.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/stretch.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/stretch.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/stretch.html"/>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/es/home/index.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/home/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/home/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/home/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/home/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/"/>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/spazio-lavoro-astrot.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stacking.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-strumenti-ai.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stretching.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-colore-canali.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-effetti.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-maschere.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-scripting.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-automazione.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/es/funzionalita/index.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/funzionalita/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/funzionalita/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/funzionalita/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/funzionalita/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/funzionalita/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/funzionalita/index.html"/>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stacking.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-strumenti-ai.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stretching.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-colore-canali.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-effetti.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-maschere.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-scripting.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-automazione.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/es/download/index.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/download/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/download/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/download/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/download/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/download/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/download/index.html"/>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/es/documentazione/index.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/index.html"/>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/spazio-lavoro-astrot.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stacking.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stretching.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/es/documentazione/primi-passi.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/primi-passi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/primi-passi.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/primi-passi.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/primi-passi.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/primi-passi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/primi-passi.html"/>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/es/documentazione/stacking.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/stacking.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/stacking.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/stacking.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/stacking.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/stacking.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/stacking.html"/>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/es/documentazione/stretch.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/stretch.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/stretch.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/stretch.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/stretch.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/stretch.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/stretch.html"/>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/fr/home/index.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/home/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/home/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/home/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/home/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/"/>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/spazio-lavoro-astrot.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stacking.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-strumenti-ai.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stretching.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-colore-canali.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-effetti.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-maschere.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-scripting.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-automazione.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/fr/funzionalita/index.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/funzionalita/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/funzionalita/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/funzionalita/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/funzionalita/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/funzionalita/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/funzionalita/index.html"/>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stacking.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-strumenti-ai.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stretching.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-colore-canali.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-effetti.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-maschere.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-scripting.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-automazione.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/fr/download/index.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/download/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/download/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/download/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/download/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/download/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/download/index.html"/>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/fr/documentazione/index.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/index.html"/>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/spazio-lavoro-astrot.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stacking.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stretching.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/fr/documentazione/primi-passi.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/primi-passi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/primi-passi.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/primi-passi.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/primi-passi.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/primi-passi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/primi-passi.html"/>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/fr/documentazione/stacking.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/stacking.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/stacking.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/stacking.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/stacking.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/stacking.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/stacking.html"/>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/fr/documentazione/stretch.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/stretch.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/stretch.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/stretch.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/stretch.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/stretch.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/stretch.html"/>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/de/home/index.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/home/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/home/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/home/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/home/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/"/>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/spazio-lavoro-astrot.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stacking.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-strumenti-ai.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stretching.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-colore-canali.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-effetti.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-maschere.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-scripting.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-automazione.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/de/funzionalita/index.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/funzionalita/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/funzionalita/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/funzionalita/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/funzionalita/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/funzionalita/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/funzionalita/index.html"/>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stacking.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-strumenti-ai.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stretching.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-colore-canali.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-effetti.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-maschere.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-scripting.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-automazione.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/de/download/index.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/download/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/download/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/download/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/download/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/download/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/download/index.html"/>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/de/documentazione/index.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/index.html"/>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/spazio-lavoro-astrot.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stacking.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ft2801.github.io/AstroT-website/assets/img/area-stretching.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/de/documentazione/primi-passi.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/primi-passi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/primi-passi.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/primi-passi.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/primi-passi.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/primi-passi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/primi-passi.html"/>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/de/documentazione/stacking.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/stacking.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/stacking.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/stacking.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/stacking.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/stacking.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/stacking.html"/>
+  </url>
+  <url>
+    <loc>https://ft2801.github.io/AstroT-website/de/documentazione/stretch.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/stretch.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/stretch.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/stretch.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/stretch.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/stretch.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/stretch.html"/>
+  </url>
+</urlset>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AstroT · De los fotogramas a la imagen apilada</title>
+<meta name="description" content="Una sola toma es ruidosa: la señal útil es poca y el ruido la cubre. El apilado alinea muchas tomas y las combina en una sola imagen, con más señal y menos…">
+<meta name="author" content="Fabio Tempera">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#0d0d0d">
+<meta name="color-scheme" content="dark">
+<meta name="format-detection" content="telephone=no">
+<meta name="application-name" content="AstroT">
+<meta name="apple-mobile-web-app-title" content="AstroT">
+<link rel="canonical" href="https://ft2801.github.io/AstroT-website/es/documentazione/stacking.html">
+<link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/stacking.html">
+<link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/stacking.html">
+<link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/stacking.html">
+<link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/stacking.html">
+<link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/stacking.html">
+<link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/stacking.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AstroT">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://ft2801.github.io/AstroT-website/es/documentazione/stacking.html">
+<meta property="og:title" content="AstroT · De los fotogramas a la imagen apilada">
+<meta property="og:description" content="Una sola toma es ruidosa: la señal útil es poca y el ruido la cubre. El apilado alinea muchas tomas y las combina en una sola imagen, con más señal y menos…">
+<meta property="og:image" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta property="og:image:secure_url" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AstroT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AstroT · De los fotogramas a la imagen apilada">
+<meta name="twitter:description" content="Una sola toma es ruidosa: la señal útil es poca y el ruido la cubre. El apilado alinea muchas tomas y las combina en una sola imagen, con más señal y menos…">
+<meta name="twitter:image" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta name="twitter:image:alt" content="AstroT">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../../favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<link rel="manifest" href="../../site.webmanifest">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://ft2801.github.io/AstroT-website/#website","url":"https://ft2801.github.io/AstroT-website/","name":"AstroT","inLanguage":"es","publisher":{"@id":"https://ft2801.github.io/AstroT-website/#person"}},{"@type":"WebPage","@id":"https://ft2801.github.io/AstroT-website/es/documentazione/stacking.html#webpage","url":"https://ft2801.github.io/AstroT-website/es/documentazione/stacking.html","name":"AstroT · De los fotogramas a la imagen apilada","description":"Una sola toma es ruidosa: la señal útil es poca y el ruido la cubre. El apilado alinea muchas tomas y las combina en una sola imagen, con más señal y menos…","inLanguage":"es","isPartOf":{"@id":"https://ft2801.github.io/AstroT-website/#website"}}]}</script>
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preload" href="../../assets/fonts/space-grotesk-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="../../assets/fonts/space-grotesk-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/basecoat.min.css">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<script src="../../assets/js/lenis.min.js" defer></script>
+<script src="../../assets/js/main.js" defer></script>
+</head>
+<body class="page-guida stacking">
+<div class="preloader" id="preloader" role="status">
+  <span class="visually-hidden">Caricamento</span>
+  <span class="spinner" aria-hidden="true"></span>
+</div>
+<header class="site-header">
+  <nav class="navbar" aria-label="Navegación">
+    <div class="wrap navbar__inner">
+      <a class="brand" href="../home/index.html">Astro<span class="brand__accent">T</span></a>
+      <ul class="navlinks"><li><a href="../home/index.html">Inicio</a></li><li><a href="../funzionalita/index.html">Funciones</a></li><li><a href="index.html" aria-current="page">Documentación</a></li></ul>
+      <div class="nav-actions">
+        <div class="lang" data-language>
+          <button class="lang__toggle" type="button" aria-expanded="false" aria-controls="lang-menu" aria-label="Idioma actual: español">
+            <span aria-hidden="true">ES</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <ul class="lang__menu" id="lang-menu"><li><a href="../../it/documentazione/stacking.html" lang="it" hreflang="it"><span>Italiano</span><span class="lang__code" aria-hidden="true">IT</span></a></li><li><a href="../../en/documentazione/stacking.html" lang="en" hreflang="en"><span>English</span><span class="lang__code" aria-hidden="true">EN</span></a></li><li><a href="stacking.html" lang="es" hreflang="es" aria-current="true"><span>Español</span><span class="lang__code" aria-hidden="true">ES</span></a></li><li><a href="../../fr/documentazione/stacking.html" lang="fr" hreflang="fr"><span>Français</span><span class="lang__code" aria-hidden="true">FR</span></a></li><li><a href="../../de/documentazione/stacking.html" lang="de" hreflang="de"><span>Deutsch</span><span class="lang__code" aria-hidden="true">DE</span></a></li></ul>
+        </div>
+        <a class="btn btn--primary nav-download" href="../download/index.html">Descarga</a>
+        <button class="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false"
+          aria-label="Abrir menú" data-label-open="Abrir menú" data-label-close="Cerrar menú">
+          <svg class="icon menu-toggle__open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h16"/><path d="M4 6h16"/><path d="M4 18h16"/></svg>
+          <svg class="icon menu-toggle__close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+</header>
+<div class="menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menú de navegación">
+  <nav class="menu__nav" aria-label="Páginas del sitio"><a class="menu__link" href="../home/index.html">Inicio</a><a class="menu__link" href="../funzionalita/index.html">Funciones</a><a class="menu__link" href="index.html" aria-current="page">Documentación</a></nav>
+</div>
+<main class="page" id="contenuto">
+  <div class="wrap">
+    <header class="page-head">
+      <p class="eyebrow">AstroT / Documentación / De los fotogramas a la imagen apilada</p>
+      <h1>De los fotogramas a la imagen apilada</h1>
+      <p class="lead">Una sola toma es ruidosa: la señal útil es poca y el ruido la cubre. El apilado alinea muchas tomas y las combina en una sola imagen, con más señal y menos ruido. Esta guía recorre el flujo completo en AstroT, desde la conversión de los archivos RAW hasta la imagen apilada, con los menús, las ventanas y los valores predeterminados de la aplicación.</p>
+      <a class="back-link" href="index.html">← Volver a la Documentación</a>
+    </header>
+    <div class="guide">
+      <nav class="guide__index" aria-label="Índice de la guía">
+        <h2>En esta guía</h2>
+        <ol><li><a href="#prima">Antes de empezar</a></li><li><a href="#convert">Convertir los archivos RAW a FITS</a></li><li><a href="#calibrazione">Calibrar los fotogramas</a></li><li><a href="#registrazione">Registrar: alinear las estrellas</a></li><li><a href="#impilare">Apilar</a></li><li><a href="#altre">Otras opciones del menú Apilado</a></li></ol>
+      </nav>
+      <article class="guide__content">
+      <section class="guide__section" id="prima">
+        <h2>Antes de empezar</h2>
+<p>Guarda las tomas en una carpeta dedicada a la sesión. Si puedes, guarda también los darks, los flats y los bias en carpetas separadas: facilitan la calibración. Los pasos siguen este orden; cada uno produce archivos que usa el siguiente.</p>
+<ul class="list"><li>Convierte los RAW a FITS, solo si la cámara guarda en RAW (CR2, NEF, ARW, DNG y similares).</li><li>Calibra los light con dark, flat y bias.</li><li>Registra los fotogramas calibrados para alinear sus estrellas.</li><li>Apila los fotogramas registrados.</li></ul>
+      </section>
+      <section class="guide__section" id="convert">
+        <h2>Convertir los archivos RAW a FITS</h2>
+<p>Si la cámara guarda en RAW, convierte primero los archivos. Abre <strong>Apilado &gt; Convertir RAW a FITS...</strong> La ventana se llama <strong>Convertir archivos RAW a FITS</strong>.</p>
+<ul class="list"><li><strong>Añadir Archivos...</strong> carga los archivos. <strong>Eliminar</strong> quita los seleccionados y <strong>Borrar Todo</strong> vacía la lista. Con Mayús seleccionas un rango de filas; con Cmd o Ctrl las añades una a una.</li><li><strong>Directorio Salida</strong>: si queda vacío, la ventana usa la misma carpeta de los archivos originales («Igual que archivos de entrada»). <strong>Examinar...</strong> elige otra carpeta.</li><li><strong>Formato Salida</strong>: FITS (predeterminado), XISF o TIFF.</li><li><strong>Profundidad de bits</strong>: 16 bits o 32 bits float. El predeterminado es 32 bits float.</li><li><strong>Aplicar debayerizado (cámaras color)</strong>: activado por defecto. Déjalo activado con una cámara en color; desactívalo con una monocroma.</li></ul>
+<p>Pulsa <strong>Convertir</strong>.</p>
+<aside class="note" aria-label="Nota"><div class="note__title"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><strong>Nota</strong></div><p>Elige 32 bits float para conservar toda la precisión en los pasos siguientes.</p></aside>
+      </section>
+      <section class="guide__section" id="calibrazione">
+        <h2>Calibrar los fotogramas</h2>
+<p>La calibración quita de los light los defectos del sensor y de la óptica: el ruido térmico (dark), el polvo y el vignetting (flat) y el ruido de lectura (bias). Abre <strong>Apilado &gt; Preprocesado (Calibración)...</strong> La ventana se llama <strong>Calibración de Imagen</strong>.</p>
+<h3>Masters de calibración</h3>
+<p>Un master es un fotograma de referencia obtenido combinando varios fotogramas del mismo tipo. Para cada tipo (Bias, Dark, Flat) la ventana tiene un campo: el botón <strong>...</strong> elige un master ya existente, mientras que <strong>Crear</strong> construye uno apilando los fotogramas que selecciones, con rechazo 3 3.</p>
+<ul class="list"><li><strong>Dark para Flat</strong> (opcional): un dark con la misma exposición que los flats. Si lo indicas, los flats se calibran antes con este dark.</li></ul>
+<h3>Opciones de calibración</h3>
+<ul class="list"><li><strong>Usar calibración Bias</strong>, <strong>Usar calibración Dark</strong>, <strong>Usar calibración Flat</strong>: activadas por defecto. Desactívalas solo si no tienes el master correspondiente.</li><li><strong>Optimizar escalado dark</strong>: ajusta la escala del dark a las tomas. Desactivado por defecto.</li><li><strong>Corrección cosmética</strong>: activada por defecto. Corrige los píxeles calientes y fríos con el master dark. Sigma caliente empieza en 3.0. Sigma frío empieza en 0.0, que desactiva la detección de píxeles fríos.</li><li><strong>Debayer</strong>: desactivado por defecto en esta ventana. Con una cámara en color, actívalo y elige el patrón del sensor (RGGB, BGGR, GBRG, GRBG o X-Trans 1-4) y el algoritmo (Bilinear, VNG o Super Pixel).</li><li><strong>Ecualizar CFA</strong>: equilibra los canales del sensor en color.</li><li><strong>Corregir banding</strong> corrige las bandas horizontales del sensor. <strong>Corregir líneas malas</strong> corrige las filas defectuosas. <strong>Corregir X-Trans</strong> corrige los píxeles de autoenfoque de los sensores X-Trans de Fuji.</li><li><strong>Valor Bias</strong> y <strong>Pedestal</strong>: déjalos en 0 si usas un master bias real. El valor bias es un desplazamiento sintético en ADU; el pedestal es un valor que se suma después de restar el dark.</li></ul>
+<h3>Light que calibrar</h3>
+<p>Añade los light con <strong>Añadir Archivos...</strong>, o usa los fotogramas de una carpeta. El prefijo predeterminado es <strong>pp_</strong>. Los fotogramas calibrados van a la carpeta <strong>astrot_process</strong> dentro de la carpeta de los light, salvo que indiques otra carpeta de salida.</p>
+<p>Pulsa <strong>Iniciar Calibración</strong>. Cada light calibrado se guarda con pp_ delante del nombre original.</p>
+      </section>
+      <section class="guide__section" id="registrazione">
+        <h2>Registrar: alinear las estrellas</h2>
+<p>Durante la sesión la montura se desplaza y el campo gira. El registro alinea las estrellas de cada fotograma con un fotograma de referencia, así el apilado no difumina las estrellas. Abre <strong>Apilado &gt; Registro (Alineación Estelar)...</strong> La ventana se llama <strong>Registro de Imagen</strong>.</p>
+<ol class="steps"><li><strong>Carga los fotogramas</strong><p>pulsa <strong>Cargar Imágenes...</strong> y elige los fotogramas calibrados, los que tienen el prefijo pp_.</p></li><li><strong>Elige la referencia</strong><p>selecciona una fila de la tabla y pulsa <strong>Fijar Referencia</strong>. La etiqueta Referencia indica el número del fotograma elegido. <strong>Auto</strong> elige el fotograma con más estrellas de la última ejecución; si no hay una ejecución anterior, elige el primero. Una buena referencia es un fotograma nítido, con muchas estrellas y sin nubes.</p></li><li><strong>Ajusta los parámetros</strong><p><strong>Sigma de detección</strong> (predeterminado 4.0) es el umbral de detección de estrellas, en sigmas sobre el fondo: valores más bajos encuentran más estrellas, también las débiles. <strong>Mín Estrellas</strong> (predeterminado 20) y <strong>Máx Estrellas</strong> (predeterminado 500) fijan cuántas estrellas se usan. <strong>Permitir Rotación</strong> está activada por defecto y corrige también la rotación del campo; desactívala solo si la montura no rota. <strong>Alta Precisión (subpixel)</strong> está activada por defecto y usa una interpolación Lanczos4, más precisa que la lineal.</p></li><li><strong>Inicia</strong><p>pulsa <strong>Iniciar Registro</strong>. El resultado son los fotogramas con el prefijo <strong>r_</strong>, en la carpeta astrot_process.</p></li></ol>
+<p>La tabla muestra, para cada fotograma, el desplazamiento y el número de estrellas encontradas. Un fotograma en el que no se detecta ninguna estrella no se ha alineado: revísalo antes de apilar o exclúyelo.</p>
+      </section>
+      <section class="guide__section" id="impilare">
+        <h2>Apilar</h2>
+<p>Abre <strong>Apilado &gt; Apilando...</strong>. La ventana se llama <strong>Apilado de Imagen</strong> y usa la pestaña <strong>Imágenes</strong>. Las otras dos pestañas, <strong>Análisis</strong> y <strong>Cometa</strong>, sirven para el análisis y para los cometas.</p>
+<h3>Secuencia y filtro</h3>
+<ul class="list"><li><strong>Cargar Carpeta...</strong> carga los fotogramas de la carpeta. <strong>Seleccionar Todo</strong> y <strong>Deseleccionar Todo</strong> incluyen o excluyen todos los fotogramas. Un fotograma deseleccionado no entra en el apilado.</li><li><strong>Filtro</strong> decide qué fotogramas usar: Todas las imágenes (predeterminado), Seleccionado, o los mejores según el criterio elegido (Mejor FWHM, Mejor FWHM Ponderado, Mejor Redondez, Mejor Fondo, Mejor Conteo de Estrellas, Mejor Calidad).</li></ul>
+<h3>Filtros de calidad</h3>
+<p>Activa <strong>Descartar fotogramas fuera de límites</strong> para quitar los peores. Puedes fijar un FWHM máximo, una redondez mínima, un fondo máximo y un número mínimo de estrellas. El valor 0 deja desactivado ese límite.</p>
+<h3>Parámetros de apilado</h3>
+<ul class="list"><li><strong>Método</strong>: elige <strong>Media</strong> para usar el rechazo. El método predeterminado de la ventana es <strong>Suma</strong>, no Media.</li><li><strong>Rechazo</strong> (activo solo con Método = Media): elige <strong>Sigma-Mediana</strong>. Al abrir la ventana muestra <strong>Sigma winsorizado</strong>, el valor predeterminado de la aplicación. El centro del rechazo es la mediana en lugar de la media. <strong>Sigma Bajo</strong> y <strong>Sigma Alto</strong> empiezan en 3.00: bájalos para rechazar más, súbelos para rechazar menos.</li><li><strong>Normalización</strong>: predeterminada <strong>Aditivo + Escalado</strong>. Lleva los fotogramas al mismo nivel de brillo antes de combinarlos. Solo está disponible con Media o Mediana, no con Suma.</li><li><strong>Ponderación</strong> (solo con Media): None, Conteo de Estrellas, FWHM, Ruido, Conteo de Apilado. Pondera los fotogramas según su calidad.</li></ul>
+<aside class="note" aria-label="Mediana sin rechazo"><div class="note__title"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><strong>Mediana sin rechazo</strong></div><p>Para la mediana sin rechazo, elige Método = Mediana. En ese caso la opción Rechazo está desactivada: la aplicación no aplica rechazo con la mediana.</p></aside>
+<h3>Opciones</h3>
+<ul class="list"><li><strong>Crear mapas de rechazo</strong>: crea los mapas de los píxeles rechazados. Solo tiene efecto si el rechazo está activo.</li><li><strong>Mezcla difuminada</strong>: suaviza los bordes donde se superponen los fotogramas.</li><li><strong>Normalizar en superposiciones</strong>: normaliza en las zonas donde se superponen los fotogramas.</li><li><strong>Maximizar encuadre</strong>: conserva cada píxel de cada fotograma registrado.</li><li><strong>Ampliar 2x al apilar</strong>: duplica la imagen final sin kernel drizzle.</li><li><strong>Debayer (Imágenes CFA)</strong>, <strong>Corregir banding</strong>, <strong>Corregir líneas malas</strong>: las mismas correcciones de la calibración, para usar si no las has aplicado antes.</li><li><strong>Salida de 32 bits</strong>: guarda con precisión de 32 bits. Activa por defecto.</li><li><strong>Normalizar salida a [0,1]</strong>: lleva la imagen final al rango de 0 a 1.</li><li><strong>Ecualizar canales RGB</strong>: equilibra los canales de color.</li></ul>
+<p>Pulsa <strong>Iniciar Apilado</strong>.</p>
+<h3>Resultado</h3>
+<p>En el campo <strong>Guardar en:</strong> indicas el archivo de salida. El predeterminado es <strong>resultado_apilado.fit</strong>. Cambia el nombre o la carpeta si lo necesitas.</p>
+<p>Los fotogramas de tamaños distintos no se pueden apilar sin registro: regístralos antes.</p>
+      </section>
+      <section class="guide__section" id="altre">
+        <h2>Otras opciones del menú Apilado</h2>
+<ul class="list"><li><strong>Apilado en vivo...</strong> apila los fotogramas a medida que llegan a una carpeta, útil durante la sesión.</li><li><strong>Ejecutar Script...</strong> ejecuta un script de automatización.</li></ul>
+      </section>
+        <p><a href="index.html">Volver a la Documentación <span aria-hidden="true">→</span></a></p>
+      </article>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <div>
+      <p class="site-footer__name"><img class="site-footer__logo" src="../../assets/img/logo.svg" alt="" width="736" height="701"><span class="brand">Astro<span class="brand__accent">T</span></span></p>
+      <p class="site-footer__tagline">Procesamiento astrofotográfico gratuito y de código abierto.</p>
+    </div>
+    <div class="site-footer__links">
+      <nav aria-label="Enlaces del pie de página"><ul><li><a href="../home/index.html">Inicio</a></li><li><a href="../funzionalita/index.html">Funciones</a></li><li><a href="index.html">Documentación</a></li><li><a href="../download/index.html">Descarga</a></li><li><a href="https://github.com/Ft2801/AstroT">GitHub</a></li><li><a href="mailto:fabiot2801@gmail.com">Email</a></li></ul></nav>
+      <p class="site-footer__copy">Copyright © <span data-current-year>2026</span> Fabio Tempera</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

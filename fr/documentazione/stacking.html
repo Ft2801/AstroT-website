@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AstroT · Des images brutes à l’image empilée</title>
+<meta name="description" content="Une seule pose est bruitée : le signal utile est faible et le bruit le recouvre. L’empilement aligne de nombreuses poses et les combine en une seule image…">
+<meta name="author" content="Fabio Tempera">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#0d0d0d">
+<meta name="color-scheme" content="dark">
+<meta name="format-detection" content="telephone=no">
+<meta name="application-name" content="AstroT">
+<meta name="apple-mobile-web-app-title" content="AstroT">
+<link rel="canonical" href="https://ft2801.github.io/AstroT-website/fr/documentazione/stacking.html">
+<link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/stacking.html">
+<link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/stacking.html">
+<link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/stacking.html">
+<link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/stacking.html">
+<link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/stacking.html">
+<link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/stacking.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AstroT">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://ft2801.github.io/AstroT-website/fr/documentazione/stacking.html">
+<meta property="og:title" content="AstroT · Des images brutes à l’image empilée">
+<meta property="og:description" content="Une seule pose est bruitée : le signal utile est faible et le bruit le recouvre. L’empilement aligne de nombreuses poses et les combine en une seule image…">
+<meta property="og:image" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta property="og:image:secure_url" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AstroT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AstroT · Des images brutes à l’image empilée">
+<meta name="twitter:description" content="Une seule pose est bruitée : le signal utile est faible et le bruit le recouvre. L’empilement aligne de nombreuses poses et les combine en une seule image…">
+<meta name="twitter:image" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta name="twitter:image:alt" content="AstroT">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../../favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<link rel="manifest" href="../../site.webmanifest">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://ft2801.github.io/AstroT-website/#website","url":"https://ft2801.github.io/AstroT-website/","name":"AstroT","inLanguage":"fr","publisher":{"@id":"https://ft2801.github.io/AstroT-website/#person"}},{"@type":"WebPage","@id":"https://ft2801.github.io/AstroT-website/fr/documentazione/stacking.html#webpage","url":"https://ft2801.github.io/AstroT-website/fr/documentazione/stacking.html","name":"AstroT · Des images brutes à l’image empilée","description":"Une seule pose est bruitée : le signal utile est faible et le bruit le recouvre. L’empilement aligne de nombreuses poses et les combine en une seule image…","inLanguage":"fr","isPartOf":{"@id":"https://ft2801.github.io/AstroT-website/#website"}}]}</script>
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preload" href="../../assets/fonts/space-grotesk-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="../../assets/fonts/space-grotesk-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/basecoat.min.css">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<script src="../../assets/js/lenis.min.js" defer></script>
+<script src="../../assets/js/main.js" defer></script>
+</head>
+<body class="page-guida stacking">
+<div class="preloader" id="preloader" role="status">
+  <span class="visually-hidden">Caricamento</span>
+  <span class="spinner" aria-hidden="true"></span>
+</div>
+<header class="site-header">
+  <nav class="navbar" aria-label="Navigation">
+    <div class="wrap navbar__inner">
+      <a class="brand" href="../home/index.html">Astro<span class="brand__accent">T</span></a>
+      <ul class="navlinks"><li><a href="../home/index.html">Accueil</a></li><li><a href="../funzionalita/index.html">Fonctionnalités</a></li><li><a href="index.html" aria-current="page">Documentation</a></li></ul>
+      <div class="nav-actions">
+        <div class="lang" data-language>
+          <button class="lang__toggle" type="button" aria-expanded="false" aria-controls="lang-menu" aria-label="Langue actuelle : français">
+            <span aria-hidden="true">FR</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <ul class="lang__menu" id="lang-menu"><li><a href="../../it/documentazione/stacking.html" lang="it" hreflang="it"><span>Italiano</span><span class="lang__code" aria-hidden="true">IT</span></a></li><li><a href="../../en/documentazione/stacking.html" lang="en" hreflang="en"><span>English</span><span class="lang__code" aria-hidden="true">EN</span></a></li><li><a href="../../es/documentazione/stacking.html" lang="es" hreflang="es"><span>Español</span><span class="lang__code" aria-hidden="true">ES</span></a></li><li><a href="stacking.html" lang="fr" hreflang="fr" aria-current="true"><span>Français</span><span class="lang__code" aria-hidden="true">FR</span></a></li><li><a href="../../de/documentazione/stacking.html" lang="de" hreflang="de"><span>Deutsch</span><span class="lang__code" aria-hidden="true">DE</span></a></li></ul>
+        </div>
+        <a class="btn btn--primary nav-download" href="../download/index.html">Téléchargement</a>
+        <button class="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false"
+          aria-label="Ouvrir le menu" data-label-open="Ouvrir le menu" data-label-close="Fermer le menu">
+          <svg class="icon menu-toggle__open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h16"/><path d="M4 6h16"/><path d="M4 18h16"/></svg>
+          <svg class="icon menu-toggle__close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+</header>
+<div class="menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu de navigation">
+  <nav class="menu__nav" aria-label="Pages du site"><a class="menu__link" href="../home/index.html">Accueil</a><a class="menu__link" href="../funzionalita/index.html">Fonctionnalités</a><a class="menu__link" href="index.html" aria-current="page">Documentation</a></nav>
+</div>
+<main class="page" id="contenuto">
+  <div class="wrap">
+    <header class="page-head">
+      <p class="eyebrow">AstroT / Documentation / Des images brutes à l’image empilée</p>
+      <h1>Des images brutes à l’image empilée</h1>
+      <p class="lead">Une seule pose est bruitée : le signal utile est faible et le bruit le recouvre. L’empilement aligne de nombreuses poses et les combine en une seule image, avec plus de signal et moins de bruit. Ce guide suit le flux complet dans AstroT, de la conversion des fichiers RAW à l’image empilée, avec les menus, les fenêtres et les valeurs par défaut de l’application.</p>
+      <a class="back-link" href="index.html">← Retour à la Documentation</a>
+    </header>
+    <div class="guide">
+      <nav class="guide__index" aria-label="Index du guide">
+        <h2>Dans ce guide</h2>
+        <ol><li><a href="#prima">Avant de commencer</a></li><li><a href="#convert">Convertir les fichiers RAW en FITS</a></li><li><a href="#calibrazione">Calibrer les images</a></li><li><a href="#registrazione">Aligner : recaler les étoiles</a></li><li><a href="#impilare">Empiler</a></li><li><a href="#altre">Autres entrées du menu Empilement</a></li></ol>
+      </nav>
+      <article class="guide__content">
+      <section class="guide__section" id="prima">
+        <h2>Avant de commencer</h2>
+<p>Garde les poses dans un dossier dédié à la session. Si possible, place aussi les darks, les flats et les bias dans des dossiers séparés : ils facilitent la calibration. Les étapes suivent cet ordre ; chacune produit des fichiers utilisés par la suivante.</p>
+<ul class="list"><li>Convertis les RAW en FITS, seulement si l’appareil enregistre en RAW (CR2, NEF, ARW, DNG et similaires).</li><li>Calibre les light avec les darks, les flats et les bias.</li><li>Aligne les images calibrées pour recaler leurs étoiles.</li><li>Empile les images alignées.</li></ul>
+      </section>
+      <section class="guide__section" id="convert">
+        <h2>Convertir les fichiers RAW en FITS</h2>
+<p>Si l’appareil enregistre en RAW, convertis d’abord les fichiers. Ouvre <strong>Empilement &gt; Convertir RAW en FITS...</strong> La fenêtre s’appelle <strong>Convertir fichiers RAW en FITS</strong>.</p>
+<ul class="list"><li><strong>Ajouter des fichiers...</strong> charge les fichiers. <strong>Supprimer</strong> retire ceux qui sont sélectionnés, <strong>Tout Effacer</strong> vide la liste. Avec Maj tu sélectionnes une plage de lignes ; avec Cmd ou Ctrl tu les ajoutes une à une.</li><li><strong>Dossier de sortie</strong> : s’il reste vide, la fenêtre utilise le même dossier que les fichiers d’origine (« Identique aux fichiers d’entrée »). <strong>Parcourir...</strong> choisit un autre dossier.</li><li><strong>Format de sortie</strong> : FITS (par défaut), XISF ou TIFF.</li><li><strong>Profondeur de Bits</strong> : 16 bits ou 32 bits float. La valeur par défaut est 32 bits float.</li><li><strong>Appliquer la débayerisation (caméras couleur)</strong> : activé par défaut. Garde-le activé avec une caméra couleur ; désactive-le avec une caméra monochrome.</li></ul>
+<p>Clique sur <strong>Convertir</strong>.</p>
+<aside class="note" aria-label="Remarque"><div class="note__title"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><strong>Remarque</strong></div><p>Choisis 32 bits float pour conserver toute la précision dans les étapes suivantes.</p></aside>
+      </section>
+      <section class="guide__section" id="calibrazione">
+        <h2>Calibrer les images</h2>
+<p>La calibration retire des light les défauts du capteur et de l’optique : le bruit thermique (dark), les poussières et le vignetage (flat) et le bruit de lecture (bias). Ouvre <strong>Empilement &gt; Pré-traitement (Calibration)...</strong> La fenêtre s’appelle <strong>Calibration d'image</strong>.</p>
+<h3>Images master</h3>
+<p>Un master est une image de référence obtenue en combinant plusieurs images du même type. Pour chaque type (Bias, Dark, Flat), la fenêtre a un champ : le bouton <strong>...</strong> choisit un master existant, tandis que <strong>Créer</strong> en construit un en empilant les images que tu sélectionnes, avec un rejet 3 3.</p>
+<ul class="list"><li><strong>Dark pour Flat</strong> (facultatif) : un dark avec la même pose que les flats. Si tu l’indiques, les flats sont d’abord calibrés avec ce dark.</li></ul>
+<h3>Options de calibration</h3>
+<ul class="list"><li><strong>Utiliser calibration Bias</strong>, <strong>Utiliser calibration Dark</strong>, <strong>Utiliser calibration Flat</strong> : activées par défaut. Désactive-les seulement si tu n’as pas le master correspondant.</li><li><strong>Optimiser l'échelle du dark</strong> : adapte l’échelle du dark aux poses. Désactivé par défaut.</li><li><strong>Correction cosmétique</strong> : activée par défaut. Corrige les pixels chauds et froids avec le master dark. Sigma chaud part de 3.0. Sigma froid part de 0.0, ce qui désactive la détection des pixels froids.</li><li><strong>Débayer</strong> : désactivé par défaut dans cette fenêtre. Avec une caméra couleur, active-le et choisis le motif du capteur (RGGB, BGGR, GBRG, GRBG ou X-Trans 1-4) et l’algorithme (Bilinear, VNG ou Super Pixel).</li><li><strong>Égaliser CFA</strong> : équilibre les canaux du capteur couleur.</li><li><strong>Corriger le banding</strong> corrige les bandes horizontales du capteur. <strong>Corriger lignes défectueuses</strong> corrige les lignes défectueuses. <strong>Corriger X-Trans</strong> corrige les pixels d’autofocus des capteurs X-Trans de Fuji.</li><li><strong>Valeur du Bias</strong> et <strong>Piédestal</strong> : laisse-les à 0 si tu utilises un master bias réel. La valeur du bias est un décalage synthétique en ADU ; le piédestal est une valeur ajoutée après la soustraction du dark.</li></ul>
+<h3>Images light à calibrer</h3>
+<p>Ajoute les light avec <strong>Ajouter des fichiers...</strong>, ou utilise les images d’un dossier. Le préfixe par défaut est <strong>pp_</strong>. Les images calibrées vont dans le dossier <strong>astrot_process</strong> à l’intérieur du dossier des light, sauf si tu indiques un autre dossier de sortie.</p>
+<p>Clique sur <strong>Démarrer Calibration</strong>. Chaque light calibré est enregistré avec pp_ devant son nom d’origine.</p>
+      </section>
+      <section class="guide__section" id="registrazione">
+        <h2>Aligner : recaler les étoiles</h2>
+<p>Pendant la session, la monture dérive et le champ tourne. L’alignement recale les étoiles de chaque image sur une image de référence, pour que l’empilement ne floute pas les étoiles. Ouvre <strong>Empilement &gt; Alignement (Étoiles)...</strong> La fenêtre s’appelle <strong>Alignement d'image</strong>.</p>
+<ol class="steps"><li><strong>Charge les images</strong><p>clique sur <strong>Charger des images...</strong> et choisis les images calibrées, celles au préfixe pp_.</p></li><li><strong>Choisis la référence</strong><p>sélectionne une ligne du tableau et clique sur <strong>Définir Référence</strong>. L’étiquette Référence indique le numéro de l’image choisie. <strong>Auto</strong> choisit l’image avec le plus d’étoiles lors de la dernière exécution ; s’il n’y a pas d’exécution précédente, il prend la première. Une bonne référence est une image nette, avec beaucoup d’étoiles et sans nuages.</p></li><li><strong>Règle les paramètres</strong><p><strong>Sigma de détection</strong> (par défaut 4.0) est le seuil de détection des étoiles, en sigma au-dessus du fond : des valeurs plus basses trouvent plus d’étoiles, y compris les faibles. <strong>Min Étoiles</strong> (par défaut 20) et <strong>Max Étoiles</strong> (par défaut 500) fixent le nombre d’étoiles utilisées. <strong>Autoriser la rotation</strong> est activée par défaut et corrige aussi la rotation du champ ; désactive-la seulement si la monture ne tourne pas. <strong>Haute précision (subpixel)</strong> est activée par défaut et utilise une interpolation Lanczos4, plus précise que la linéaire.</p></li><li><strong>Lance</strong><p>clique sur <strong>Démarrer Alignement</strong>. Le résultat est constitué des images préfixées <strong>r_</strong>, dans le dossier astrot_process.</p></li></ol>
+<p>Le tableau indique, pour chaque image, le décalage et le nombre d’étoiles trouvées. Une image où aucune étoile n’est détectée n’a pas été alignée : vérifie-la avant d’empiler, ou exclus-la.</p>
+      </section>
+      <section class="guide__section" id="impilare">
+        <h2>Empiler</h2>
+<p>Ouvre <strong>Empilement &gt; Empilement...</strong>. La fenêtre s’appelle <strong>Empilement d'image</strong> et utilise l’onglet <strong>Images</strong>. Les autres onglets, <strong>Analyse</strong> et <strong>Comète</strong>, servent à l’analyse et aux comètes.</p>
+<h3>Séquence et filtre</h3>
+<ul class="list"><li><strong>Charger dossier...</strong> charge les images du dossier. <strong>Tout sélectionner</strong> et <strong>Tout désélectionner</strong> incluent ou excluent toutes les images. Une image désélectionnée n’entre pas dans l’empilement.</li><li><strong>Filtre</strong> décide quelles images utiliser : Toutes les images (par défaut), Sélectionné, ou la meilleure selon le critère choisi (Meilleure FWHM, Meilleure FWHM Pondérée, Meilleure rondeur, Meilleur Fond, Meilleur Nombre d’Étoiles, Meilleure qualité).</li></ul>
+<h3>Filtres de qualité</h3>
+<p>Active <strong>Écarter les images hors limites</strong> pour retirer les pires. Tu peux fixer une FWHM maximale, une rondeur minimale, un fond maximal et un nombre minimal d’étoiles. La valeur 0 désactive la limite correspondante.</p>
+<h3>Paramètres d’empilement</h3>
+<ul class="list"><li><strong>Méthode</strong> : choisis <strong>Moyenne</strong> pour utiliser le rejet. La méthode par défaut de la fenêtre est <strong>Somme</strong>, pas Moyenne.</li><li><strong>Rejet</strong> (actif seulement avec Méthode = Moyenne) : choisis <strong>Sigma-Médiane</strong>. À l’ouverture, la fenêtre affiche <strong>Sigma winsorisé</strong>, la valeur par défaut de l’application. Le centre du rejet est la médiane au lieu de la moyenne. <strong>Sigma Bas</strong> et <strong>Sigma Haut</strong> partent de 3.00 : baisse-les pour rejeter davantage, monte-les pour rejeter moins.</li><li><strong>Normalisation</strong> : par défaut <strong>Additif + Mise à l'échelle</strong>. Elle met les images au même niveau de luminosité avant de les combiner. Elle n’est disponible qu’avec Moyenne ou Médiane, pas avec Somme.</li><li><strong>Pondération</strong> (seulement avec Moyenne) : None, Nombre d’étoiles, FWHM, Bruit, Nombre de Piles. Elle pondère les images selon leur qualité.</li></ul>
+<aside class="note" aria-label="Médiane sans rejet"><div class="note__title"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><strong>Médiane sans rejet</strong></div><p>Pour la médiane sans rejet, choisis Méthode = Médiane. Dans ce cas l’option Rejet est désactivée : l’application n’applique pas de rejet avec la médiane.</p></aside>
+<h3>Options</h3>
+<ul class="list"><li><strong>Créer cartes de rejet</strong> : crée les cartes des pixels rejetés. N’a d’effet que si le rejet est actif.</li><li><strong>Fusion en fondu</strong> : adoucit les bords là où les images se superposent.</li><li><strong>Normaliser sur les chevauchements</strong> : normalise dans les zones où les images se recouvrent.</li><li><strong>Maximiser le cadrage</strong> : conserve chaque pixel de chaque image alignée.</li><li><strong>Agrandir 2x à l'empilement</strong> : double l’image finale sans noyau drizzle.</li><li><strong>Débayerisation (Images CFA)</strong>, <strong>Corriger le banding</strong>, <strong>Corriger lignes défectueuses</strong> : les mêmes corrections que la calibration, à utiliser si tu ne les as pas déjà appliquées.</li><li><strong>Sortie 32 bits</strong> : enregistre avec une précision de 32 bits.</li><li><strong>Normaliser sortie à [0,1]</strong> : ramène l’image finale dans l’intervalle de 0 à 1.</li><li><strong>Égaliser canaux RGB</strong> : équilibre les canaux couleur.</li></ul>
+<p>Clique sur <strong>Démarrer Empilement</strong>.</p>
+<h3>Résultat</h3>
+<p>Dans le champ <strong>Enregistrer sous :</strong>, tu indiques le fichier de sortie. Par défaut, c’est <strong>resultat_empile.fit</strong>. Change le nom ou le dossier si besoin.</p>
+<p>Des images de tailles différentes ne peuvent pas être empilées sans alignement : aligne-les d’abord.</p>
+      </section>
+      <section class="guide__section" id="altre">
+        <h2>Autres entrées du menu Empilement</h2>
+<ul class="list"><li><strong>Empilement en direct...</strong> empile les images au fur et à mesure qu’elles arrivent dans un dossier, utile pendant la session.</li><li><strong>Exécuter le script...</strong> lance un script d’automatisation.</li></ul>
+      </section>
+        <p><a href="index.html">Retour à la Documentation <span aria-hidden="true">→</span></a></p>
+      </article>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <div>
+      <p class="site-footer__name"><img class="site-footer__logo" src="../../assets/img/logo.svg" alt="" width="736" height="701"><span class="brand">Astro<span class="brand__accent">T</span></span></p>
+      <p class="site-footer__tagline">Traitement astrophotographique gratuit et open source.</p>
+    </div>
+    <div class="site-footer__links">
+      <nav aria-label="Liens de pied de page"><ul><li><a href="../home/index.html">Accueil</a></li><li><a href="../funzionalita/index.html">Fonctionnalités</a></li><li><a href="index.html">Documentation</a></li><li><a href="../download/index.html">Téléchargement</a></li><li><a href="https://github.com/Ft2801/AstroT">GitHub</a></li><li><a href="mailto:fabiot2801@gmail.com">Email</a></li></ul></nav>
+      <p class="site-footer__copy">Copyright © <span data-current-year>2026</span> Fabio Tempera</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

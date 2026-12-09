@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AstroT · From frames to the stacked image</title>
+<meta name="description" content="A single exposure is noisy: the useful signal is weak and the noise covers it. Stacking aligns many exposures and combines them into one image, with more…">
+<meta name="author" content="Fabio Tempera">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#0d0d0d">
+<meta name="color-scheme" content="dark">
+<meta name="format-detection" content="telephone=no">
+<meta name="application-name" content="AstroT">
+<meta name="apple-mobile-web-app-title" content="AstroT">
+<link rel="canonical" href="https://ft2801.github.io/AstroT-website/en/documentazione/stacking.html">
+<link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/stacking.html">
+<link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/stacking.html">
+<link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/stacking.html">
+<link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/stacking.html">
+<link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/stacking.html">
+<link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/stacking.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AstroT">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://ft2801.github.io/AstroT-website/en/documentazione/stacking.html">
+<meta property="og:title" content="AstroT · From frames to the stacked image">
+<meta property="og:description" content="A single exposure is noisy: the useful signal is weak and the noise covers it. Stacking aligns many exposures and combines them into one image, with more…">
+<meta property="og:image" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta property="og:image:secure_url" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AstroT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AstroT · From frames to the stacked image">
+<meta name="twitter:description" content="A single exposure is noisy: the useful signal is weak and the noise covers it. Stacking aligns many exposures and combines them into one image, with more…">
+<meta name="twitter:image" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta name="twitter:image:alt" content="AstroT">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../../favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<link rel="manifest" href="../../site.webmanifest">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://ft2801.github.io/AstroT-website/#website","url":"https://ft2801.github.io/AstroT-website/","name":"AstroT","inLanguage":"en","publisher":{"@id":"https://ft2801.github.io/AstroT-website/#person"}},{"@type":"WebPage","@id":"https://ft2801.github.io/AstroT-website/en/documentazione/stacking.html#webpage","url":"https://ft2801.github.io/AstroT-website/en/documentazione/stacking.html","name":"AstroT · From frames to the stacked image","description":"A single exposure is noisy: the useful signal is weak and the noise covers it. Stacking aligns many exposures and combines them into one image, with more…","inLanguage":"en","isPartOf":{"@id":"https://ft2801.github.io/AstroT-website/#website"}}]}</script>
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preload" href="../../assets/fonts/space-grotesk-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="../../assets/fonts/space-grotesk-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/basecoat.min.css">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<script src="../../assets/js/lenis.min.js" defer></script>
+<script src="../../assets/js/main.js" defer></script>
+</head>
+<body class="page-guida stacking">
+<div class="preloader" id="preloader" role="status">
+  <span class="visually-hidden">Caricamento</span>
+  <span class="spinner" aria-hidden="true"></span>
+</div>
+<header class="site-header">
+  <nav class="navbar" aria-label="Navigation">
+    <div class="wrap navbar__inner">
+      <a class="brand" href="../home/index.html">Astro<span class="brand__accent">T</span></a>
+      <ul class="navlinks"><li><a href="../home/index.html">Home</a></li><li><a href="../funzionalita/index.html">Features</a></li><li><a href="index.html" aria-current="page">Documentation</a></li></ul>
+      <div class="nav-actions">
+        <div class="lang" data-language>
+          <button class="lang__toggle" type="button" aria-expanded="false" aria-controls="lang-menu" aria-label="Current language: English">
+            <span aria-hidden="true">EN</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <ul class="lang__menu" id="lang-menu"><li><a href="../../it/documentazione/stacking.html" lang="it" hreflang="it"><span>Italiano</span><span class="lang__code" aria-hidden="true">IT</span></a></li><li><a href="stacking.html" lang="en" hreflang="en" aria-current="true"><span>English</span><span class="lang__code" aria-hidden="true">EN</span></a></li><li><a href="../../es/documentazione/stacking.html" lang="es" hreflang="es"><span>Español</span><span class="lang__code" aria-hidden="true">ES</span></a></li><li><a href="../../fr/documentazione/stacking.html" lang="fr" hreflang="fr"><span>Français</span><span class="lang__code" aria-hidden="true">FR</span></a></li><li><a href="../../de/documentazione/stacking.html" lang="de" hreflang="de"><span>Deutsch</span><span class="lang__code" aria-hidden="true">DE</span></a></li></ul>
+        </div>
+        <a class="btn btn--primary nav-download" href="../download/index.html">Download</a>
+        <button class="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false"
+          aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu">
+          <svg class="icon menu-toggle__open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h16"/><path d="M4 6h16"/><path d="M4 18h16"/></svg>
+          <svg class="icon menu-toggle__close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+</header>
+<div class="menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Navigation menu">
+  <nav class="menu__nav" aria-label="Site pages"><a class="menu__link" href="../home/index.html">Home</a><a class="menu__link" href="../funzionalita/index.html">Features</a><a class="menu__link" href="index.html" aria-current="page">Documentation</a></nav>
+</div>
+<main class="page" id="contenuto">
+  <div class="wrap">
+    <header class="page-head">
+      <p class="eyebrow">AstroT / Documentation / From frames to the stacked image</p>
+      <h1>From frames to the stacked image</h1>
+      <p class="lead">A single exposure is noisy: the useful signal is weak and the noise covers it. Stacking aligns many exposures and combines them into one image, with more signal and less noise. This guide follows the full AstroT workflow, from converting RAW files to the stacked image, with the app’s menus, windows and default values.</p>
+      <a class="back-link" href="index.html">← Back to Documentation</a>
+    </header>
+    <div class="guide">
+      <nav class="guide__index" aria-label="Guide index">
+        <h2>In this guide</h2>
+        <ol><li><a href="#prima">Before you start</a></li><li><a href="#convert">Converting RAW files to FITS</a></li><li><a href="#calibrazione">Calibrating the frames</a></li><li><a href="#registrazione">Registering: aligning the stars</a></li><li><a href="#impilare">Stacking</a></li><li><a href="#altre">Other items in the Stacking menu</a></li></ol>
+      </nav>
+      <article class="guide__content">
+      <section class="guide__section" id="prima">
+        <h2>Before you start</h2>
+<p>Keep the exposures in a folder dedicated to the session. If you can, keep the darks, flats and bias frames in separate folders: they make calibration easier. The steps follow this order; each one produces files that the next one uses.</p>
+<ul class="list"><li><strong>Convert</strong> RAW files to FITS, only if your camera saves RAW (CR2, NEF, ARW, DNG and similar).</li><li>Calibrate the lights with darks, flats and bias.</li><li>Register the calibrated frames, to align their stars.</li><li>Stack the registered frames.</li></ul>
+      </section>
+      <section class="guide__section" id="convert">
+        <h2>Converting RAW files to FITS</h2>
+<p>If your camera saves RAW, convert the files first. Open <strong>Stacking &gt; Convert RAW to FITS...</strong> The window is called <strong>Convert RAW Files to FITS</strong>.</p>
+<ul class="list"><li><strong>Add Files...</strong> loads the files. <strong>Remove</strong> deletes the selected ones, <strong>Clear All</strong> empties the list. With Shift you select a range of rows; with Cmd or Ctrl you add them one at a time.</li><li><strong>Output Directory</strong>: if it stays empty, the window uses the same folder as the original files (“Same as input files”). <strong>Browse...</strong> chooses another folder.</li><li><strong>Output Format</strong>: FITS (default), XISF or TIFF.</li><li><strong>Bit Depth</strong>: 16-bit or 32-bit float. The default is 32-bit float.</li><li><strong>Apply debayering (for color cameras)</strong>: on by default. Keep it on with a colour camera; turn it off with a monochrome one.</li></ul>
+<p>Press <strong>Convert</strong>.</p>
+<aside class="note" aria-label="Note"><div class="note__title"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><strong>Note</strong></div><p>Choose 32-bit float to keep full precision in the following steps.</p></aside>
+      </section>
+      <section class="guide__section" id="calibrazione">
+        <h2>Calibrating the frames</h2>
+<p>Calibration removes sensor and optics defects from the lights: thermal noise (dark), dust and vignetting (flat) and read noise (bias). Open <strong>Stacking &gt; Preprocessing (Calibration)...</strong> The window is called <strong>Image Calibration</strong>.</p>
+<h3>Master frames</h3>
+<p>A master is a reference frame made by combining several frames of the same type. For each type (Bias, Dark, Flat) the window has a field: the <strong>...</strong> button chooses an existing master, while <strong>Create</strong> builds a new one by stacking the frames you select, with rejection 3 3.</p>
+<ul class="list"><li><strong>Dark for Flat</strong> (optional): a dark with the same exposure as the flats. If you set it, the flats are calibrated with this dark first.</li></ul>
+<h3>Calibration options</h3>
+<ul class="list"><li><strong>Use Bias calibration</strong>, <strong>Use Dark calibration</strong>, <strong>Use Flat calibration</strong>: all on by default. Turn them off only if you do not have the matching master.</li><li><strong>Optimize dark scaling</strong>: adjusts the dark scale to the exposures. Off by default.</li><li><strong>Cosmetic correction</strong>: on by default. It corrects hot and cold pixels using the master dark. Hot sigma starts at 3.0. Cold sigma starts at 0.0, which turns off cold pixel detection.</li><li><strong>Debayer</strong>: off by default in this window. With a colour camera, turn it on and choose the sensor pattern (RGGB, BGGR, GBRG, GRBG or X-Trans 1-4) and the algorithm (Bilinear, VNG or Super Pixel).</li><li><strong>Equalize CFA</strong>: balances the colour sensor channels.</li><li><strong>Fix banding</strong> corrects horizontal sensor bands. <strong>Fix bad lines</strong> corrects defective rows. <strong>Fix X-Trans</strong> corrects the autofocus pixels of Fuji X-Trans sensors.</li><li><strong>Bias value</strong> and <strong>Pedestal</strong>: leave them at 0 if you use a real bias master. The bias value is a synthetic offset in ADU; the pedestal is a value added after the dark subtraction.</li></ul>
+<h3>Light frames to calibrate</h3>
+<p>Add the lights with <strong>Add Files...</strong>, or use the frames of a folder. The default prefix is <strong>pp_</strong>. Calibrated frames go into the <strong>astrot_process</strong> folder inside the lights folder, unless you set another output folder.</p>
+<p>Press <strong>Start Calibration</strong>. Each calibrated light is saved with pp_ before its original name.</p>
+      </section>
+      <section class="guide__section" id="registrazione">
+        <h2>Registering: aligning the stars</h2>
+<p>During a session the mount drifts and the field rotates. Registration aligns the stars of each frame to a reference frame, so stacking does not blur the stars. Open <strong>Stacking &gt; Registration (Star Alignment)...</strong> The window is called <strong>Image Registration</strong>.</p>
+<ol class="steps"><li><strong>Load the frames</strong><p>press <strong>Load Images...</strong> and choose the calibrated frames, the ones with the pp_ prefix.</p></li><li><strong>Choose the reference</strong><p>select a row in the table and press <strong>Set Reference</strong>. The Reference label shows the number of the chosen frame. <strong>Auto</strong> chooses the frame with the most stars from the last run; if there is no earlier run, it chooses the first frame. A good reference is a sharp frame with many stars and no clouds.</p></li><li><strong>Set the parameters</strong><p><strong>Detection Sigma</strong> (default 4.0) is the star detection threshold, in sigma above the background: lower values find more stars, including faint ones. <strong>Min Stars</strong> (default 20) and <strong>Max Stars</strong> (default 500) set how many stars are used. <strong>Allow Rotation</strong> is on by default and also corrects field rotation; turn it off only if the mount does not rotate. <strong>High Precision (subpixel)</strong> is on by default and uses a Lanczos4 interpolation, which is more accurate than the linear one.</p></li><li><strong>Start</strong><p>press <strong>Start Registration</strong>. The result is the frames with the <strong>r_</strong> prefix, in the astrot_process folder.</p></li></ol>
+<p>The table shows, for each frame, the shift and the number of stars found. A frame where no stars are found has not been aligned: check it before stacking, or exclude it.</p>
+      </section>
+      <section class="guide__section" id="impilare">
+        <h2>Stacking</h2>
+<p>Open <strong>Stacking &gt; Stacking...</strong>. The window is called <strong>Image Stacking</strong> and uses the <strong>Images</strong> tab. The other tabs, <strong>Analysis</strong> and <strong>Comet</strong>, are for analysis and comets.</p>
+<h3>Sequence and filter</h3>
+<ul class="list"><li><strong>Load Folder...</strong> loads the frames of the folder. <strong>Select All</strong> and <strong>Deselect All</strong> include or exclude all the frames. A deselected frame does not enter the stack.</li><li><strong>Filter</strong> decides which frames to use: All Images (default), Selected, or the best by the chosen criterion (Best FWHM, Best Weighted FWHM, Best Roundness, Best Background, Best Star Count, Best Quality).</li></ul>
+<h3>Quality filters</h3>
+<p>Turn on <strong>Drop frames outside the bounds</strong> to remove the worst frames. You can set a maximum FWHM, a minimum roundness, a maximum background and a minimum number of stars. A value of 0 leaves that limit off.</p>
+<h3>Stacking parameters</h3>
+<ul class="list"><li><strong>Method</strong>: choose <strong>Mean</strong> to use rejection. The window’s default method is <strong>Sum</strong>, not Mean.</li><li><strong>Rejection</strong> (active only with Method = Mean): choose <strong>Sigma-Median</strong>. When the window opens, it shows <strong>Winsorized Sigma</strong>, the default of the app. The rejection is centred on the median instead of the mean. <strong>Sigma Low</strong> and <strong>Sigma High</strong> start at 3.00: lower them to reject more, raise them to reject less.</li><li><strong>Normalization</strong>: default <strong>Additive + Scaling</strong>. It brings the frames to the same brightness level before combining them. It is available only with Mean or Median, not with Sum.</li><li><strong>Weighting</strong> (only with Mean): None, Star Count, FWHM, Noise, Stack Count. It weighs the frames by quality.</li></ul>
+<aside class="note" aria-label="Median without rejection"><div class="note__title"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><strong>Median without rejection</strong></div><p>For the median without rejection, choose Method = Median. In that case the Rejection option is disabled: the app does not apply rejection with the median.</p></aside>
+<h3>Options</h3>
+<ul class="list"><li><strong>Create rejection maps</strong>: creates maps of the rejected pixels. Only has an effect when rejection is on.</li><li><strong>Feather blending</strong>: softens the edges where frames overlap.</li><li><strong>Normalize on overlaps</strong>: normalizes in the areas where frames overlap.</li><li><strong>Maximize framing</strong>: keeps every pixel of every registered frame.</li><li><strong>Upscale 2x at stacking</strong>: doubles the final image without a drizzle kernel.</li><li><strong>Debayer (CFA Images)</strong>, <strong>Fix banding</strong>, <strong>Fix bad lines</strong>: the same corrections as the calibration, to use if you have not already applied them.</li><li><strong>32-bit output</strong>: saves at 32-bit precision. On by default.</li><li><strong>Normalize output to [0,1]</strong>: brings the final image into the 0 to 1 range.</li><li><strong>Equalize RGB channels</strong>: balances the colour channels.</li></ul>
+<p>Press <strong>Start Stacking</strong>.</p>
+<h3>Result</h3>
+<p>In the <strong>Save to:</strong> field you set the output file. The default is <strong>result_stacked.fit</strong>. Change the name or the folder if you need to.</p>
+<p>Frames of different sizes cannot be stacked without registration: register them first.</p>
+      </section>
+      <section class="guide__section" id="altre">
+        <h2>Other items in the Stacking menu</h2>
+<ul class="list"><li><strong>Live Stacking...</strong> stacks the frames as they arrive in a folder, useful during a session.</li><li><strong>Run Script...</strong> runs an automation script.</li></ul>
+      </section>
+        <p><a href="index.html">Back to Documentation <span aria-hidden="true">→</span></a></p>
+      </article>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <div>
+      <p class="site-footer__name"><img class="site-footer__logo" src="../../assets/img/logo.svg" alt="" width="736" height="701"><span class="brand">Astro<span class="brand__accent">T</span></span></p>
+      <p class="site-footer__tagline">Free, open-source astrophotography processing.</p>
+    </div>
+    <div class="site-footer__links">
+      <nav aria-label="Footer links"><ul><li><a href="../home/index.html">Home</a></li><li><a href="../funzionalita/index.html">Features</a></li><li><a href="index.html">Documentation</a></li><li><a href="../download/index.html">Download</a></li><li><a href="https://github.com/Ft2801/AstroT">GitHub</a></li><li><a href="mailto:fabiot2801@gmail.com">Email</a></li></ul></nav>
+      <p class="site-footer__copy">Copyright © <span data-current-year>2026</span> Fabio Tempera</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

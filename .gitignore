@@ -1,0 +1,30 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor e IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Dipendenze e cache
+node_modules/
+__pycache__/
+*.pyc
+.cache/
+.parcel-cache/
+.vite/
+.env
+.env.*
+
+# Log e file temporanei
+*.log
+*.tmp
+*.pid
+
+# Output di build (non usati: il sito è statico)
+dist/
+build/
+out/

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AstroT · Von den Einzelbildern zum gestapelten Bild</title>
+<meta name="description" content="Eine einzelne Aufnahme ist verrauscht: Das nutzbare Signal ist schwach und das Rauschen überdeckt es. Stacking richtet viele Aufnahmen aus und kombiniert sie…">
+<meta name="author" content="Fabio Tempera">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#0d0d0d">
+<meta name="color-scheme" content="dark">
+<meta name="format-detection" content="telephone=no">
+<meta name="application-name" content="AstroT">
+<meta name="apple-mobile-web-app-title" content="AstroT">
+<link rel="canonical" href="https://ft2801.github.io/AstroT-website/de/documentazione/stacking.html">
+<link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/stacking.html">
+<link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/stacking.html">
+<link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/stacking.html">
+<link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/stacking.html">
+<link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/stacking.html">
+<link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/stacking.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AstroT">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://ft2801.github.io/AstroT-website/de/documentazione/stacking.html">
+<meta property="og:title" content="AstroT · Von den Einzelbildern zum gestapelten Bild">
+<meta property="og:description" content="Eine einzelne Aufnahme ist verrauscht: Das nutzbare Signal ist schwach und das Rauschen überdeckt es. Stacking richtet viele Aufnahmen aus und kombiniert sie…">
+<meta property="og:image" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta property="og:image:secure_url" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AstroT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AstroT · Von den Einzelbildern zum gestapelten Bild">
+<meta name="twitter:description" content="Eine einzelne Aufnahme ist verrauscht: Das nutzbare Signal ist schwach und das Rauschen überdeckt es. Stacking richtet viele Aufnahmen aus und kombiniert sie…">
+<meta name="twitter:image" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta name="twitter:image:alt" content="AstroT">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../../favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<link rel="manifest" href="../../site.webmanifest">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://ft2801.github.io/AstroT-website/#website","url":"https://ft2801.github.io/AstroT-website/","name":"AstroT","inLanguage":"de","publisher":{"@id":"https://ft2801.github.io/AstroT-website/#person"}},{"@type":"WebPage","@id":"https://ft2801.github.io/AstroT-website/de/documentazione/stacking.html#webpage","url":"https://ft2801.github.io/AstroT-website/de/documentazione/stacking.html","name":"AstroT · Von den Einzelbildern zum gestapelten Bild","description":"Eine einzelne Aufnahme ist verrauscht: Das nutzbare Signal ist schwach und das Rauschen überdeckt es. Stacking richtet viele Aufnahmen aus und kombiniert sie…","inLanguage":"de","isPartOf":{"@id":"https://ft2801.github.io/AstroT-website/#website"}}]}</script>
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preload" href="../../assets/fonts/space-grotesk-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="../../assets/fonts/space-grotesk-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/basecoat.min.css">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<script src="../../assets/js/lenis.min.js" defer></script>
+<script src="../../assets/js/main.js" defer></script>
+</head>
+<body class="page-guida stacking">
+<div class="preloader" id="preloader" role="status">
+  <span class="visually-hidden">Caricamento</span>
+  <span class="spinner" aria-hidden="true"></span>
+</div>
+<header class="site-header">
+  <nav class="navbar" aria-label="Navigation">
+    <div class="wrap navbar__inner">
+      <a class="brand" href="../home/index.html">Astro<span class="brand__accent">T</span></a>
+      <ul class="navlinks"><li><a href="../home/index.html">Startseite</a></li><li><a href="../funzionalita/index.html">Funktionen</a></li><li><a href="index.html" aria-current="page">Dokumentation</a></li></ul>
+      <div class="nav-actions">
+        <div class="lang" data-language>
+          <button class="lang__toggle" type="button" aria-expanded="false" aria-controls="lang-menu" aria-label="Aktuelle Sprache: Deutsch">
+            <span aria-hidden="true">DE</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <ul class="lang__menu" id="lang-menu"><li><a href="../../it/documentazione/stacking.html" lang="it" hreflang="it"><span>Italiano</span><span class="lang__code" aria-hidden="true">IT</span></a></li><li><a href="../../en/documentazione/stacking.html" lang="en" hreflang="en"><span>English</span><span class="lang__code" aria-hidden="true">EN</span></a></li><li><a href="../../es/documentazione/stacking.html" lang="es" hreflang="es"><span>Español</span><span class="lang__code" aria-hidden="true">ES</span></a></li><li><a href="../../fr/documentazione/stacking.html" lang="fr" hreflang="fr"><span>Français</span><span class="lang__code" aria-hidden="true">FR</span></a></li><li><a href="stacking.html" lang="de" hreflang="de" aria-current="true"><span>Deutsch</span><span class="lang__code" aria-hidden="true">DE</span></a></li></ul>
+        </div>
+        <a class="btn btn--primary nav-download" href="../download/index.html">Download</a>
+        <button class="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false"
+          aria-label="Menü öffnen" data-label-open="Menü öffnen" data-label-close="Menü schließen">
+          <svg class="icon menu-toggle__open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h16"/><path d="M4 6h16"/><path d="M4 18h16"/></svg>
+          <svg class="icon menu-toggle__close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+</header>
+<div class="menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Navigationsmenü">
+  <nav class="menu__nav" aria-label="Seiten der Website"><a class="menu__link" href="../home/index.html">Startseite</a><a class="menu__link" href="../funzionalita/index.html">Funktionen</a><a class="menu__link" href="index.html" aria-current="page">Dokumentation</a></nav>
+</div>
+<main class="page" id="contenuto">
+  <div class="wrap">
+    <header class="page-head">
+      <p class="eyebrow">AstroT / Dokumentation / Von den Einzelbildern zum gestapelten Bild</p>
+      <h1>Von den Einzelbildern zum gestapelten Bild</h1>
+      <p class="lead">Eine einzelne Aufnahme ist verrauscht: Das nutzbare Signal ist schwach und das Rauschen überdeckt es. Stacking richtet viele Aufnahmen aus und kombiniert sie zu einem Bild mit mehr Signal und weniger Rauschen. Dieser Leitfaden führt durch den gesamten Ablauf in AstroT, von der Umwandlung der RAW-Dateien bis zum gestapelten Bild, mit den Menüs, Fenstern und Standardwerten der App.</p>
+      <a class="back-link" href="index.html">← Zurück zur Dokumentation</a>
+    </header>
+    <div class="guide">
+      <nav class="guide__index" aria-label="Inhalt der Anleitung">
+        <h2>In dieser Anleitung</h2>
+        <ol><li><a href="#prima">Bevor du beginnst</a></li><li><a href="#convert">RAW-Dateien in FITS umwandeln</a></li><li><a href="#calibrazione">Einzelbilder kalibrieren</a></li><li><a href="#registrazione">Registrieren: Sterne ausrichten</a></li><li><a href="#impilare">Stapeln</a></li><li><a href="#altre">Weitere Einträge im Menü Stacking</a></li></ol>
+      </nav>
+      <article class="guide__content">
+      <section class="guide__section" id="prima">
+        <h2>Bevor du beginnst</h2>
+<p>Halte die Aufnahmen in einem Ordner für die Sitzung. Wenn möglich, lege Darks, Flats und Bias-Aufnahmen in getrennte Ordner: Das vereinfacht die Kalibrierung. Die Schritte folgen dieser Reihenfolge; jeder erzeugt Dateien, die der nächste verwendet.</p>
+<ul class="list"><li>Wandle RAW-Dateien in FITS um, nur wenn die Kamera im RAW-Format speichert (CR2, NEF, ARW, DNG und ähnliche).</li><li>Kalibriere die Lights mit Darks, Flats und Bias.</li><li>Registriere die kalibrierten Einzelbilder, um ihre Sterne auszurichten.</li><li>Stapele die registrierten Einzelbilder.</li></ul>
+      </section>
+      <section class="guide__section" id="convert">
+        <h2>RAW-Dateien in FITS umwandeln</h2>
+<p>Speichert die Kamera im RAW-Format, wandle die Dateien zuerst um. Öffne <strong>Stacking &gt; Konvertiere RAW zu FITS...</strong> Das Fenster heißt <strong>RAW-Dateien in FITS konvertieren</strong>.</p>
+<ul class="list"><li><strong>Dateien hinzufügen...</strong> lädt die Dateien. <strong>Entfernen</strong> löscht die ausgewählten, <strong>Alles löschen</strong> leert die Liste. Mit Umschalt wählst du einen Zeilenbereich; mit Cmd oder Strg fügst du sie einzeln hinzu.</li><li><strong>Ausgabeverzeichnis</strong>: Bleibt es leer, verwendet das Fenster denselben Ordner wie die Originaldateien („Wie Eingabedateien“). <strong>Durchsuchen...</strong> wählt einen anderen Ordner.</li><li><strong>Ausgabeformat</strong>: FITS (Standard), XISF oder TIFF.</li><li><strong>Bittiefe</strong>: 16 Bit oder 32 Bit float. Der Standard ist 32 Bit float.</li><li><strong>Debayering anwenden (Farbkameras)</strong>: standardmäßig aktiv. Lass es bei einer Farbkamera aktiv; bei einer Monochromkamera schalte es aus.</li></ul>
+<p>Klicke auf <strong>Konvertieren</strong>.</p>
+<aside class="note" aria-label="Hinweis"><div class="note__title"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><strong>Hinweis</strong></div><p>Wähle 32 Bit float, um in den folgenden Schritten die volle Genauigkeit zu behalten.</p></aside>
+      </section>
+      <section class="guide__section" id="calibrazione">
+        <h2>Einzelbilder kalibrieren</h2>
+<p>Die Kalibrierung entfernt von den Lights die Defekte des Sensors und der Optik: das thermische Rauschen (Dark), Staub und Vignettierung (Flat) und das Ausleserauschen (Bias). Öffne <strong>Stacking &gt; Preprocessing (Kalibrierung)...</strong> Das Fenster heißt <strong>Bildkalibrierung</strong>.</p>
+<h3>Master-Frames</h3>
+<p>Ein Master ist ein Referenzbild, das aus mehreren Bildern desselben Typs entsteht. Für jeden Typ (Bias, Dark, Flat) hat das Fenster ein Feld: Mit <strong>...</strong> wählst du einen vorhandenen Master, mit <strong>Erstellen</strong> baust du einen neuen, indem du die ausgewählten Bilder mit Abweisung 3 3 stapelst.</p>
+<ul class="list"><li><strong>Dark für Flat</strong> (optional): ein Dark mit derselben Belichtung wie die Flats. Wenn du es angibst, werden die Flats zuerst mit diesem Dark kalibriert.</li></ul>
+<h3>Kalibrierungsoptionen</h3>
+<ul class="list"><li><strong>Bias-Kalibrierung verwenden</strong>, <strong>Dark-Kalibrierung verwenden</strong>, <strong>Flat-Kalibrierung verwenden</strong>: standardmäßig aktiv. Deaktiviere sie nur, wenn du den passenden Master nicht hast.</li><li><strong>Dark-Skalierung optimieren</strong>: passt die Skalierung des Darks an die Aufnahmen an. Standardmäßig aus.</li><li><strong>Kosmetische Korrektur</strong>: standardmäßig aktiv. Korrigiert heiße und kalte Pixel mit dem Master-Dark. Das Heiße Sigma beginnt bei 3.0. Das Kalte Sigma beginnt bei 0.0, was die Erkennung kalter Pixel deaktiviert.</li><li><strong>Debayer</strong>: in diesem Fenster standardmäßig aus. Bei einer Farbkamera aktiviere es und wähle das Sensormuster (RGGB, BGGR, GBRG, GRBG oder X-Trans 1-4) und den Algorithmus (Bilinear, VNG oder Super Pixel).</li><li><strong>CFA angleichen</strong>: gleicht die Kanäle des Farbsensors aus.</li><li><strong>Banding korrigieren</strong> korrigiert horizontale Streifen des Sensors. <strong>Defekte Zeilen korrigieren</strong> korrigiert fehlerhafte Zeilen. <strong>X-Trans korrigieren</strong> korrigiert die Autofokuspixel von Fuji-X-Trans-Sensoren.</li><li><strong>Bias-Wert</strong> und <strong>Sockel</strong>: Lass sie auf 0, wenn du einen echten Bias-Master verwendest. Der Bias-Wert ist ein synthetischer Offset in ADU; der Sockel ist ein Wert, der nach der Dark-Subtraktion addiert wird.</li></ul>
+<h3>Zu kalibrierende Lights</h3>
+<p>Füge die Lights mit <strong>Dateien hinzufügen...</strong> hinzu oder verwende die Bilder eines Ordners. Das Standardpräfix ist <strong>pp_</strong>. Kalibrierte Bilder landen im Ordner <strong>astrot_process</strong> innerhalb des Lights-Ordners, außer du gibst einen anderen Ausgabeordner an.</p>
+<p>Klicke auf <strong>Kalibrierung starten</strong>. Jeder kalibrierte Light wird mit pp_ vor dem ursprünglichen Namen gespeichert.</p>
+      </section>
+      <section class="guide__section" id="registrazione">
+        <h2>Registrieren: Sterne ausrichten</h2>
+<p>Während der Sitzung wandert die Montierung und das Feld dreht sich. Die Registrierung richtet die Sterne jedes Bildes auf ein Referenzbild aus, damit das Stacking die Sterne nicht verwischt. Öffne <strong>Stacking &gt; Registrierung (Sternausrichtung)...</strong> Das Fenster heißt <strong>Bildregistrierung</strong>.</p>
+<ol class="steps"><li><strong>Bilder laden</strong><p>klicke auf <strong>Bilder laden...</strong> und wähle die kalibrierten Bilder mit dem Präfix pp_.</p></li><li><strong>Referenz wählen</strong><p>wähle eine Zeile der Tabelle aus und klicke auf <strong>Referenz setzen</strong>. Die Anzeige Referenz zeigt die Nummer des gewählten Bildes. <strong>Auto</strong> wählt das Bild mit den meisten Sternen aus dem letzten Lauf; gibt es keinen früheren Lauf, nimmt es das erste. Eine gute Referenz ist ein scharfes Bild mit vielen Sternen und ohne Wolken.</p></li><li><strong>Parameter einstellen</strong><p><strong>Erkennungs-Sigma</strong> (Standard 4.0) ist die Schwelle zur Sternerkennung, in Sigma über dem Hintergrund: Niedrigere Werte finden mehr Sterne, auch schwache. <strong>Min Sterne</strong> (Standard 20) und <strong>Max Sterne</strong> (Standard 500) legen fest, wie viele Sterne verwendet werden. <strong>Rotation erlauben</strong> ist standardmäßig aktiv und korrigiert auch die Feldrotation; schalte es nur aus, wenn sich die Montierung nicht dreht. <strong>Hohe Präzision (Subpixel)</strong> ist standardmäßig aktiv und verwendet eine genauere Lanczos4-Interpolation statt der linearen.</p></li><li><strong>Starten</strong><p>klicke auf <strong>Registrierung starten</strong>. Das Ergebnis sind die Bilder mit dem Präfix <strong>r_</strong> im Ordner astrot_process.</p></li></ol>
+<p>Die Tabelle zeigt für jedes Bild die Verschiebung und die Anzahl gefundener Sterne. Ein Bild, in dem keine Sterne erkannt werden, wurde nicht ausgerichtet: Prüfe es vor dem Stapeln oder schließe es aus.</p>
+      </section>
+      <section class="guide__section" id="impilare">
+        <h2>Stapeln</h2>
+<p>Öffne <strong>Stacking &gt; Stacking...</strong>. Das Fenster heißt <strong>Bild-Stacking</strong> und nutzt den Reiter <strong>Bilder</strong>. Die anderen Reiter, <strong>Analyse</strong> und <strong>Komet</strong>, dienen der Analyse und Kometen.</p>
+<h3>Sequenz und Filter</h3>
+<ul class="list"><li><strong>Ordner laden...</strong> lädt die Bilder des Ordners. <strong>Alles auswählen</strong> und <strong>Alles abwählen</strong> schließen alle Bilder ein oder aus. Ein abgewähltes Bild fließt nicht in den Stapel ein.</li><li><strong>Filter</strong> legt fest, welche Bilder verwendet werden: Alle Bilder (Standard), Ausgewählt oder das beste nach dem gewählten Kriterium (Beste FWHM, Beste gewichtete FWHM, Beste Rundheit, Beste Helligkeit, Beste Sternanzahl, Beste Qualität).</li></ul>
+<h3>Qualitätsfilter</h3>
+<p>Aktiviere <strong>Bilder außerhalb der Grenzen verwerfen</strong>, um die schlechtesten Bilder zu entfernen. Du kannst eine maximale FWHM, eine minimale Rundheit, einen maximalen Hintergrund und eine minimale Sternanzahl festlegen. Der Wert 0 deaktiviert die jeweilige Grenze.</p>
+<h3>Stacking-Parameter</h3>
+<ul class="list"><li><strong>Methode</strong>: Wähle <strong>Mittelwert</strong>, um die Abweisung zu nutzen. Die Standardmethode des Fensters ist <strong>Summe</strong>, nicht Mittelwert.</li><li><strong>Rejection</strong> (nur aktiv bei Methode = Mittelwert): Wähle <strong>Sigma-Median</strong>. Beim Öffnen zeigt das Fenster <strong>Winsorisiertes Sigma</strong>, den Standardwert der App. Der Mittelpunkt der Abweisung ist der Median statt des Mittelwerts. <strong>Sigma Niedrig</strong> und <strong>Sigma Hoch</strong> beginnen bei 3.00: Senke sie, um mehr abzuweisen, erhöhe sie, um weniger abzuweisen.</li><li><strong>Normalisierung</strong>: Standard ist <strong>Additiv + Skalierung</strong>. Sie bringt die Bilder vor dem Kombinieren auf dieselbe Helligkeit. Verfügbar nur mit Mittelwert oder Median, nicht mit Summe.</li><li><strong>Gewichtung</strong> (nur bei Mittelwert): None, Sternanzahl, FWHM, Rauschen, Stack-Anzahl. Sie gewichtet die Bilder nach ihrer Qualität.</li></ul>
+<aside class="note" aria-label="Median ohne Abweisung"><div class="note__title"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><strong>Median ohne Abweisung</strong></div><p>Für den Median ohne Abweisung wähle Methode = Median. Dann ist die Option Abweisung deaktiviert: Die App wendet mit dem Median keine Abweisung an.</p></aside>
+<h3>Optionen</h3>
+<ul class="list"><li><strong>Rejection-Maps erstellen</strong>: erstellt Karten der abgewiesenen Pixel. Wirkt nur, wenn die Abweisung aktiv ist.</li><li><strong>Überblendung</strong>: weicht die Ränder dort auf, wo sich Bilder überlappen.</li><li><strong>Normalisiere bei Überlappungen</strong>: normalisiert in den Bereichen, in denen sich die Bilder überlappen.</li><li><strong>Framing maximieren</strong>: behält jeden Pixel jedes registrierten Bildes.</li><li><strong>2x hochskalieren beim Stapeln</strong>: verdoppelt das Endbild ohne Drizzle-Kernel.</li><li><strong>Debayer (CFA Bilder)</strong>, <strong>Banding korrigieren</strong>, <strong>Defekte Zeilen korrigieren</strong>: dieselben Korrekturen wie bei der Kalibrierung, falls du sie noch nicht angewendet hast.</li><li><strong>32-Bit Ausgabe</strong>: speichert mit 32-Bit-Genauigkeit. Standardmäßig aktiv.</li><li><strong>Ausgabe auf [0,1] normalisieren</strong>: bringt das Endbild in den Bereich von 0 bis 1.</li><li><strong>RGB-Kanäle angleichen</strong>: gleicht die Farbkanäle aus.</li></ul>
+<p>Klicke auf <strong>Stacking starten</strong>.</p>
+<h3>Ergebnis</h3>
+<p>Im Feld <strong>Speichern unter:</strong> legst du die Ausgabedatei fest. Standard ist <strong>ergebnis_gestackt.fit</strong>. Ändere Name oder Ordner bei Bedarf.</p>
+<p>Bilder unterschiedlicher Größe lassen sich ohne Registrierung nicht stapeln: Registriere sie zuerst.</p>
+      </section>
+      <section class="guide__section" id="altre">
+        <h2>Weitere Einträge im Menü Stacking</h2>
+<ul class="list"><li><strong>Live-Stacking...</strong> stapelt die Bilder, sobald sie in einem Ordner ankommen. Nützlich während der Sitzung.</li><li><strong>Skript ausführen...</strong> führt ein Automatisierungsskript aus.</li></ul>
+      </section>
+        <p><a href="index.html">Zurück zur Dokumentation <span aria-hidden="true">→</span></a></p>
+      </article>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <div>
+      <p class="site-footer__name"><img class="site-footer__logo" src="../../assets/img/logo.svg" alt="" width="736" height="701"><span class="brand">Astro<span class="brand__accent">T</span></span></p>
+      <p class="site-footer__tagline">Kostenlose Open-Source-Bearbeitung für die Astrofotografie.</p>
+    </div>
+    <div class="site-footer__links">
+      <nav aria-label="Links im Seitenfuß"><ul><li><a href="../home/index.html">Startseite</a></li><li><a href="../funzionalita/index.html">Funktionen</a></li><li><a href="index.html">Dokumentation</a></li><li><a href="../download/index.html">Download</a></li><li><a href="https://github.com/Ft2801/AstroT">GitHub</a></li><li><a href="mailto:fabiot2801@gmail.com">Email</a></li></ul></nav>
+      <p class="site-footer__copy">Copyright © <span data-current-year>2026</span> Fabio Tempera</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
