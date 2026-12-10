@@ -58,3 +58,15 @@ Il tag di verifica `google-site-verification` è nel `<head>` di `index.html` (h
 | `maskable-512.png` | 512 px | Icona adattiva Android |
 
 Tutte le icone derivano dal logo SVG ufficiale di AstroT (`assets/img/logo.svg`).
+
+## Parole chiave
+
+- Le variazioni per pagina e per lingua sono in [`seo-parole-chiave.md`](seo-parole-chiave.md).
+- Ogni pagina originale ha `<meta name="keywords">` con il pool comune della lingua più le
+  variazioni specifiche; `title` e `description` sono estesi con la parola chiave primaria
+  (≤70 e ≤160 caratteri) e sincronizzati con `og:*` e `twitter:*`.
+
+- JSON-LD aggiuntivo: `BreadcrumbList` su tutte le pagine interne, `SoftwareApplication`
+  nelle pagine Download, `TechArticle` nelle guide, `FAQPage` nelle cinque pagine `/faq/`
+  (13 domande per lingua).
+- Al nuovo contenuto va aggiornato `lastmod` in `sitemap.xml` (ultima compilazione:2026-12-10).
