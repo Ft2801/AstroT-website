@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AstroT · Astrométrie et calibration des couleurs — Coordonnées et couleurs fidèles</title>
+<meta name="description" content="Comment résoudre une image par astrométrie avec le solveur natif ou ASTAP dans AstroT et calibrer sa couleur avec PCC ou SPCC.">
+<meta name="keywords" content="logiciel astrophotographie, astrophotographie gratuite, traitement d'images astronomiques, traitement d'images du ciel, deep sky processing, logiciel de traitement d'images, AstroT, logiciel gratuit, open source, gratuit, Windows macOS Linux, logiciel d'empilement d'images, empilement d’images, alignement des poses, calibration flat dark bias, enregistrement des étoiles, drizzle, rejet des valeurs aberrantes, SER, AVI, réduire le bruit">
+<meta name="author" content="Fabio Tempera">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#0d0d0d">
+<meta name="color-scheme" content="dark">
+<meta name="format-detection" content="telephone=no">
+<meta name="application-name" content="AstroT">
+<meta name="apple-mobile-web-app-title" content="AstroT">
+<link rel="canonical" href="https://ft2801.github.io/AstroT-website/fr/documentazione/plate-solving.html">
+<link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/plate-solving.html">
+<link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/plate-solving.html">
+<link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/plate-solving.html">
+<link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/plate-solving.html">
+<link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/plate-solving.html">
+<link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/plate-solving.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AstroT">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://ft2801.github.io/AstroT-website/fr/documentazione/plate-solving.html">
+<meta property="og:title" content="AstroT · Astrométrie et calibration des couleurs — Coordonnées et couleurs fidèles">
+<meta property="og:description" content="Comment résoudre une image par astrométrie avec le solveur natif ou ASTAP dans AstroT et calibrer sa couleur avec PCC ou SPCC.">
+<meta property="og:image" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta property="og:image:secure_url" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AstroT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AstroT · Astrométrie et calibration des couleurs — Coordonnées et couleurs fidèles">
+<meta name="twitter:description" content="Comment résoudre une image par astrométrie avec le solveur natif ou ASTAP dans AstroT et calibrer sa couleur avec PCC ou SPCC.">
+<meta name="twitter:image" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta name="twitter:image:alt" content="AstroT">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../../favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<link rel="manifest" href="../../site.webmanifest">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://ft2801.github.io/AstroT-website/#website","url":"https://ft2801.github.io/AstroT-website/","name":"AstroT","inLanguage":"fr","publisher":{"@id":"https://ft2801.github.io/AstroT-website/#person"}},{"@type":"WebPage","@id":"https://ft2801.github.io/AstroT-website/fr/documentazione/plate-solving.html#webpage","url":"https://ft2801.github.io/AstroT-website/fr/documentazione/plate-solving.html","name":"AstroT · Astrométrie et calibration des couleurs — Coordonnées et couleurs fidèles","description":"Comment résoudre une image par astrométrie avec le solveur natif ou ASTAP dans AstroT et calibrer sa couleur avec PCC ou SPCC.","inLanguage":"fr","isPartOf":{"@id":"https://ft2801.github.io/AstroT-website/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://ft2801.github.io/AstroT-website/fr/home/index.html"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://ft2801.github.io/AstroT-website/fr/documentazione/index.html"},{"@type":"ListItem","position":3,"name":"Astrométrie et calibration des couleurs","item":"https://ft2801.github.io/AstroT-website/fr/documentazione/plate-solving.html"}]},{"@type":"TechArticle","headline":"Astrométrie et calibration des couleurs","description":"Comment résoudre une image par astrométrie avec le solveur natif ou ASTAP dans AstroT et calibrer sa couleur avec PCC ou SPCC.","inLanguage":"fr","dateModified":"2026-12-19","author":{"@type":"Person","name":"Fabio Tempera"},"publisher":{"@type":"Organization","name":"AstroT","logo":{"@type":"ImageObject","url":"https://ft2801.github.io/AstroT-website/assets/img/logo.svg"}},"mainEntityOfPage":"https://ft2801.github.io/AstroT-website/fr/documentazione/plate-solving.html"}]}</script>
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preload" href="../../assets/fonts/space-grotesk-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="../../assets/fonts/space-grotesk-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/basecoat.min.css">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<script src="../../assets/js/lenis.min.js" defer></script>
+<script src="../../assets/js/main.js" defer></script>
+</head>
+<body class="page-guida plate-solving">
+<div class="preloader" id="preloader" role="status">
+  <span class="visually-hidden">Caricamento</span>
+  <span class="spinner" aria-hidden="true"></span>
+</div>
+<header class="site-header">
+  <nav class="navbar" aria-label="Navigation">
+    <div class="wrap navbar__inner">
+      <a class="brand" href="../home/index.html">Astro<span class="brand__accent">T</span></a>
+      <ul class="navlinks"><li><a href="../home/index.html">Accueil</a></li><li><a href="../funzionalita/index.html">Fonctionnalités</a></li><li><a href="index.html" aria-current="page">Documentation</a></li><li><a href="../faq/index.html">FAQ</a></li></ul>
+      <div class="nav-actions">
+        <div class="lang" data-language>
+          <button class="lang__toggle" type="button" aria-expanded="false" aria-controls="lang-menu" aria-label="Langue actuelle : français">
+            <span aria-hidden="true">FR</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <ul class="lang__menu" id="lang-menu"><li><a href="../../it/documentazione/plate-solving.html" lang="it" hreflang="it"><span>Italiano</span><span class="lang__code" aria-hidden="true">IT</span></a></li><li><a href="../../en/documentazione/plate-solving.html" lang="en" hreflang="en"><span>English</span><span class="lang__code" aria-hidden="true">EN</span></a></li><li><a href="../../es/documentazione/plate-solving.html" lang="es" hreflang="es"><span>Español</span><span class="lang__code" aria-hidden="true">ES</span></a></li><li><a href="plate-solving.html" lang="fr" hreflang="fr" aria-current="true"><span>Français</span><span class="lang__code" aria-hidden="true">FR</span></a></li><li><a href="../../de/documentazione/plate-solving.html" lang="de" hreflang="de"><span>Deutsch</span><span class="lang__code" aria-hidden="true">DE</span></a></li></ul>
+        </div>
+        <a class="btn btn--primary nav-download" href="../download/index.html">Téléchargement</a>
+        <button class="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false"
+          aria-label="Ouvrir le menu" data-label-open="Ouvrir le menu" data-label-close="Fermer le menu">
+          <svg class="icon menu-toggle__open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h16"/><path d="M4 6h16"/><path d="M4 18h16"/></svg>
+          <svg class="icon menu-toggle__close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+</header>
+<div class="menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu de navigation">
+  <nav class="menu__nav" aria-label="Pages du site"><a class="menu__link" href="../home/index.html">Accueil</a><a class="menu__link" href="../funzionalita/index.html">Fonctionnalités</a><a class="menu__link" href="index.html" aria-current="page">Documentation</a><a class="menu__link" href="../faq/index.html">FAQ</a></nav>
+</div>
+<main class="page" id="contenuto">
+  <div class="wrap">
+    <header class="page-head">
+      <p class="eyebrow">AstroT / Documentation / Astrométrie et calibration des couleurs</p>
+      <h1>Astrométrie et calibration des couleurs</h1>
+      <p class="lead">La résolution astrométrique reconnaît les étoiles de l’image et calcule ses coordonnées exactes sur le ciel (WCS). Avec les coordonnées, AstroT peut calibrer les couleurs par rapport à un catalogue, annoter l’image et construire des mosaïques.</p>
+      <a class="back-link" href="index.html">← Retour à la Documentation</a>
+    </header>
+    <div class="guide">
+      <nav class="guide__index" aria-label="Index du guide">
+        <h2>Dans ce guide</h2>
+        <ol><li><a href="#solver">Choisir le solveur</a></li><li><a href="#risolvere">Résoudre l’image</a></li><li><a href="#colore">Calibrer la couleur</a></li><li><a href="#altro">Autres outils qui utilisent les coordonnées</a></li></ol>
+      </nav>
+      <article class="guide__content">
+      <section class="guide__section" id="solver">
+        <h2>Choisir le solveur</h2>
+<ul class="list"><li><strong>Solveur natif</strong> (par défaut) : compare les étoiles au catalogue Gaia en ligne ; il demande donc une connexion internet, le centre approximatif du champ et l’échelle des pixels.</li><li><strong>ASTAP</strong> : résout hors ligne avec sa propre base d’étoiles, même sans centre connu. Il s’installe à part : dans Paramètres, section <strong>Chemins et Intégrations</strong>, indiquez <strong>Exécutable ASTAP</strong> et <strong>Dossier de la Base de Données ASTAP</strong>.</li></ul>
+      </section>
+      <section class="guide__section" id="risolvere">
+        <h2>Résoudre l’image</h2>
+<p>Avec l’image ouverte, ouvrez <strong>Traitement &gt; Astrométrie et Photométrie &gt; Résolution Astrométrique</strong>. La fenêtre s’appelle <strong>Résolution Astrométrique</strong>.</p>
+<ol class="steps"><li><strong>Le centre</strong><p>écrivez le nom de l’objet (par exemple M31) et cliquez sur <strong>Chercher Simbad</strong>, ou écrivez AD et Déc en degrés. Si l’en-tête du fichier a déjà des coordonnées, elles y sont lues.</p></li><li><strong>Solveur et rayon</strong><p>choisissez le solveur dans <strong>Moteur du Solveur</strong> et le rayon de recherche dans <strong>Rayon Recherche (deg)</strong> (par défaut 3.0).</p></li><li><strong>L’échelle</strong><p>dans le groupe <strong>Paramètres Optiques</strong> indiquez <strong>Longueur Focale (mm)</strong> et <strong>Taille de pixel (um)</strong>, puis <strong>Calculer</strong> calcule l’échelle en secondes d’arc par pixel.</p></li><li><strong>Résolvez</strong><p>cliquez sur <strong>Résoudre</strong>. À la fin l’image contient les coordonnées WCS.</p></li></ol>
+      </section>
+      <section class="guide__section" id="colore">
+        <h2>Calibrer la couleur</h2>
+<p>Avec les coordonnées WCS deux calibrations sont disponibles, dans le menu Traitement &gt; Gestion des Couleurs :</p>
+<ul class="list"><li>Calibration Photométrique Couleur (PCC) : compare les couleurs des étoiles au catalogue Gaia DR3 (par défaut) ou à un catalogue local. Cliquez sur <strong>Exécuter PCC</strong>.</li><li>Étalonnage des couleurs spectrophotométrique (SPCC) : utilise les courbes de transmission des filtres et la sensibilité du capteur. Choisissez capteur et filtres dans le groupe <strong>Équipement / Filtres</strong>, vérifiez-les avec <strong>Ouvrir le Visualiseur Spectral</strong> et cliquez sur <strong>Appliquer</strong>.</li></ul>
+<aside class="note" aria-label="Avant la couleur"><div class="note__title"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><strong>Avant la couleur</strong></div><p>Calibrez la couleur sur l’image encore linéaire, après avoir retiré le gradient du fond. Les détails des deux fenêtres sont dans le guide “Étirement et couleur”.</p></aside>
+      </section>
+      <section class="guide__section" id="altro">
+        <h2>Autres outils qui utilisent les coordonnées</h2>
+<ul class="list"><li><strong>Traitement &gt; Astrométrie et Photométrie &gt; Annotateur d'Image</strong> : marque les objets des catalogues Messier, NGC, IC et autres, la grille de coordonnées et les constellations.</li><li><strong>Traitement &gt; Astrométrie et Photométrie &gt; Mosaïque WCS</strong> : assemble plusieurs images résolues en une mosaïque.</li></ul>
+      </section>
+        <p><a href="index.html">Retour à la Documentation <span aria-hidden="true">→</span></a></p>
+      </article>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <div>
+      <p class="site-footer__name"><img class="site-footer__logo" src="../../assets/img/logo.svg" alt="" width="736" height="701"><span class="brand">Astro<span class="brand__accent">T</span></span></p>
+      <p class="site-footer__tagline">Traitement astrophotographique gratuit et open source.</p>
+    </div>
+    <div class="site-footer__links">
+      <nav aria-label="Liens de pied de page"><ul><li><a href="../home/index.html">Accueil</a></li><li><a href="../funzionalita/index.html">Fonctionnalités</a></li><li><a href="index.html">Documentation</a></li><li><a href="../faq/index.html">FAQ</a></li><li><a href="../download/index.html">Téléchargement</a></li><li><a href="https://github.com/Ft2801/AstroT">GitHub</a></li><li><a href="mailto:fabiot2801@gmail.com">Email</a></li></ul></nav>
+      <p class="site-footer__copy">Copyright © <span data-current-year>2026</span> Fabio Tempera</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

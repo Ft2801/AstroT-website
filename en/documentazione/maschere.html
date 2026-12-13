@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AstroT · Masks — Working on one area</title>
+<meta name="description" content="How to create, apply and invert masks in AstroT to process only the stars, the background or one colour.">
+<meta name="keywords" content="astrophotography software, free astrophotography software, open source astrophotography, astronomical image processing, image processing software, deep sky image processing, astro image processing, processing astronomical images, AstroT, free image processing, freeware, Windows macOS Linux, image stacking software, plate solving software, image stacking, frame alignment, flat dark bias calibration, star registration, drizzle, outlier rejection, SER, AVI, combine exposures, reduce noise">
+<meta name="author" content="Fabio Tempera">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#0d0d0d">
+<meta name="color-scheme" content="dark">
+<meta name="format-detection" content="telephone=no">
+<meta name="application-name" content="AstroT">
+<meta name="apple-mobile-web-app-title" content="AstroT">
+<link rel="canonical" href="https://ft2801.github.io/AstroT-website/en/documentazione/maschere.html">
+<link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/maschere.html">
+<link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/maschere.html">
+<link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/maschere.html">
+<link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/maschere.html">
+<link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/maschere.html">
+<link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/maschere.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AstroT">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://ft2801.github.io/AstroT-website/en/documentazione/maschere.html">
+<meta property="og:title" content="AstroT · Masks — Working on one area">
+<meta property="og:description" content="How to create, apply and invert masks in AstroT to process only the stars, the background or one colour.">
+<meta property="og:image" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta property="og:image:secure_url" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AstroT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AstroT · Masks — Working on one area">
+<meta name="twitter:description" content="How to create, apply and invert masks in AstroT to process only the stars, the background or one colour.">
+<meta name="twitter:image" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta name="twitter:image:alt" content="AstroT">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../../favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<link rel="manifest" href="../../site.webmanifest">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://ft2801.github.io/AstroT-website/#website","url":"https://ft2801.github.io/AstroT-website/","name":"AstroT","inLanguage":"en","publisher":{"@id":"https://ft2801.github.io/AstroT-website/#person"}},{"@type":"WebPage","@id":"https://ft2801.github.io/AstroT-website/en/documentazione/maschere.html#webpage","url":"https://ft2801.github.io/AstroT-website/en/documentazione/maschere.html","name":"AstroT · Masks — Working on one area","description":"How to create, apply and invert masks in AstroT to process only the stars, the background or one colour.","inLanguage":"en","isPartOf":{"@id":"https://ft2801.github.io/AstroT-website/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ft2801.github.io/AstroT-website/en/home/index.html"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://ft2801.github.io/AstroT-website/en/documentazione/index.html"},{"@type":"ListItem","position":3,"name":"Masks","item":"https://ft2801.github.io/AstroT-website/en/documentazione/maschere.html"}]},{"@type":"TechArticle","headline":"Masks","description":"How to create, apply and invert masks in AstroT to process only the stars, the background or one colour.","inLanguage":"en","dateModified":"2026-12-19","author":{"@type":"Person","name":"Fabio Tempera"},"publisher":{"@type":"Organization","name":"AstroT","logo":{"@type":"ImageObject","url":"https://ft2801.github.io/AstroT-website/assets/img/logo.svg"}},"mainEntityOfPage":"https://ft2801.github.io/AstroT-website/en/documentazione/maschere.html"}]}</script>
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preload" href="../../assets/fonts/space-grotesk-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="../../assets/fonts/space-grotesk-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/basecoat.min.css">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<script src="../../assets/js/lenis.min.js" defer></script>
+<script src="../../assets/js/main.js" defer></script>
+</head>
+<body class="page-guida maschere">
+<div class="preloader" id="preloader" role="status">
+  <span class="visually-hidden">Caricamento</span>
+  <span class="spinner" aria-hidden="true"></span>
+</div>
+<header class="site-header">
+  <nav class="navbar" aria-label="Navigation">
+    <div class="wrap navbar__inner">
+      <a class="brand" href="../home/index.html">Astro<span class="brand__accent">T</span></a>
+      <ul class="navlinks"><li><a href="../home/index.html">Home</a></li><li><a href="../funzionalita/index.html">Features</a></li><li><a href="index.html" aria-current="page">Documentation</a></li><li><a href="../faq/index.html">FAQ</a></li></ul>
+      <div class="nav-actions">
+        <div class="lang" data-language>
+          <button class="lang__toggle" type="button" aria-expanded="false" aria-controls="lang-menu" aria-label="Current language: English">
+            <span aria-hidden="true">EN</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <ul class="lang__menu" id="lang-menu"><li><a href="../../it/documentazione/maschere.html" lang="it" hreflang="it"><span>Italiano</span><span class="lang__code" aria-hidden="true">IT</span></a></li><li><a href="maschere.html" lang="en" hreflang="en" aria-current="true"><span>English</span><span class="lang__code" aria-hidden="true">EN</span></a></li><li><a href="../../es/documentazione/maschere.html" lang="es" hreflang="es"><span>Español</span><span class="lang__code" aria-hidden="true">ES</span></a></li><li><a href="../../fr/documentazione/maschere.html" lang="fr" hreflang="fr"><span>Français</span><span class="lang__code" aria-hidden="true">FR</span></a></li><li><a href="../../de/documentazione/maschere.html" lang="de" hreflang="de"><span>Deutsch</span><span class="lang__code" aria-hidden="true">DE</span></a></li></ul>
+        </div>
+        <a class="btn btn--primary nav-download" href="../download/index.html">Download</a>
+        <button class="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false"
+          aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu">
+          <svg class="icon menu-toggle__open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h16"/><path d="M4 6h16"/><path d="M4 18h16"/></svg>
+          <svg class="icon menu-toggle__close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+</header>
+<div class="menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Navigation menu">
+  <nav class="menu__nav" aria-label="Site pages"><a class="menu__link" href="../home/index.html">Home</a><a class="menu__link" href="../funzionalita/index.html">Features</a><a class="menu__link" href="index.html" aria-current="page">Documentation</a><a class="menu__link" href="../faq/index.html">FAQ</a></nav>
+</div>
+<main class="page" id="contenuto">
+  <div class="wrap">
+    <header class="page-head">
+      <p class="eyebrow">AstroT / Documentation / Masks</p>
+      <h1>Masks</h1>
+      <p class="lead">A mask decides where a tool acts: where the mask is white the tool works, where it is black the image stays as it is. This way you can, for example, saturate the nebula without touching the background, or reduce the stars without touching the nebula.</p>
+      <a class="back-link" href="index.html">← Back to Documentation</a>
+    </header>
+    <div class="guide">
+      <nav class="guide__index" aria-label="Guide index">
+        <h2>In this guide</h2>
+        <ol><li><a href="#creare">Creating a mask</a></li><li><a href="#usare">Applying and checking</a></li><li><a href="#esempi">Examples</a></li></ol>
+      </nav>
+      <article class="guide__content">
+      <section class="guide__section" id="creare">
+        <h2>Creating a mask</h2>
+<p>With the image open, open <strong>Mask &gt; Create Mask...</strong> The window is called <strong>Mask Generation</strong>.</p>
+<ul class="list"><li><strong>Mask Type</strong>: Binary, Range Selection, Lightness, Chrominance, Star Mask, or a colour (red, orange, yellow, green, cyan, blue, violet, magenta).</li><li>The tools at the top draw shapes on the image: <strong>Freehand</strong>, <strong>Ellipse</strong>, <strong>Select Entire Image</strong> and <strong>Move/Select</strong>. <strong>Clear Shapes</strong> clears them.</li><li><strong>Edge Blur (px)</strong> softens the edge of the mask.</li><li>With <strong>Range Selection</strong> you set the lower and upper limits, the fuzziness and the inversion; with the colours, the hue fuzziness.</li></ul>
+<p><strong>Mask Preview</strong> shows the mask; press <strong>OK</strong> to create it.</p>
+      </section>
+      <section class="guide__section" id="usare">
+        <h2>Applying and checking</h2>
+<ul class="list"><li><strong>Mask &gt; Apply Mask...</strong> applies a ready-made mask to the active image.</li><li><strong>Mask &gt; Show Overlay</strong> shows the mask over the image, in colour.</li><li><strong>Mask &gt; Invert Mask</strong> inverts it: the protected area becomes the one you work on.</li><li><strong>Mask &gt; Remove Mask</strong> removes it.</li></ul>
+<p>With the mask active, every tool of the Process menu acts only where the mask allows it.</p>
+      </section>
+      <section class="guide__section" id="esempi">
+        <h2>Examples</h2>
+<ul class="list"><li><strong>Reducing the stars</strong>: create a Star Mask and apply a reduction tool or a darkening curve.</li><li><strong>Saturating the nebula</strong>: create a Brightness mask, so the dark background stays neutral.</li><li><strong>Correcting one colour</strong>: create a colour mask and adjust only that hue.</li></ul>
+      </section>
+        <p><a href="index.html">Back to Documentation <span aria-hidden="true">→</span></a></p>
+      </article>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <div>
+      <p class="site-footer__name"><img class="site-footer__logo" src="../../assets/img/logo.svg" alt="" width="736" height="701"><span class="brand">Astro<span class="brand__accent">T</span></span></p>
+      <p class="site-footer__tagline">Free, open-source astrophotography processing.</p>
+    </div>
+    <div class="site-footer__links">
+      <nav aria-label="Footer links"><ul><li><a href="../home/index.html">Home</a></li><li><a href="../funzionalita/index.html">Features</a></li><li><a href="index.html">Documentation</a></li><li><a href="../faq/index.html">FAQ</a></li><li><a href="../download/index.html">Download</a></li><li><a href="https://github.com/Ft2801/AstroT">GitHub</a></li><li><a href="mailto:fabiot2801@gmail.com">Email</a></li></ul></nav>
+      <p class="site-footer__copy">Copyright © <span data-current-year>2026</span> Fabio Tempera</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

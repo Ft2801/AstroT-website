@@ -1,0 +1,6 @@
+# AstroT - https://ft2801.github.io/AstroT-website/
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+Sitemap: https://ft2801.github.io/AstroT-website/sitemap.xml

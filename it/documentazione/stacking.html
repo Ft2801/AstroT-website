@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AstroT · Dai frame all’immagine impilata — Guida allo stacking</title>
+<meta name="description" content="Lo stacking allinea e combina più pose per ridurre il rumore: conversione, calibrazione, registrazione delle stelle e impilamento, spiegati passo passo.">
+<meta name="keywords" content="astrofotografia, software astrofotografia, astrofotografia gratis, free astrophotography software, elaborazione immagini astronomiche, elaborazione immagini del cielo, immagini astronomiche, processing astronomical images, deep sky imaging, cielo profondo, astronomical image processing software, imaging astronomico, AstroT, software gratuito, software gratuito astrofotografia, open source, freeware, gratis, Windows, macOS, Linux, image stacking, stacking immagini, allineamento immagini, calibrazione flat dark bias, registrazione stelle, drizzle, reiezione outlier, SER, AVI, combinare pose, ridurre rumore">
+<meta name="author" content="Fabio Tempera">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#0d0d0d">
+<meta name="color-scheme" content="dark">
+<meta name="format-detection" content="telephone=no">
+<meta name="application-name" content="AstroT">
+<meta name="apple-mobile-web-app-title" content="AstroT">
+<link rel="canonical" href="https://ft2801.github.io/AstroT-website/it/documentazione/stacking.html">
+<link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/stacking.html">
+<link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/stacking.html">
+<link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/stacking.html">
+<link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/stacking.html">
+<link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/stacking.html">
+<link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/stacking.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AstroT">
+<meta property="og:locale" content="it_IT">
+<meta property="og:url" content="https://ft2801.github.io/AstroT-website/it/documentazione/stacking.html">
+<meta property="og:title" content="AstroT · Dai frame all’immagine impilata — Guida allo stacking">
+<meta property="og:description" content="Lo stacking allinea e combina più pose per ridurre il rumore: conversione, calibrazione, registrazione delle stelle e impilamento, spiegati passo passo.">
+<meta property="og:image" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta property="og:image:secure_url" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AstroT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AstroT · Dai frame all’immagine impilata — Guida allo stacking">
+<meta name="twitter:description" content="Lo stacking allinea e combina più pose per ridurre il rumore: conversione, calibrazione, registrazione delle stelle e impilamento, spiegati passo passo.">
+<meta name="twitter:image" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta name="twitter:image:alt" content="AstroT">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../../favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<link rel="manifest" href="../../site.webmanifest">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://ft2801.github.io/AstroT-website/#website","url":"https://ft2801.github.io/AstroT-website/","name":"AstroT","inLanguage":"it","publisher":{"@id":"https://ft2801.github.io/AstroT-website/#person"}},{"@type":"WebPage","@id":"https://ft2801.github.io/AstroT-website/it/documentazione/stacking.html#webpage","url":"https://ft2801.github.io/AstroT-website/it/documentazione/stacking.html","name":"AstroT · Dai frame all’immagine impilata — Guida allo stacking","description":"Lo stacking allinea e combina più pose per ridurre il rumore: conversione, calibrazione, registrazione delle stelle e impilamento, spiegati passo passo.","inLanguage":"it","isPartOf":{"@id":"https://ft2801.github.io/AstroT-website/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ft2801.github.io/AstroT-website/"},{"@type":"ListItem","position":2,"name":"Documentazione","item":"https://ft2801.github.io/AstroT-website/it/documentazione/index.html"},{"@type":"ListItem","position":3,"name":"Dai frame all’immagine impilata","item":"https://ft2801.github.io/AstroT-website/it/documentazione/stacking.html"}]},{"@type":"TechArticle","headline":"Dai frame all’immagine impilata","description":"Lo stacking allinea e combina più pose per ridurre il rumore: conversione, calibrazione, registrazione delle stelle e impilamento, spiegati passo passo.","inLanguage":"it","dateModified":"2026-12-19","author":{"@type":"Person","name":"Fabio Tempera"},"publisher":{"@type":"Organization","name":"AstroT","logo":{"@type":"ImageObject","url":"https://ft2801.github.io/AstroT-website/assets/img/logo.svg"}},"mainEntityOfPage":"https://ft2801.github.io/AstroT-website/it/documentazione/stacking.html"}]}</script>
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preload" href="../../assets/fonts/space-grotesk-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="../../assets/fonts/space-grotesk-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/basecoat.min.css">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<script src="../../assets/js/lenis.min.js" defer></script>
+<script src="../../assets/js/main.js" defer></script>
+</head>
+<body class="page-guida stacking">
+<div class="preloader" id="preloader" role="status">
+  <span class="visually-hidden">Caricamento</span>
+  <span class="spinner" aria-hidden="true"></span>
+</div>
+<header class="site-header">
+  <nav class="navbar" aria-label="Navigazione">
+    <div class="wrap navbar__inner">
+      <a class="brand" href="../../index.html">Astro<span class="brand__accent">T</span></a>
+      <ul class="navlinks"><li><a href="../../index.html">Home</a></li><li><a href="../funzionalita/index.html">Funzionalità</a></li><li><a href="../documentazione/index.html" aria-current="page">Documentazione</a></li><li><a href="../faq/index.html">FAQ</a></li></ul>
+      <div class="nav-actions">
+        <div class="lang" data-language>
+          <button class="lang__toggle" type="button" aria-expanded="false" aria-controls="lang-menu" aria-label="Lingua corrente: italiano">
+            <span aria-hidden="true">IT</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <ul class="lang__menu" id="lang-menu"><li><a href="stacking.html" lang="it" hreflang="it" aria-current="true"><span>Italiano</span><span class="lang__code" aria-hidden="true">IT</span></a></li><li><a href="../../en/documentazione/stacking.html" lang="en" hreflang="en"><span>English</span><span class="lang__code" aria-hidden="true">EN</span></a></li><li><a href="../../es/documentazione/stacking.html" lang="es" hreflang="es"><span>Español</span><span class="lang__code" aria-hidden="true">ES</span></a></li><li><a href="../../fr/documentazione/stacking.html" lang="fr" hreflang="fr"><span>Français</span><span class="lang__code" aria-hidden="true">FR</span></a></li><li><a href="../../de/documentazione/stacking.html" lang="de" hreflang="de"><span>Deutsch</span><span class="lang__code" aria-hidden="true">DE</span></a></li></ul>
+        </div>
+        <a class="btn btn--primary nav-download" href="../download/index.html">Download</a>
+        <button class="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false"
+          aria-label="Apri menu" data-label-open="Apri menu" data-label-close="Chiudi menu">
+          <svg class="icon menu-toggle__open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h16"/><path d="M4 6h16"/><path d="M4 18h16"/></svg>
+          <svg class="icon menu-toggle__close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+</header>
+<div class="menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu di navigazione">
+  <nav class="menu__nav" aria-label="Pagine del sito"><a class="menu__link" href="../../index.html">Home</a><a class="menu__link" href="../funzionalita/index.html">Funzionalità</a><a class="menu__link" href="../documentazione/index.html" aria-current="page">Documentazione</a><a class="menu__link" href="../faq/index.html">FAQ</a></nav>
+</div>
+<main class="page" id="contenuto">
+  <div class="wrap">
+    <header class="page-head">
+      <p class="eyebrow">AstroT / Documentazione / Dai frame all’immagine impilata</p>
+      <h1>Dai frame all’immagine impilata</h1>
+      <p class="lead">Una singola posa è rumorosa: il segnale utile è poco e il rumore lo copre. Lo stacking allinea molte pose e le combina in un’unica immagine, con più segnale e meno rumore. Questa guida segue il flusso completo in AstroT, dalla conversione dei file RAW fino all’immagine impilata, con i menu, le finestre e i valori predefiniti dell’app.</p>
+      <a class="back-link" href="index.html">← Torna alla Documentazione</a>
+    </header>
+    <div class="guide">
+      <nav class="guide__index" aria-label="Indice della guida">
+        <h2>In questa guida</h2>
+        <ol><li><a href="#prima">Prima di cominciare</a></li><li><a href="#convert">Convertire i file RAW in FITS</a></li><li><a href="#calibrazione">Calibrare i frame</a></li><li><a href="#registrazione">Registrare: allineare le stelle</a></li><li><a href="#impilare">Impilare</a></li><li><a href="#altre">Altre voci del menu Stacking</a></li></ol>
+      </nav>
+      <article class="guide__content">
+      <section class="guide__section" id="prima">
+        <h2>Prima di cominciare</h2>
+<p>Tieni le pose in una cartella dedicata alla sessione. Se possibile, tieni anche i dark, i flat e i bias in cartelle separate: semplificano la calibrazione. Le fasi seguono quest’ordine; ciascuna produce file che la successiva usa.</p>
+<ul class="list"><li><strong>Converti</strong> i RAW in FITS, solo se la fotocamera salva in RAW (CR2, NEF, ARW, DNG e simili).</li><li>Calibra i light con dark, flat e bias.</li><li>Registra i frame calibrati, per allinearne le stelle.</li><li>Impila i frame registrati.</li></ul>
+<aside class="note" aria-label="In un solo passaggio"><div class="note__title"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><strong>In un solo passaggio</strong></div><p>Gli script di preprocessing eseguono tutte queste fasi da soli, partendo dalle cartelle biases, darks, flats e lights: vedi la guida “Preprocessing con gli script”.</p></aside>
+      </section>
+      <section class="guide__section" id="convert">
+        <h2>Convertire i file RAW in FITS</h2>
+<p>Se la fotocamera salva in RAW, converti prima i file. Apri <strong>Stacking &gt; Converti RAW in FITS...</strong> La finestra si chiama <strong>Converti file RAW in FITS</strong>.</p>
+<ul class="list"><li><strong>Aggiungi File...</strong> carica i file. <strong>Rimuovi</strong> toglie quelli selezionati, <strong>Cancella Tutto</strong> svuota l’elenco. Con Maiusc selezioni un intervallo di righe; con Cmd o Ctrl le aggiungi una alla volta.</li><li><strong>Cartella Output</strong>: se resta vuota, la finestra usa la stessa cartella dei file originali (Come i file input). <strong>Sfoglia...</strong> sceglie un’altra cartella.</li><li><strong>Formato Output</strong>: FITS (predefinito), XISF o TIFF.</li><li><strong>Profondità Bit</strong>: 16 bit oppure 32 bit float. Il predefinito è 32 bit float.</li><li><strong>Applica debayerizzazione (per camere a colori)</strong>: attiva di default. Lasciala attiva con una camera a colori; disattivala con una monocromatica.</li></ul>
+<p>Premi <strong>Converti</strong>.</p>
+<aside class="note" aria-label="Nota"><div class="note__title"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><strong>Nota</strong></div><p>Scegli 32 bit float per conservare tutta la precisione nelle fasi successive.</p></aside>
+      </section>
+      <section class="guide__section" id="calibrazione">
+        <h2>Calibrare i frame</h2>
+<p>La calibrazione toglie dai light i difetti del sensore e dell’ottica: il rumore termico (dark), la polvere e le vignettature (flat) e il rumore di lettura (bias). Apri <strong>Stacking &gt; Preprocessing (Calibrazione)...</strong> La finestra si chiama <strong>Calibrazione Immagine</strong>.</p>
+<h3>Master di calibrazione</h3>
+<p>Un master è un frame di riferimento ottenuto unendo più frame dello stesso tipo. Per ogni tipo (Bias, Dark, Flat) la finestra ha un campo: il pulsante <strong>...</strong> sceglie un master già esistente, mentre <strong>Crea</strong> ne costruisce uno impilando i frame che selezioni.</p>
+<ul class="list"><li><strong>Dark per Flat</strong> (facoltativo): un dark con la stessa posa dei flat. Se lo indichi, i flat vengono prima calibrati con questo dark.</li></ul>
+<h3>Opzioni di calibrazione</h3>
+<ul class="list"><li><strong>Usa calibrazione Bias</strong>, <strong>Usa calibrazione Dark</strong>, <strong>Usa calibrazione Flat</strong>: attive di default. Disattivale solo se non hai il master corrispondente.</li><li><strong>Ottimizza scalatura dark</strong>: adatta la scala del dark alle pose. Disattiva di default.</li><li><strong>Correggi banding</strong> corregge le bande orizzontali del sensore, <strong>Correggi linee difettose</strong> le righe difettose, <strong>Correggi X-Trans</strong> i pixel di autofocus dei sensori X-Trans.</li><li><strong>Valore Bias</strong> e <strong>Piedistallo</strong>: lasciali a 0 se usi un master bias reale. <strong>Prefisso</strong> è pp_ di default.</li><li><strong>Debayer</strong>: disattivo di default. Con una camera a colori attivalo e scegli il pattern del sensore (RGGB, BGGR, GBRG, GRBG oppure X-Trans 1-4) e l’algoritmo: RCD (predefinito), Bilinear, VNG o Super Pixel. <strong>Equalizza CFA</strong> bilancia i canali del sensore a colori.</li><li><strong>Correzione cosmetica</strong>: attiva di default, corregge i pixel caldi e freddi con il master dark. <strong>Sigma caldo</strong> parte da 3.0; <strong>Sigma freddo</strong> parte da 0.0, che disattiva il rilevamento dei pixel freddi.</li></ul>
+<h3>Light da calibrare</h3>
+<p>Aggiungi i light con <strong>Aggiungi File...</strong> Se l’elenco resta vuoto, la finestra usa tutti i frame della cartella indicata in <strong>Cartella</strong>. I frame calibrati vanno nella cartella indicata in <strong>Cartella Output</strong>, che di default è astrot_process dentro la cartella dei light.</p>
+<p>Premi <strong>Avvia Calibrazione</strong>. Ogni light calibrato viene salvato con pp_ davanti al nome originale.</p>
+      </section>
+      <section class="guide__section" id="registrazione">
+        <h2>Registrare: allineare le stelle</h2>
+<p>Durante la sessione la montatura si sposta e il campo ruota. La registrazione allinea le stelle di ogni frame a un frame di riferimento, così lo stacking non sfoca le stelle. Apri <strong>Stacking &gt; Registrazione (allineamento stelle)...</strong> La finestra si chiama <strong>Allineamento Immagine</strong>.</p>
+<ol class="steps"><li><strong>Carica i frame</strong><p>premi <strong>Carica Immagini...</strong> e scegli i frame calibrati, quelli con prefisso pp_, oppure scegli la cartella e i frame dal menu <strong>Frame</strong>.</p></li><li><strong>Scegli il riferimento</strong><p>seleziona una riga della tabella e premi <strong>Imposta Riferimento</strong>. <strong>auto</strong> sceglie il frame con più stelle dell’ultima esecuzione; se non c’è un’esecuzione precedente, sceglie il primo. Un buon riferimento è un frame nitido, con molte stelle e senza nuvole.</p></li><li><strong>Regola i parametri</strong><p><strong>Sigma rilevamento</strong> (predefinito 5.0) è la soglia di rilevamento delle stelle, in sigma sullo sfondo: valori più bassi trovano più stelle, anche deboli. <strong>Min Stelle</strong> (predefinito 10) e <strong>Max Stelle</strong> (predefinito 2000) fissano quante stelle usare. <strong>Consenti Rotazione</strong> è attiva di default e corregge anche la rotazione del campo. <strong>Alta Precisione (subpixel)</strong> è attiva di default e usa un’interpolazione Lanczos4. <strong>Cartella Output</strong> vuota salva nella cartella astrot_process della sorgente.</p></li><li><strong>Avvia</strong><p>premi <strong>Avvia Allineamento</strong>. Il risultato sono i frame con prefisso r_.</p></li></ol>
+<p>La tabella mostra, per ogni frame, lo stato, lo spostamento e il numero di stelle trovate. Un frame in cui non viene trovata nessuna stella non è stato allineato: controllalo prima di impilare, oppure escludilo.</p>
+      </section>
+      <section class="guide__section" id="impilare">
+        <h2>Impilare</h2>
+<p>Apri <strong>Stacking &gt; Stacking...</strong> La finestra si chiama <strong>Stacking Immagine</strong> e usa la scheda <strong>Immagini</strong>. Le altre schede, <strong>Analisi</strong> e <strong>Cometa</strong>, servono per l’analisi dei frame e per le comete.</p>
+<h3>Sequenza e filtro</h3>
+<ul class="list"><li><strong>Carica Cartella...</strong> carica i frame della cartella; il menu <strong>Frame</strong> sceglie quali frame della cartella usare. <strong>Seleziona Tutto</strong> e <strong>Deseleziona Tutto</strong> includono o escludono tutti i frame. Un frame deselezionato non entra nello stacking.</li><li><strong>Filtro</strong> decide quali frame usare: Tutte le immagini (predefinito), Selezionato, oppure i migliori secondo il criterio scelto (FWHM, FWHM pesato, rotondità, sfondo, numero di stelle, qualità).</li></ul>
+<h3>Parametri di stacking</h3>
+<ul class="list"><li><strong>Metodo</strong>: Media (predefinito), Mediana, Somma, Massimo o Minimo.</li><li><strong>Reiezione</strong> (solo con Media): Sigma winsorizzato è il predefinito; ci sono anche Percentile, Sigma Clipping, MAD Clipping, Sigma-Mediana, Linear Fit e Generalized ESD. <strong>Sigma Basso</strong> e <strong>Sigma Alto</strong> partono da 3.00: abbassali per rigettare di più, alzali per rigettare di meno.</li><li><strong>Normalizzazione</strong>: predefinita Additivo + Scalatura. Porta i frame allo stesso livello di luminosità prima di combinarli; è disponibile con Media e Mediana.</li><li><strong>Ponderazione</strong> (solo con Media): Nessuno (predefinito), numero di stelle, FWHM, rumore o numero di stack. Pesa i frame in base alla qualità.</li></ul>
+<aside class="note" aria-label="Mediana senza rigetto"><div class="note__title"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><strong>Mediana senza rigetto</strong></div><p>Per la mediana senza rigetto scegli Metodo = Mediana. In questo caso la voce Reiezione è disattivata: l’app non applica il rigetto con la mediana.</p></aside>
+<h3>Opzioni</h3>
+<ul class="list"><li><strong>Output a 32-bit</strong>, <strong>Normalizza output a [0,1]</strong> ed <strong>Equalizza canali RGB</strong>: attive di default.</li><li><strong>Massimizza inquadratura</strong>: mantiene ogni pixel di ogni frame registrato.</li><li><strong>Ritaglia i bordi vuoti</strong>: dopo lo stacking taglia i bordi dove nessun frame ha dati e tiene il rettangolo più grande con dati su ogni lato. Utile con Massimizza inquadratura e con i mosaici.</li><li><strong>Crea mappe di scarto</strong>: crea le mappe dei pixel rigettati.</li><li><strong>Normalizzazione veloce</strong>: usa stimatori più rapidi per la normalizzazione.</li><li><strong>Normalizza su sovrapposizioni</strong> e <strong>Fusione sfumata</strong> (solo con Media): livellano e sfumano i frame dove si sovrappongono, per i mosaici. La sfumatura parte da 16 pixel.</li><li><strong>Attiva drizzle</strong>: impila a una scala maggiore i frame sottocampionati, con <strong>Scala</strong>, <strong>PixFrac</strong> e il kernel (Quadrato di default).</li><li><strong>Ingrandisci 2x allo stack</strong>: raddoppia l’immagine finale, un’alternativa più semplice al drizzle.</li><li><strong>Debayer (Immagini CFA)</strong>, <strong>Correggi banding</strong>, <strong>Correggi linee difettose</strong>: le stesse correzioni della calibrazione, da usare se non le hai già applicate.</li></ul>
+<h3>Filtri di qualità</h3>
+<p>Attiva <strong>Scarta i frame fuori dai limiti</strong> per eliminare i frame peggiori. Puoi fissare un limite massimo di FWHM, un minimo di rotondità, un massimo di fondo cielo e un minimo di stelle. Il valore 0 lascia disattivato il limite corrispondente.</p>
+<h3>Risultato</h3>
+<p>Nel campo <strong>Salva in</strong> indichi il file di output. Il predefinito è stacked.fit nella cartella astrot_result. Premi <strong>Avvia Stacking</strong>: al termine il risultato si apre in una nuova finestra.</p>
+<p>I frame di dimensioni diverse non si possono impilare senza registrazione: registrali prima.</p>
+      </section>
+      <section class="guide__section" id="altre">
+        <h2>Altre voci del menu Stacking</h2>
+<ul class="list"><li><strong>Stacking &gt; Stacking dal vivo...</strong> impila i frame man mano che arrivano in una cartella: vedi la guida dedicata.</li><li><strong>Stacking &gt; Esegui Script...</strong> esegue gli script di preprocessing e di automazione.</li><li><strong>Stacking &gt; Stacking planetario...</strong> impila i video di pianeti, Luna e Sole con punti di allineamento multipli.</li></ul>
+      </section>
+        <p><a href="index.html">Torna alla Documentazione <span aria-hidden="true">→</span></a></p>
+      </article>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <div>
+      <p class="site-footer__name"><img class="site-footer__logo" src="../../assets/img/logo.svg" alt="" width="736" height="701"><span class="brand">Astro<span class="brand__accent">T</span></span></p>
+      <p class="site-footer__tagline">Elaborazione astrofotografica gratuita e open source.</p>
+    </div>
+    <div class="site-footer__links">
+      <nav aria-label="Collegamenti footer"><ul><li><a href="../../index.html">Home</a></li><li><a href="../funzionalita/index.html">Funzionalità</a></li><li><a href="../documentazione/index.html">Documentazione</a></li><li><a href="../faq/index.html">FAQ</a></li><li><a href="../download/index.html">Download</a></li><li><a href="https://github.com/Ft2801/AstroT">GitHub</a></li><li><a href="mailto:fabiot2801@gmail.com">Email</a></li></ul></nav>
+      <p class="site-footer__copy">Copyright © <span data-current-year>2026</span> Fabio Tempera</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

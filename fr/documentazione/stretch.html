@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AstroT · Étirement et couleur — Guide de l’étirement et de la calibration</title>
+<meta name="description" content="De l’étirement automatique et GHS à la correction et à la calibration de la couleur : menus, fenêtres et valeurs par défaut d’AstroT.">
+<meta name="keywords" content="logiciel astrophotographie, astrophotographie gratuite, traitement d'images astronomiques, traitement d'images du ciel, deep sky processing, logiciel de traitement d'images, AstroT, logiciel gratuit, open source, gratuit, Windows macOS Linux, logiciel d'empilement d'images, empilement d’images, alignement des poses, calibration flat dark bias, enregistrement des étoiles, drizzle, rejet des valeurs aberrantes, SER, AVI, réduire le bruit">
+<meta name="author" content="Fabio Tempera">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#0d0d0d">
+<meta name="color-scheme" content="dark">
+<meta name="format-detection" content="telephone=no">
+<meta name="application-name" content="AstroT">
+<meta name="apple-mobile-web-app-title" content="AstroT">
+<link rel="canonical" href="https://ft2801.github.io/AstroT-website/fr/documentazione/stretch.html">
+<link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/stretch.html">
+<link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/stretch.html">
+<link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/stretch.html">
+<link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/stretch.html">
+<link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/stretch.html">
+<link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/stretch.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AstroT">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://ft2801.github.io/AstroT-website/fr/documentazione/stretch.html">
+<meta property="og:title" content="AstroT · Étirement et couleur — Guide de l’étirement et de la calibration">
+<meta property="og:description" content="De l’étirement automatique et GHS à la correction et à la calibration de la couleur : menus, fenêtres et valeurs par défaut d’AstroT.">
+<meta property="og:image" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta property="og:image:secure_url" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AstroT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AstroT · Étirement et couleur — Guide de l’étirement et de la calibration">
+<meta name="twitter:description" content="De l’étirement automatique et GHS à la correction et à la calibration de la couleur : menus, fenêtres et valeurs par défaut d’AstroT.">
+<meta name="twitter:image" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta name="twitter:image:alt" content="AstroT">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../../favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<link rel="manifest" href="../../site.webmanifest">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://ft2801.github.io/AstroT-website/#website","url":"https://ft2801.github.io/AstroT-website/","name":"AstroT","inLanguage":"fr","publisher":{"@id":"https://ft2801.github.io/AstroT-website/#person"}},{"@type":"WebPage","@id":"https://ft2801.github.io/AstroT-website/fr/documentazione/stretch.html#webpage","url":"https://ft2801.github.io/AstroT-website/fr/documentazione/stretch.html","name":"AstroT · Étirement et couleur — Guide de l’étirement et de la calibration","description":"De l’étirement automatique et GHS à la correction et à la calibration de la couleur : menus, fenêtres et valeurs par défaut d’AstroT.","inLanguage":"fr","isPartOf":{"@id":"https://ft2801.github.io/AstroT-website/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://ft2801.github.io/AstroT-website/fr/home/index.html"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://ft2801.github.io/AstroT-website/fr/documentazione/index.html"},{"@type":"ListItem","position":3,"name":"Étirement et couleur","item":"https://ft2801.github.io/AstroT-website/fr/documentazione/stretch.html"}]},{"@type":"TechArticle","headline":"Étirement et couleur","description":"De l’étirement automatique et GHS à la correction et à la calibration de la couleur : menus, fenêtres et valeurs par défaut d’AstroT.","inLanguage":"fr","dateModified":"2026-12-19","author":{"@type":"Person","name":"Fabio Tempera"},"publisher":{"@type":"Organization","name":"AstroT","logo":{"@type":"ImageObject","url":"https://ft2801.github.io/AstroT-website/assets/img/logo.svg"}},"mainEntityOfPage":"https://ft2801.github.io/AstroT-website/fr/documentazione/stretch.html"}]}</script>
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preload" href="../../assets/fonts/space-grotesk-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="../../assets/fonts/space-grotesk-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/basecoat.min.css">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<script src="../../assets/js/lenis.min.js" defer></script>
+<script src="../../assets/js/main.js" defer></script>
+</head>
+<body class="page-guida stretch">
+<div class="preloader" id="preloader" role="status">
+  <span class="visually-hidden">Caricamento</span>
+  <span class="spinner" aria-hidden="true"></span>
+</div>
+<header class="site-header">
+  <nav class="navbar" aria-label="Navigation">
+    <div class="wrap navbar__inner">
+      <a class="brand" href="../home/index.html">Astro<span class="brand__accent">T</span></a>
+      <ul class="navlinks"><li><a href="../home/index.html">Accueil</a></li><li><a href="../funzionalita/index.html">Fonctionnalités</a></li><li><a href="index.html" aria-current="page">Documentation</a></li><li><a href="../faq/index.html">FAQ</a></li></ul>
+      <div class="nav-actions">
+        <div class="lang" data-language>
+          <button class="lang__toggle" type="button" aria-expanded="false" aria-controls="lang-menu" aria-label="Langue actuelle : français">
+            <span aria-hidden="true">FR</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <ul class="lang__menu" id="lang-menu"><li><a href="../../it/documentazione/stretch.html" lang="it" hreflang="it"><span>Italiano</span><span class="lang__code" aria-hidden="true">IT</span></a></li><li><a href="../../en/documentazione/stretch.html" lang="en" hreflang="en"><span>English</span><span class="lang__code" aria-hidden="true">EN</span></a></li><li><a href="../../es/documentazione/stretch.html" lang="es" hreflang="es"><span>Español</span><span class="lang__code" aria-hidden="true">ES</span></a></li><li><a href="stretch.html" lang="fr" hreflang="fr" aria-current="true"><span>Français</span><span class="lang__code" aria-hidden="true">FR</span></a></li><li><a href="../../de/documentazione/stretch.html" lang="de" hreflang="de"><span>Deutsch</span><span class="lang__code" aria-hidden="true">DE</span></a></li></ul>
+        </div>
+        <a class="btn btn--primary nav-download" href="../download/index.html">Téléchargement</a>
+        <button class="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false"
+          aria-label="Ouvrir le menu" data-label-open="Ouvrir le menu" data-label-close="Fermer le menu">
+          <svg class="icon menu-toggle__open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h16"/><path d="M4 6h16"/><path d="M4 18h16"/></svg>
+          <svg class="icon menu-toggle__close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+</header>
+<div class="menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu de navigation">
+  <nav class="menu__nav" aria-label="Pages du site"><a class="menu__link" href="../home/index.html">Accueil</a><a class="menu__link" href="../funzionalita/index.html">Fonctionnalités</a><a class="menu__link" href="index.html" aria-current="page">Documentation</a><a class="menu__link" href="../faq/index.html">FAQ</a></nav>
+</div>
+<main class="page" id="contenuto">
+  <div class="wrap">
+    <header class="page-head">
+      <p class="eyebrow">AstroT / Documentation / Étirement et couleur</p>
+      <h1>Étirement et couleur</h1>
+      <p class="lead">Après l’empilement l’image est encore linéaire : presque entièrement sombre, avec les étoiles les plus brillantes déjà au maximum. L’étirement remonte les parties faibles sans brûler les étoiles. La couleur se règle ensuite, quand l’image est lisible. Ce guide suit cet ordre, avec les menus, les fenêtres et les valeurs par défaut de l’application.</p>
+      <a class="back-link" href="index.html">← Retour à la Documentation</a>
+    </header>
+    <div class="guide">
+      <nav class="guide__index" aria-label="Index du guide">
+        <h2>Dans ce guide</h2>
+        <ol><li><a href="#prima">Avant de commencer</a></li><li><a href="#stretch">L’étirement</a></li><li><a href="#colore">La couleur</a></li><li><a href="#altro">Ce que ce guide ne couvre pas</a></li></ol>
+      </nav>
+      <article class="guide__content">
+      <section class="guide__section" id="prima">
+        <h2>Avant de commencer</h2>
+<p>Partez d’une image empilée avec <strong>Sortie 32 bits</strong> activé : c’est la valeur par défaut de la fenêtre <strong>Empilement d'image</strong>. Chaque outil s’ouvre depuis le menu Traitement, dans les sous-menus Outils Stretching ou Gestion des Couleurs.</p>
+<p>Dans les fenêtres des outils, <strong>Appliquer</strong> modifie l’image et la case <strong>Aperçu</strong>, quand elle existe, montre le résultat avant de l’appliquer. <strong>Abandonner</strong> ou <strong>Fermer</strong> ferment la fenêtre sans appliquer. Pour annuler la dernière modification utilisez Ctrl+Z (Cmd+Z sous macOS).</p>
+      </section>
+      <section class="guide__section" id="stretch">
+        <h2>L’étirement</h2>
+<h3>Étirement automatique</h3>
+<p><strong>Traitement &gt; Outils Stretching &gt; Auto-Stretch</strong>. La fenêtre s’appelle <strong>Étirement statistique</strong>.</p>
+<ul class="list"><li><strong>Médiane Cible</strong> (par défaut 0.25) : la luminosité médiane après l’étirement. Des valeurs plus hautes éclaircissent l’image.</li><li><strong>Sigma Point Noir</strong> (par défaut 5.0) : des valeurs plus hautes assombrissent le fond.</li><li><strong>Lier Canaux</strong> est activé par défaut. <strong>Pas d'Écrêtage</strong> et <strong>Normaliser</strong> sont désactivés.</li><li>Les groupes <strong>Courbes et HDR</strong>, <strong>Mode Luminance Uniquement</strong> et <strong>Redimensionnement Haute Gamme (VeraLux)</strong> sont désactivés par défaut.</li><li>Boutons : <strong>Aperçu</strong>, <strong>Abandonner</strong>, <strong>Appliquer</strong>.</li></ul>
+<h3>Transformation d’histogramme</h3>
+<p><strong>Traitement &gt; Outils Stretching &gt; Transformation d'Histogramme</strong>. La fenêtre s’appelle <strong>Étirage d'Histogramme</strong>.</p>
+<ul class="list"><li>Le groupe <strong>Paramètres</strong> a trois curseurs : <strong>Ombres</strong> (par défaut 0), <strong>Tons Moyens</strong> (0.5) et <strong>Hautes Lumières</strong> (1).</li><li>Le bouton <strong>Auto-Stretch</strong>, dans la fenêtre, règle les valeurs automatiquement. Vous pouvez ensuite les retoucher à la main.</li><li>R, G et B choisissent les canaux à modifier ; <strong>Zoom</strong> agrandit l’histogramme.</li><li>Boutons : <strong>Aperçu</strong>, <strong>Réinitialiser</strong>, <strong>Abandonner</strong>, <strong>Appliquer</strong>.</li></ul>
+<h3>Étirement ArcSinh</h3>
+<p><strong>Traitement &gt; Outils Stretching &gt; ArcSinh Stretching</strong>. La fenêtre porte le même nom.</p>
+<ul class="list"><li><strong>Facteur Stretching</strong> (par défaut 1.0) : règle le degré de non-linéarité.</li><li><strong>Point Noir</strong> (par défaut 0.0).</li><li><strong>Luminance pondérée humaine</strong> est désactivé par défaut : pour les images couleur il pondère la luminance comme l’œil humain.</li><li><strong>Mode Ecrêtage</strong> est réglé sur Écrêter.</li><li>Boutons : <strong>Aperçu</strong>, <strong>Réinitialiser</strong>, <strong>Abandonner</strong>, <strong>Appliquer</strong>.</li></ul>
+<h3>GHS (hyperbolique généralisé)</h3>
+<p><strong>Traitement &gt; Outils Stretching &gt; GHS (Hyperbolique Généralisé)</strong>. La fenêtre s’appelle Generalized Hyperbolic Stretching.</p>
+<ul class="list"><li>Le groupe <strong>Mode Stretching</strong> a deux menus déroulants : le mode (par défaut Generalized Hyperbolic Stretching ; aussi le GHS inverse et l’ArcSinh, direct et inverse) et la couleur (par défaut RVB indépendant).</li><li>Dans le groupe <strong>Paramètres</strong> : <strong>Stretching (D)</strong> est la force de l’étirement ; <strong>Intensité (B)</strong> concentre l’étirement autour du point de symétrie ; <strong>Symétrie (SP)</strong> est le niveau sur lequel l’étirement est centré (si vous tracez un rectangle sur l’image, il devient la moyenne de cette zone) ; <strong>Ombre (LP)</strong> et <strong>Hautes Lumières (HP)</strong> protègent ombres et hautes lumières, où l’étirement reste linéaire ; <strong>Point Noir (BP)</strong> est le point noir appliqué avant l’étirement. Tous partent de 0, sauf Hautes lumières, qui part de 1.</li><li><strong>Mode Ecrêtage</strong> est réglé sur Écrêter. Les boutons R, G et B choisissent les canaux ; <strong>Grille</strong> et <strong>Courbe</strong> affichent la grille et la courbe ; <strong>Logarithmique</strong> change l’échelle de l’histogramme, pas l’image.</li><li>Boutons : <strong>Aperçu</strong>, <strong>Réinitialiser</strong>, <strong>Appliquer</strong>.</li></ul>
+<h3>Transformation des courbes</h3>
+<p><strong>Traitement &gt; Outils Stretching &gt; Transformation de Courbes</strong>. La fenêtre porte le même nom.</p>
+<ul class="list"><li>Le graphique part de la diagonale, c’est-à-dire sans modification. Un clic sur un endroit vide ajoute un point ; faire glisser un point le déplace. Le clic droit supprime un point intérieur : les deux extrémités restent fixes.</li><li><strong>Canaux</strong> choisit les canaux (par défaut rouge, vert et bleu) ; <strong>Interpolation</strong> la forme de la courbe (par défaut spline cubique naturelle). <strong>Log</strong> change l’échelle du graphique et <strong>Grille</strong> affiche ou masque la grille.</li><li>Boutons : <strong>Réinitialiser</strong>, <strong>Aperçu</strong>, <strong>Abandonner</strong>, <strong>Appliquer</strong>.</li></ul>
+<h3>Étirement des étoiles</h3>
+<p><strong>Traitement &gt; Outils Stretching &gt; Étirement des étoiles</strong>. La fenêtre porte le même nom.</p>
+<ul class="list"><li>Intensité de l'étirement (par défaut 5.00) et Boost de Couleur (par défaut 1.00).</li><li><strong>Supprimer Vert via SCNR (Optionnel)</strong> : désactivé par défaut ; activé, l’outil retire aussi le vert.</li><li>Boutons : <strong>Aperçu</strong>, <strong>Réinitialiser</strong>, <strong>Abandonner</strong>, <strong>Appliquer</strong>.</li></ul>
+      </section>
+      <section class="guide__section" id="colore">
+        <h2>La couleur</h2>
+<p>Avant de régler la couleur, corrigez le fond et réduisez la dominante verte. Les outils sont dans le menu Traitement &gt; Gestion des Couleurs.</p>
+<h3>Extraction automatique du fond (ABE)</h3>
+<p><strong>Traitement &gt; Gestion des Couleurs &gt; Extraction Auto du Fond (ABE)</strong>. La fenêtre s’appelle <strong>Extraction Auto du Fond</strong>. L’outil estime le fond de ciel avec une surface polynomiale calculée sur les zones les plus sombres, puis la soustrait de l’image. Les zones à exclure du calcul (nébuleuses ou galaxies, par exemple) se marquent sur l’image ; <strong>Effacer Sélections</strong> les efface.</p>
+<ul class="list"><li><strong>Degré</strong> (par défaut 2), <strong>Échantillons</strong> (100), <strong>Sous-échantillonner</strong> (4) et <strong>Taille Patch</strong> (15).</li><li><strong>Activer RBF</strong>, activé par défaut, avec <strong>Lissage RBF</strong> (1.00) : un modèle radial sur ce que laisse la surface polynomiale.</li><li><strong>Normaliser le fond (Annuler Calib Couleur)</strong>, activé par défaut : aligne le fond des canaux. Désactivez-le si vous avez déjà calibré la couleur.</li><li><strong>Résultat = Modèle Fond</strong> : montre le modèle du fond au lieu de l’image corrigée. Désactivé par défaut.</li><li>Boutons : <strong>Effacer Sélections</strong>, <strong>Fermer</strong>, <strong>Appliquer</strong>.</li></ul>
+<h3>Neutralisation du fond</h3>
+<p><strong>Traitement &gt; Gestion des Couleurs &gt; Neutralisation du Fond</strong>. Tracez un rectangle sur une zone de ciel sans étoiles ni nébulosité, puis cliquez sur <strong>Appliquer</strong>.</p>
+<h3>Calibration photométrique des couleurs</h3>
+<p><strong>Traitement &gt; Gestion des Couleurs &gt; Calibration Photométrique Couleur</strong>. L’outil utilise les étoiles de l’image et un catalogue pour calibrer les couleurs. L’image doit avoir des coordonnées WCS, c’est-à-dire avoir été résolue par astrométrie : la première ligne de la fenêtre le signale si elles manquent.</p>
+<ul class="list"><li><strong>Neutralisation du Fond</strong> : activée par défaut.</li><li><strong>Catalogue</strong> (par défaut Gaia DR3), ou un catalogue local dans <strong>CSV du catalogue local</strong>. <strong>Limite de magnitude</strong> part de 20.0 et <strong>Rayon du champ (degrés)</strong> de 1.00.</li><li>Boutons : <strong>Abandonner</strong>, <strong>Exécuter PCC</strong>.</li></ul>
+<h3>Calibration spectrophotométrique des couleurs (SPCC)</h3>
+<p><strong>Traitement &gt; Gestion des Couleurs &gt; Étalonnage des couleurs spectrophotométrique (SPCC)</strong>. Elle utilise les courbes de capteurs et de filtres de la base de données de l’application et demande elle aussi des coordonnées WCS.</p>
+<ul class="list"><li>Groupe <strong>Équipement / Filtres</strong> : <strong>Référence Blanche (SED)</strong> (par défaut galaxie spirale moyenne), les filtres R, G et B d’une caméra monochrome, le capteur et les filtres LP d’une caméra couleur.</li><li><strong>Ouvrir le Visualiseur Spectral</strong> montre les courbes des filtres et du capteur.</li><li>Groupe <strong>Options</strong> : <strong>Méthode de Fond</strong>, <strong>Méthode de Surface de Gradient</strong> et <strong>Estimer la matrice de correction 3x3 complète</strong>. Le groupe <strong>Résultats</strong> montre les étoiles appariées et la matrice calculée.</li><li>Boutons : <strong>Fermer</strong>, <strong>Réinitialiser</strong>, <strong>Abandonner</strong>, <strong>Appliquer</strong>.</li></ul>
+<h3>Balance des blancs</h3>
+<p><strong>Traitement &gt; Gestion des Couleurs &gt; Balance des blancs</strong>. L’outil demande une image couleur.</p>
+<ul class="list"><li><strong>Type de balance des blancs</strong> basé sur les étoiles par défaut : l’étoile médiane détectée devient grise. En manuel vous utilisez <strong>Gain du rouge</strong>, <strong>Gain du vert</strong> et <strong>Gain du bleu</strong> (1.000 par défaut).</li><li><strong>Seuil de détection (σ)</strong> (par défaut 50) avec <strong>σ automatique (en cascade)</strong>, activé par défaut.</li><li><strong>Balance avancée par matrice de couleur</strong>, désactivé, avec <strong>Intensité de la rotation</strong> (0.70).</li><li>Boutons : <strong>Réinitialiser</strong>, <strong>Abandonner</strong>, <strong>Appliquer</strong>.</li></ul>
+<h3>SCNR (retirer le vert)</h3>
+<p><strong>Traitement &gt; Gestion des Couleurs &gt; SCNR (Supprimer Vert)</strong>. La fenêtre s’appelle <strong>SCNR</strong> : <strong>Méthode Protection</strong> (par défaut neutre moyen), <strong>Quantité</strong> (1.00), <strong>Canal cible</strong> (vert) et <strong>Préserver la luminosité</strong>, activé par défaut.</p>
+<h3>Correction du magenta</h3>
+<p><strong>Traitement &gt; Gestion des Couleurs &gt; Correction Magenta</strong>. Réduit la dominante magenta : <strong>Quantité (Mod B)</strong> (par défaut 0.50), <strong>Seuil de Luma</strong> (0.10) et <strong>Restreindre aux étoiles (Masque d'étoiles)</strong>, désactivé par défaut.</p>
+<h3>Correction sélective des couleurs</h3>
+<p><strong>Traitement &gt; Gestion des Couleurs &gt; Correction de Couleur Sélective</strong>. Elle n’agit que sur la gamme de couleurs choisie : à l’ouverture le préréglage est Rouge, avec des teintes de 340 à 20 degrés.</p>
+<ul class="list"><li>Groupe <strong>Sélection de Teinte</strong> : <strong>Préréglage</strong>, <strong>Début de teinte (deg)</strong>, <strong>Fin de teinte (deg)</strong>, <strong>Flou (deg)</strong> (10), <strong>Chroma Min</strong> (0.05), <strong>Intensité</strong> (1.00), <strong>Inverser</strong> et <strong>Afficher Masque</strong>.</li><li>Groupes <strong>Ajustements CMY</strong>, Ajustements RVB et <strong>Luminance / Saturation / Contraste</strong> : curseurs à 0 par défaut.</li><li>Boutons : <strong>Réinitialiser</strong>, <strong>Fermer</strong>, <strong>Appliquer</strong>.</li></ul>
+<h3>Saturation</h3>
+<p><strong>Traitement &gt; Gestion des Couleurs &gt; Saturation</strong>. La fenêtre s’appelle <strong>Saturation des Couleurs</strong> : <strong>Quantité</strong> et <strong>Facteur BG</strong> (1.00), <strong>Préréglages Teinte</strong> (toutes les couleurs), <strong>Centre Teinte</strong>, <strong>Largeur Teinte</strong> (360 degrés) et <strong>Lissage Teinte</strong> (30 degrés). Boutons : <strong>Aperçu</strong>, <strong>Réinitialiser</strong>, <strong>Abandonner</strong>, <strong>Appliquer</strong>.</p>
+<h3>Température et teinte</h3>
+<p><strong>Traitement &gt; Gestion des Couleurs &gt; Température &amp; Teinte</strong>. <strong>Température</strong> et <strong>Teinte</strong> vont de -100 à 100 et partent de 0. <strong>Protéger Ombres/Hautes Lumières</strong> est activé par défaut. Boutons : <strong>Aperçu</strong>, <strong>Réinitialiser</strong>, <strong>Abandonner</strong>, <strong>Appliquer</strong>.</p>
+      </section>
+      <section class="guide__section" id="altro">
+        <h2>Ce que ce guide ne couvre pas</h2>
+<p>Ce guide ne traite pas les options avancées de l’étirement automatique, ni les autres outils du menu de gestion des couleurs, comme la correction sélective de la luminance, l’extraction du fond par catalogue et le développement numérique. Pour la résolution astrométrique, nécessaire à PCC et SPCC, voir son guide.</p>
+      </section>
+        <p><a href="index.html">Retour à la Documentation <span aria-hidden="true">→</span></a></p>
+      </article>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <div>
+      <p class="site-footer__name"><img class="site-footer__logo" src="../../assets/img/logo.svg" alt="" width="736" height="701"><span class="brand">Astro<span class="brand__accent">T</span></span></p>
+      <p class="site-footer__tagline">Traitement astrophotographique gratuit et open source.</p>
+    </div>
+    <div class="site-footer__links">
+      <nav aria-label="Liens de pied de page"><ul><li><a href="../home/index.html">Accueil</a></li><li><a href="../funzionalita/index.html">Fonctionnalités</a></li><li><a href="index.html">Documentation</a></li><li><a href="../faq/index.html">FAQ</a></li><li><a href="../download/index.html">Téléchargement</a></li><li><a href="https://github.com/Ft2801/AstroT">GitHub</a></li><li><a href="mailto:fabiot2801@gmail.com">Email</a></li></ul></nav>
+      <p class="site-footer__copy">Copyright © <span data-current-year>2026</span> Fabio Tempera</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

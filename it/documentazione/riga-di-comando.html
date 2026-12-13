@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AstroT · Riga di comando e automazione — astrot-cli, script e agenti AI</title>
+<meta name="description" content="Come usare astrot-cli, gli script .atsf, i preset JSON e il protocollo di controllo locale di AstroT per automatizzare l’elaborazione.">
+<meta name="keywords" content="astrofotografia, software astrofotografia, astrofotografia gratis, free astrophotography software, elaborazione immagini astronomiche, elaborazione immagini del cielo, immagini astronomiche, processing astronomical images, deep sky imaging, cielo profondo, astronomical image processing software, imaging astronomico, AstroT, software gratuito, software gratuito astrofotografia, open source, freeware, gratis, Windows, macOS, Linux, image stacking, stacking immagini, allineamento immagini, calibrazione flat dark bias, registrazione stelle, drizzle, reiezione outlier, SER, AVI, combinare pose, ridurre rumore">
+<meta name="author" content="Fabio Tempera">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#0d0d0d">
+<meta name="color-scheme" content="dark">
+<meta name="format-detection" content="telephone=no">
+<meta name="application-name" content="AstroT">
+<meta name="apple-mobile-web-app-title" content="AstroT">
+<link rel="canonical" href="https://ft2801.github.io/AstroT-website/it/documentazione/riga-di-comando.html">
+<link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/riga-di-comando.html">
+<link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/riga-di-comando.html">
+<link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/riga-di-comando.html">
+<link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/riga-di-comando.html">
+<link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/riga-di-comando.html">
+<link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/riga-di-comando.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AstroT">
+<meta property="og:locale" content="it_IT">
+<meta property="og:url" content="https://ft2801.github.io/AstroT-website/it/documentazione/riga-di-comando.html">
+<meta property="og:title" content="AstroT · Riga di comando e automazione — astrot-cli, script e agenti AI">
+<meta property="og:description" content="Come usare astrot-cli, gli script .atsf, i preset JSON e il protocollo di controllo locale di AstroT per automatizzare l’elaborazione.">
+<meta property="og:image" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta property="og:image:secure_url" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AstroT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AstroT · Riga di comando e automazione — astrot-cli, script e agenti AI">
+<meta name="twitter:description" content="Come usare astrot-cli, gli script .atsf, i preset JSON e il protocollo di controllo locale di AstroT per automatizzare l’elaborazione.">
+<meta name="twitter:image" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta name="twitter:image:alt" content="AstroT">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../../favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<link rel="manifest" href="../../site.webmanifest">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://ft2801.github.io/AstroT-website/#website","url":"https://ft2801.github.io/AstroT-website/","name":"AstroT","inLanguage":"it","publisher":{"@id":"https://ft2801.github.io/AstroT-website/#person"}},{"@type":"WebPage","@id":"https://ft2801.github.io/AstroT-website/it/documentazione/riga-di-comando.html#webpage","url":"https://ft2801.github.io/AstroT-website/it/documentazione/riga-di-comando.html","name":"AstroT · Riga di comando e automazione — astrot-cli, script e agenti AI","description":"Come usare astrot-cli, gli script .atsf, i preset JSON e il protocollo di controllo locale di AstroT per automatizzare l’elaborazione.","inLanguage":"it","isPartOf":{"@id":"https://ft2801.github.io/AstroT-website/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ft2801.github.io/AstroT-website/"},{"@type":"ListItem","position":2,"name":"Documentazione","item":"https://ft2801.github.io/AstroT-website/it/documentazione/index.html"},{"@type":"ListItem","position":3,"name":"Riga di comando e automazione","item":"https://ft2801.github.io/AstroT-website/it/documentazione/riga-di-comando.html"}]},{"@type":"TechArticle","headline":"Riga di comando e automazione","description":"Come usare astrot-cli, gli script .atsf, i preset JSON e il protocollo di controllo locale di AstroT per automatizzare l’elaborazione.","inLanguage":"it","dateModified":"2026-12-19","author":{"@type":"Person","name":"Fabio Tempera"},"publisher":{"@type":"Organization","name":"AstroT","logo":{"@type":"ImageObject","url":"https://ft2801.github.io/AstroT-website/assets/img/logo.svg"}},"mainEntityOfPage":"https://ft2801.github.io/AstroT-website/it/documentazione/riga-di-comando.html"}]}</script>
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preload" href="../../assets/fonts/space-grotesk-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="../../assets/fonts/space-grotesk-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/basecoat.min.css">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<script src="../../assets/js/lenis.min.js" defer></script>
+<script src="../../assets/js/main.js" defer></script>
+</head>
+<body class="page-guida riga-di-comando">
+<div class="preloader" id="preloader" role="status">
+  <span class="visually-hidden">Caricamento</span>
+  <span class="spinner" aria-hidden="true"></span>
+</div>
+<header class="site-header">
+  <nav class="navbar" aria-label="Navigazione">
+    <div class="wrap navbar__inner">
+      <a class="brand" href="../../index.html">Astro<span class="brand__accent">T</span></a>
+      <ul class="navlinks"><li><a href="../../index.html">Home</a></li><li><a href="../funzionalita/index.html">Funzionalità</a></li><li><a href="../documentazione/index.html" aria-current="page">Documentazione</a></li><li><a href="../faq/index.html">FAQ</a></li></ul>
+      <div class="nav-actions">
+        <div class="lang" data-language>
+          <button class="lang__toggle" type="button" aria-expanded="false" aria-controls="lang-menu" aria-label="Lingua corrente: italiano">
+            <span aria-hidden="true">IT</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <ul class="lang__menu" id="lang-menu"><li><a href="riga-di-comando.html" lang="it" hreflang="it" aria-current="true"><span>Italiano</span><span class="lang__code" aria-hidden="true">IT</span></a></li><li><a href="../../en/documentazione/riga-di-comando.html" lang="en" hreflang="en"><span>English</span><span class="lang__code" aria-hidden="true">EN</span></a></li><li><a href="../../es/documentazione/riga-di-comando.html" lang="es" hreflang="es"><span>Español</span><span class="lang__code" aria-hidden="true">ES</span></a></li><li><a href="../../fr/documentazione/riga-di-comando.html" lang="fr" hreflang="fr"><span>Français</span><span class="lang__code" aria-hidden="true">FR</span></a></li><li><a href="../../de/documentazione/riga-di-comando.html" lang="de" hreflang="de"><span>Deutsch</span><span class="lang__code" aria-hidden="true">DE</span></a></li></ul>
+        </div>
+        <a class="btn btn--primary nav-download" href="../download/index.html">Download</a>
+        <button class="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false"
+          aria-label="Apri menu" data-label-open="Apri menu" data-label-close="Chiudi menu">
+          <svg class="icon menu-toggle__open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h16"/><path d="M4 6h16"/><path d="M4 18h16"/></svg>
+          <svg class="icon menu-toggle__close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+</header>
+<div class="menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu di navigazione">
+  <nav class="menu__nav" aria-label="Pagine del sito"><a class="menu__link" href="../../index.html">Home</a><a class="menu__link" href="../funzionalita/index.html">Funzionalità</a><a class="menu__link" href="../documentazione/index.html" aria-current="page">Documentazione</a><a class="menu__link" href="../faq/index.html">FAQ</a></nav>
+</div>
+<main class="page" id="contenuto">
+  <div class="wrap">
+    <header class="page-head">
+      <p class="eyebrow">AstroT / Documentazione / Riga di comando e automazione</p>
+      <h1>Riga di comando e automazione</h1>
+      <p class="lead">Ogni voce di menu, strumento e finestra di AstroT esegue un comando dello stesso registro. L’app, la riga di comando, gli script e il canale di controllo usano gli stessi comandi: quello che fai con un clic, lo può fare anche uno script o un agente AI.</p>
+      <a class="back-link" href="index.html">← Torna alla Documentazione</a>
+    </header>
+    <div class="guide">
+      <nav class="guide__index" aria-label="Indice della guida">
+        <h2>In questa guida</h2>
+        <ol><li><a href="#cli">astrot-cli</a></li><li><a href="#script">Script e preset</a></li><li><a href="#controllo">Il protocollo di controllo</a></li></ol>
+      </nav>
+      <article class="guide__content">
+      <section class="guide__section" id="cli">
+        <h2>astrot-cli</h2>
+<p>astrot-cli è installato insieme all’app e usa lo stesso motore, senza finestre. I sottocomandi principali:</p>
+<ul class="list"><li><code>astrot-cli commands</code> elenca tutti i comandi, anche in JSON con <code>--json</code>;</li><li><code>astrot-cli help asinh</code> spiega un comando e le sue opzioni;</li><li><code>astrot-cli exec "load m42.fit" "asinh -human 20" "save m42.tif"</code> esegue una serie di comandi;</li><li><code>astrot-cli script flusso.atsf</code> esegue uno script;</li><li><code>astrot-cli preset preset.json</code> applica un preset;</li><li><code>astrot-cli info immagine.fit</code> e <code>astrot-cli convert</code> mostrano i metadati e convertono formati e profondità.</li></ul>
+      </section>
+      <section class="guide__section" id="script">
+        <h2>Script e preset</h2>
+<ul class="list"><li><strong>Script .atsf</strong>: comandi di AstroT, uno per riga, con i commenti dopo #. Li eseguono lo Script Runner, la riga di comando del pannello Console, la finestra console e astrot-cli; si aprono anche i file .ssf.</li><li><strong>JavaScript (.js)</strong>: programmi per la Console script (menu Vista), con logica, finestre di dialogo e anteprime; eseguono gli stessi comandi.</li><li><strong>Preset JSON</strong>: salvano i parametri di un comando e si applicano con astrot-cli.</li></ul>
+      </section>
+      <section class="guide__section" id="controllo">
+        <h2>Il protocollo di controllo</h2>
+<p>Avviata con <code>astrot --control PORTA</code>, l’app ascolta solo sul computer locale (127.0.0.1) e accetta richieste JSON autenticate da un token casuale. Un programma o un agente AI configurato può così:</p>
+<ul class="list"><li>scoprire tutti i comandi e i loro parametri;</li><li>aprire e salvare immagini ed eseguire comandi;</li><li>aprire menu e strumenti, impostare i parametri e applicarli;</li><li>leggere lo stato dell’interfaccia e salvare schermate per controllare il risultato.</li></ul>
+<p>L’elenco completo dei metodi è nel documento Control protocol del repository; i comandi sono nel riferimento dei comandi.</p>
+      </section>
+        <p><a href="index.html">Torna alla Documentazione <span aria-hidden="true">→</span></a></p>
+      </article>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <div>
+      <p class="site-footer__name"><img class="site-footer__logo" src="../../assets/img/logo.svg" alt="" width="736" height="701"><span class="brand">Astro<span class="brand__accent">T</span></span></p>
+      <p class="site-footer__tagline">Elaborazione astrofotografica gratuita e open source.</p>
+    </div>
+    <div class="site-footer__links">
+      <nav aria-label="Collegamenti footer"><ul><li><a href="../../index.html">Home</a></li><li><a href="../funzionalita/index.html">Funzionalità</a></li><li><a href="../documentazione/index.html">Documentazione</a></li><li><a href="../faq/index.html">FAQ</a></li><li><a href="../download/index.html">Download</a></li><li><a href="https://github.com/Ft2801/AstroT">GitHub</a></li><li><a href="mailto:fabiot2801@gmail.com">Email</a></li></ul></nav>
+      <p class="site-footer__copy">Copyright © <span data-current-year>2026</span> Fabio Tempera</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

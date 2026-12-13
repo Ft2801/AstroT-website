@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AstroT · Streckung und Farbe — Anleitung zu Streckung und Kalibrierung</title>
+<meta name="description" content="Von der automatischen Streckung und GHS bis zur Farbkorrektur und -kalibrierung: Menüs, Fenster und Standardwerte von AstroT.">
+<meta name="keywords" content="Astrofotografie Software, Astrofotografie kostenlos, Bearbeitung astronomischer Bilder, astronomische Bildbearbeitung, deep sky processing, Bildbearbeitungssoftware, AstroT, kostenlose Software, Open Source, Windows macOS Linux, Stacking Software, Stacking, Bildausrichtung, Flat Dark Bias Kalibrierung, Sternregistrierung, Drizzle, Ausreißerfilter, SER, AVI, Rauschen reduzieren">
+<meta name="author" content="Fabio Tempera">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#0d0d0d">
+<meta name="color-scheme" content="dark">
+<meta name="format-detection" content="telephone=no">
+<meta name="application-name" content="AstroT">
+<meta name="apple-mobile-web-app-title" content="AstroT">
+<link rel="canonical" href="https://ft2801.github.io/AstroT-website/de/documentazione/stretch.html">
+<link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/stretch.html">
+<link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/stretch.html">
+<link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/stretch.html">
+<link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/stretch.html">
+<link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/stretch.html">
+<link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/stretch.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AstroT">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://ft2801.github.io/AstroT-website/de/documentazione/stretch.html">
+<meta property="og:title" content="AstroT · Streckung und Farbe — Anleitung zu Streckung und Kalibrierung">
+<meta property="og:description" content="Von der automatischen Streckung und GHS bis zur Farbkorrektur und -kalibrierung: Menüs, Fenster und Standardwerte von AstroT.">
+<meta property="og:image" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta property="og:image:secure_url" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AstroT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AstroT · Streckung und Farbe — Anleitung zu Streckung und Kalibrierung">
+<meta name="twitter:description" content="Von der automatischen Streckung und GHS bis zur Farbkorrektur und -kalibrierung: Menüs, Fenster und Standardwerte von AstroT.">
+<meta name="twitter:image" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta name="twitter:image:alt" content="AstroT">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../../favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<link rel="manifest" href="../../site.webmanifest">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://ft2801.github.io/AstroT-website/#website","url":"https://ft2801.github.io/AstroT-website/","name":"AstroT","inLanguage":"de","publisher":{"@id":"https://ft2801.github.io/AstroT-website/#person"}},{"@type":"WebPage","@id":"https://ft2801.github.io/AstroT-website/de/documentazione/stretch.html#webpage","url":"https://ft2801.github.io/AstroT-website/de/documentazione/stretch.html","name":"AstroT · Streckung und Farbe — Anleitung zu Streckung und Kalibrierung","description":"Von der automatischen Streckung und GHS bis zur Farbkorrektur und -kalibrierung: Menüs, Fenster und Standardwerte von AstroT.","inLanguage":"de","isPartOf":{"@id":"https://ft2801.github.io/AstroT-website/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://ft2801.github.io/AstroT-website/de/home/index.html"},{"@type":"ListItem","position":2,"name":"Dokumentation","item":"https://ft2801.github.io/AstroT-website/de/documentazione/index.html"},{"@type":"ListItem","position":3,"name":"Streckung und Farbe","item":"https://ft2801.github.io/AstroT-website/de/documentazione/stretch.html"}]},{"@type":"TechArticle","headline":"Streckung und Farbe","description":"Von der automatischen Streckung und GHS bis zur Farbkorrektur und -kalibrierung: Menüs, Fenster und Standardwerte von AstroT.","inLanguage":"de","dateModified":"2026-12-19","author":{"@type":"Person","name":"Fabio Tempera"},"publisher":{"@type":"Organization","name":"AstroT","logo":{"@type":"ImageObject","url":"https://ft2801.github.io/AstroT-website/assets/img/logo.svg"}},"mainEntityOfPage":"https://ft2801.github.io/AstroT-website/de/documentazione/stretch.html"}]}</script>
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preload" href="../../assets/fonts/space-grotesk-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="../../assets/fonts/space-grotesk-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/basecoat.min.css">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<script src="../../assets/js/lenis.min.js" defer></script>
+<script src="../../assets/js/main.js" defer></script>
+</head>
+<body class="page-guida stretch">
+<div class="preloader" id="preloader" role="status">
+  <span class="visually-hidden">Caricamento</span>
+  <span class="spinner" aria-hidden="true"></span>
+</div>
+<header class="site-header">
+  <nav class="navbar" aria-label="Navigation">
+    <div class="wrap navbar__inner">
+      <a class="brand" href="../home/index.html">Astro<span class="brand__accent">T</span></a>
+      <ul class="navlinks"><li><a href="../home/index.html">Startseite</a></li><li><a href="../funzionalita/index.html">Funktionen</a></li><li><a href="index.html" aria-current="page">Dokumentation</a></li><li><a href="../faq/index.html">FAQ</a></li></ul>
+      <div class="nav-actions">
+        <div class="lang" data-language>
+          <button class="lang__toggle" type="button" aria-expanded="false" aria-controls="lang-menu" aria-label="Aktuelle Sprache: Deutsch">
+            <span aria-hidden="true">DE</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <ul class="lang__menu" id="lang-menu"><li><a href="../../it/documentazione/stretch.html" lang="it" hreflang="it"><span>Italiano</span><span class="lang__code" aria-hidden="true">IT</span></a></li><li><a href="../../en/documentazione/stretch.html" lang="en" hreflang="en"><span>English</span><span class="lang__code" aria-hidden="true">EN</span></a></li><li><a href="../../es/documentazione/stretch.html" lang="es" hreflang="es"><span>Español</span><span class="lang__code" aria-hidden="true">ES</span></a></li><li><a href="../../fr/documentazione/stretch.html" lang="fr" hreflang="fr"><span>Français</span><span class="lang__code" aria-hidden="true">FR</span></a></li><li><a href="stretch.html" lang="de" hreflang="de" aria-current="true"><span>Deutsch</span><span class="lang__code" aria-hidden="true">DE</span></a></li></ul>
+        </div>
+        <a class="btn btn--primary nav-download" href="../download/index.html">Download</a>
+        <button class="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false"
+          aria-label="Menü öffnen" data-label-open="Menü öffnen" data-label-close="Menü schließen">
+          <svg class="icon menu-toggle__open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h16"/><path d="M4 6h16"/><path d="M4 18h16"/></svg>
+          <svg class="icon menu-toggle__close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+</header>
+<div class="menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Navigationsmenü">
+  <nav class="menu__nav" aria-label="Seiten der Website"><a class="menu__link" href="../home/index.html">Startseite</a><a class="menu__link" href="../funzionalita/index.html">Funktionen</a><a class="menu__link" href="index.html" aria-current="page">Dokumentation</a><a class="menu__link" href="../faq/index.html">FAQ</a></nav>
+</div>
+<main class="page" id="contenuto">
+  <div class="wrap">
+    <header class="page-head">
+      <p class="eyebrow">AstroT / Dokumentation / Streckung und Farbe</p>
+      <h1>Streckung und Farbe</h1>
+      <p class="lead">Nach dem Stacking ist das Bild noch linear: fast ganz dunkel, die hellsten Sterne schon am Maximum. Die Streckung hebt die schwachen Bereiche an, ohne die Sterne auszubrennen. Die Farbe kommt danach, wenn das Bild lesbar ist. Diese Anleitung folgt dieser Reihenfolge, mit den Menüs, Fenstern und Standardwerten der App.</p>
+      <a class="back-link" href="index.html">← Zurück zur Dokumentation</a>
+    </header>
+    <div class="guide">
+      <nav class="guide__index" aria-label="Inhalt der Anleitung">
+        <h2>In dieser Anleitung</h2>
+        <ol><li><a href="#prima">Bevor du beginnst</a></li><li><a href="#stretch">Die Streckung</a></li><li><a href="#colore">Die Farbe</a></li><li><a href="#altro">Was diese Anleitung nicht behandelt</a></li></ol>
+      </nav>
+      <article class="guide__content">
+      <section class="guide__section" id="prima">
+        <h2>Bevor du beginnst</h2>
+<p>Beginne mit einem gestapelten Bild mit eingeschaltetem <strong>32-Bit Ausgabe</strong>: Das ist der Standard im Fenster <strong>Bild-Stacking</strong>. Jedes Werkzeug öffnet sich über das Menü Prozess, in den Untermenüs Stretching-Werkzeuge oder Farbmanagement.</p>
+<p>In den Werkzeugfenstern ändert <strong>Anwenden</strong> das Bild, und das Kästchen <strong>Vorschau</strong> zeigt, wo vorhanden, das Ergebnis vor dem Anwenden. <strong>Abbrechen</strong> oder <strong>Schließen</strong> schließen das Fenster, ohne anzuwenden. Die letzte Änderung machst du mit Strg+Z (Cmd+Z unter macOS) rückgängig.</p>
+      </section>
+      <section class="guide__section" id="stretch">
+        <h2>Die Streckung</h2>
+<h3>Auto-Streckung</h3>
+<p><strong>Prozess &gt; Stretching-Werkzeuge &gt; Auto-Stretch</strong>. Das Fenster heißt <strong>Statistische Streckung</strong>.</p>
+<ul class="list"><li><strong>Zielmedian</strong> (Standard 0.25): die mittlere Helligkeit nach der Streckung. Höhere Werte hellen das Bild auf.</li><li><strong>Schwarzpunkt Sigma</strong> (Standard 5.0): Höhere Werte dunkeln den Hintergrund ab.</li><li><strong>Kanäle verknüpfen</strong> ist standardmäßig an. <strong>Kein Clipping</strong> und <strong>Normalisieren</strong> sind aus.</li><li>Die Gruppen <strong>Kurven &amp; HDR</strong>, <strong>Nur-Luminanz-Modus</strong> und <strong>Hochbereichsskalierung (VeraLux)</strong> sind standardmäßig aus.</li><li>Schaltflächen: <strong>Vorschau</strong>, <strong>Abbrechen</strong>, <strong>Anwenden</strong>.</li></ul>
+<h3>Histogramm-Transformation</h3>
+<p><strong>Prozess &gt; Stretching-Werkzeuge &gt; Histogramm-Transformation</strong>. Das Fenster heißt <strong>Histogramm-Streckung</strong>.</p>
+<ul class="list"><li>Die Gruppe <strong>Parameter</strong> hat drei Regler: <strong>Schatten</strong> (Standard 0), <strong>Mitteltöne</strong> (0.5) und <strong>Lichter</strong> (1).</li><li>Die Schaltfläche <strong>Auto-Stretch</strong> im Fenster setzt die Werte automatisch. Danach kannst du sie von Hand anpassen.</li><li>R, G und B wählen die zu ändernden Kanäle; <strong>Zoom</strong> vergrößert das Histogramm.</li><li>Schaltflächen: <strong>Vorschau</strong>, <strong>Zurücksetzen</strong>, <strong>Abbrechen</strong>, <strong>Anwenden</strong>.</li></ul>
+<h3>ArcSinh-Streckung</h3>
+<p><strong>Prozess &gt; Stretching-Werkzeuge &gt; ArcSinh Stretching</strong>. Das Fenster trägt denselben Namen.</p>
+<ul class="list"><li><strong>Stretching-Faktor</strong> (Standard 1.0): steuert den Grad der Nichtlinearität.</li><li><strong>Schwarzpunkt</strong> (Standard 0.0).</li><li><strong>Menschlich gewichtete Luminanz</strong> ist standardmäßig aus: Bei Farbbildern gewichtet es die Luminanz wie das menschliche Auge.</li><li><strong>Schnittmodus</strong> steht auf Abschneiden.</li><li>Schaltflächen: <strong>Vorschau</strong>, <strong>Zurücksetzen</strong>, <strong>Abbrechen</strong>, <strong>Anwenden</strong>.</li></ul>
+<h3>GHS (verallgemeinert hyperbolisch)</h3>
+<p><strong>Prozess &gt; Stretching-Werkzeuge &gt; GHS (Verallgemeinert Hyperbolisch)</strong>. Das Fenster heißt Generalized Hyperbolic Stretching.</p>
+<ul class="list"><li>Die Gruppe <strong>Stretching-Modus</strong> hat zwei Auswahlmenüs: den Modus (Standard Generalized Hyperbolic Stretching; außerdem inverses GHS und ArcSinh, direkt und invers) und die Farbe (Standard RGB unabhängig).</li><li>In der Gruppe <strong>Parameter</strong>: <strong>Stretching (D)</strong> ist die Stärke der Streckung; <strong>Intensität (B)</strong> bündelt die Streckung um den Symmetriepunkt; <strong>Symmetrie (SP)</strong> ist der Wert, um den die Streckung zentriert ist (ziehst du ein Rechteck im Bild auf, wird er zum Mittelwert dieses Bereichs); <strong>Schatten (LP)</strong> und <strong>Lichter (HP)</strong> schützen Schatten und Lichter, wo die Streckung linear bleibt; <strong>Schwarzpunkt (BP)</strong> ist der Schwarzpunkt vor der Streckung. Alle beginnen bei 0, außer Lichter, das bei 1 beginnt.</li><li><strong>Schnittmodus</strong> steht auf Abschneiden. Die Schaltflächen R, G und B wählen die Kanäle; <strong>Gitter</strong> und <strong>Kurve</strong> zeigen Raster und Kurve; <strong>Logarithmisch</strong> ändert die Skala des Histogramms, nicht das Bild.</li><li>Schaltflächen: <strong>Vorschau</strong>, <strong>Zurücksetzen</strong>, <strong>Anwenden</strong>.</li></ul>
+<h3>Kurventransformation</h3>
+<p><strong>Prozess &gt; Stretching-Werkzeuge &gt; Kurventransformation</strong>. Das Fenster trägt denselben Namen.</p>
+<ul class="list"><li>Das Diagramm beginnt mit der Diagonale, also ohne Änderung. Ein Klick auf eine leere Stelle fügt einen Punkt hinzu; durch Ziehen verschiebst du ihn. Ein Rechtsklick löscht einen inneren Punkt: Die beiden Enden bleiben fest.</li><li><strong>Kanäle</strong> wählt die Kanäle (Standard Rot, Grün und Blau); <strong>Interpolation</strong> die Form der Kurve (Standard natürlicher kubischer Spline). <strong>Log</strong> ändert die Skala des Diagramms und <strong>Gitter</strong> blendet das Raster ein oder aus.</li><li>Schaltflächen: <strong>Zurücksetzen</strong>, <strong>Vorschau</strong>, <strong>Abbrechen</strong>, <strong>Anwenden</strong>.</li></ul>
+<h3>Sternstreckung</h3>
+<p><strong>Prozess &gt; Stretching-Werkzeuge &gt; Sternstreckung</strong>. Das Fenster trägt denselben Namen.</p>
+<ul class="list"><li>Streckungsbetrag (Standard 5.00) und Farbverstärkung (Standard 1.00).</li><li><strong>Grün entfernen via SCNR (Optional)</strong>: standardmäßig aus; eingeschaltet entfernt das Werkzeug auch Grün.</li><li>Schaltflächen: <strong>Vorschau</strong>, <strong>Zurücksetzen</strong>, <strong>Abbrechen</strong>, <strong>Anwenden</strong>.</li></ul>
+      </section>
+      <section class="guide__section" id="colore">
+        <h2>Die Farbe</h2>
+<p>Bevor du die Farbe einstellst, korrigiere den Hintergrund und verringere den Grünstich. Die Werkzeuge sind im Menü Prozess &gt; Farbmanagement.</p>
+<h3>Automatische Hintergrundextraktion (ABE)</h3>
+<p><strong>Prozess &gt; Farbmanagement &gt; Hintergrundextraktion (ABE)</strong>. Das Fenster heißt <strong>Automatische Hintergrundextraktion</strong>. Das Werkzeug schätzt den Himmelshintergrund mit einer Polynomfläche aus den dunkelsten Bereichen und zieht sie vom Bild ab. Bereiche, die aus der Berechnung herausbleiben sollen (etwa Nebel oder Galaxien), markierst du im Bild; <strong>Auswahl löschen</strong> löscht sie.</p>
+<ul class="list"><li><strong>Grad</strong> (Standard 2), <strong>Proben</strong> (100), <strong>Downsampling</strong> (4) und <strong>Patch-Größe</strong> (15).</li><li><strong>RBF aktivieren</strong>, standardmäßig an, mit <strong>RBF Glättung</strong> (1.00): ein radiales Modell für das, was die Polynomfläche übrig lässt.</li><li><strong>Hintergrund normalisieren (Farbkalibrierung rückgängig machen)</strong>, standardmäßig an: gleicht den Hintergrund der Kanäle an. Schalte es aus, wenn du die Farbe schon kalibriert hast.</li><li><strong>Ergebnis = Hintergrundmodell</strong>: zeigt das Hintergrundmodell statt des korrigierten Bildes. Standardmäßig aus.</li><li>Schaltflächen: <strong>Auswahl löschen</strong>, <strong>Schließen</strong>, <strong>Anwenden</strong>.</li></ul>
+<h3>Hintergrundneutralisierung</h3>
+<p><strong>Prozess &gt; Farbmanagement &gt; Hintergrundneutralisierung</strong>. Ziehe ein Rechteck über einen Himmelsbereich ohne Sterne und Nebel und klicke auf <strong>Anwenden</strong>.</p>
+<h3>Fotometrische Farbkalibrierung</h3>
+<p><strong>Prozess &gt; Farbmanagement &gt; Photometrische Farbkalibrierung</strong>. Das Werkzeug kalibriert die Farben anhand der Sterne des Bildes und eines Katalogs. Das Bild braucht WCS-Koordinaten, muss also astrometrisch gelöst sein: Die erste Zeile des Fensters meldet es, wenn sie fehlen.</p>
+<ul class="list"><li><strong>Hintergrundneutralisierung</strong>: standardmäßig an.</li><li><strong>Katalog</strong> (Standard Gaia DR3) oder ein lokaler Katalog in <strong>Lokale Katalog-CSV</strong>. <strong>Helligkeitsgrenze</strong> beginnt bei 20.0 und <strong>Feldradius (Grad)</strong> bei 1.00.</li><li>Schaltflächen: <strong>Abbrechen</strong>, <strong>PCC Ausführen</strong>.</li></ul>
+<h3>Spektrofotometrische Farbkalibrierung (SPCC)</h3>
+<p><strong>Prozess &gt; Farbmanagement &gt; Spektrophotometrische Farbalibrierung (SPCC)</strong>. Sie nutzt die Sensor- und Filterkurven der Datenbank der App und braucht ebenfalls WCS-Koordinaten.</p>
+<ul class="list"><li>Gruppe <strong>Ausrüstung / Filter</strong>: <strong>Weißreferenz (SED)</strong> (Standard durchschnittliche Spiralgalaxie), die Filter R, G und B einer Monokamera, der Sensor und die LP-Filter einer Farbkamera.</li><li><strong>Spektralbetrachter öffnen</strong> zeigt die Filter- und Sensorkurven.</li><li>Gruppe <strong>Optionen</strong>: <strong>Hintergrundmethode</strong>, <strong>Gradientenoberflächenmethode</strong> und <strong>Vollständige 3x3-Korrekturmatrix schätzen</strong>. Die Gruppe <strong>Ergebnisse</strong> zeigt die zugeordneten Sterne und die berechnete Matrix.</li><li>Schaltflächen: <strong>Schließen</strong>, <strong>Zurücksetzen</strong>, <strong>Abbrechen</strong>, <strong>Anwenden</strong>.</li></ul>
+<h3>Weißabgleich</h3>
+<p><strong>Prozess &gt; Farbmanagement &gt; Weißabgleich</strong>. Das Werkzeug braucht ein Farbbild.</p>
+<ul class="list"><li><strong>Weißabgleich-Typ</strong> standardmäßig sternbasiert: Der mittlere erkannte Stern wird grau. Manuell nutzt du <strong>Rot-Verstärkung</strong>, <strong>Grün-Verstärkung</strong> und <strong>Blau-Verstärkung</strong> (Standard 1.000).</li><li><strong>Erkennungsschwelle (σ)</strong> (Standard 50) mit <strong>Automatisches σ (Kaskade)</strong>, standardmäßig an.</li><li><strong>Erweiterter Weißabgleich mit Farbmatrix</strong>, aus, mit <strong>Rotationsstärke</strong> (0.70).</li><li>Schaltflächen: <strong>Zurücksetzen</strong>, <strong>Abbrechen</strong>, <strong>Anwenden</strong>.</li></ul>
+<h3>SCNR (Grün entfernen)</h3>
+<p><strong>Prozess &gt; Farbmanagement &gt; SCNR (Grün entfernen)</strong>. Das Fenster heißt <strong>SCNR</strong>: <strong>Schutzmethode</strong> (Standard durchschnittlich neutral), <strong>Menge</strong> (1.00), <strong>Zielkanal</strong> (Grün) und <strong>Helligkeit erhalten</strong>, standardmäßig an.</p>
+<h3>Magenta-Korrektur</h3>
+<p><strong>Prozess &gt; Farbmanagement &gt; Magenta-Korrektur</strong>. Verringert einen Magentastich: <strong>Menge (Mod B)</strong> (Standard 0.50), <strong>Luminanz-Schwellenwert</strong> (0.10) und <strong>Auf Sterne beschränken (Sternmaske)</strong>, standardmäßig aus.</p>
+<h3>Selektive Farbkorrektur</h3>
+<p><strong>Prozess &gt; Farbmanagement &gt; Selektive Farbkorrektur</strong>. Sie wirkt nur auf den gewählten Farbbereich: Beim Öffnen ist die Vorgabe Rot, mit Farbtönen von 340 bis 20 Grad.</p>
+<ul class="list"><li>Gruppe <strong>Farbtonauswahl</strong>: <strong>Voreinstellung</strong>, <strong>Farbton-Anfang (Grad)</strong>, <strong>Farbton-Ende (Grad)</strong>, <strong>Fuzziness (Grad)</strong> (10), <strong>Min Chroma</strong> (0.05), <strong>Intensität</strong> (1.00), <strong>Invertieren</strong> und <strong>Maske anzeigen</strong>.</li><li>Gruppen <strong>CMY-Anpassungen</strong>, RGB-Anpassungen und <strong>Luminanz / Sättigung / Kontrast</strong>: Regler standardmäßig auf 0.</li><li>Schaltflächen: <strong>Zurücksetzen</strong>, <strong>Schließen</strong>, <strong>Anwenden</strong>.</li></ul>
+<h3>Sättigung</h3>
+<p><strong>Prozess &gt; Farbmanagement &gt; Sättigung</strong>. Das Fenster heißt <strong>Farbsättigung</strong>: <strong>Menge</strong> und <strong>HG-Faktor</strong> (1.00), <strong>Farbton-Voreinstellungen</strong> (alle Farben), <strong>Farbton-Mitte</strong>, <strong>Farbton-Breite</strong> (360 Grad) und <strong>Farbton-Glättung</strong> (30 Grad). Schaltflächen: <strong>Vorschau</strong>, <strong>Zurücksetzen</strong>, <strong>Abbrechen</strong>, <strong>Anwenden</strong>.</p>
+<h3>Temperatur und Tönung</h3>
+<p><strong>Prozess &gt; Farbmanagement &gt; Temperatur &amp; Farbton</strong>. <strong>Temperatur</strong> und <strong>Farbton</strong> reichen von -100 bis 100 und beginnen bei 0. <strong>Schatten/Lichter schützen</strong> ist standardmäßig an. Schaltflächen: <strong>Vorschau</strong>, <strong>Zurücksetzen</strong>, <strong>Abbrechen</strong>, <strong>Anwenden</strong>.</p>
+      </section>
+      <section class="guide__section" id="altro">
+        <h2>Was diese Anleitung nicht behandelt</h2>
+<p>Diese Anleitung behandelt nicht die erweiterten Optionen der Auto-Streckung und nicht die übrigen Werkzeuge des Farbmanagement-Menüs, etwa die selektive Luminanzkorrektur, die Hintergrundextraktion per Katalog und die digitale Entwicklung. Zur astrometrischen Lösung, die PCC und SPCC brauchen, siehe die eigene Anleitung.</p>
+      </section>
+        <p><a href="index.html">Zurück zur Dokumentation <span aria-hidden="true">→</span></a></p>
+      </article>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <div>
+      <p class="site-footer__name"><img class="site-footer__logo" src="../../assets/img/logo.svg" alt="" width="736" height="701"><span class="brand">Astro<span class="brand__accent">T</span></span></p>
+      <p class="site-footer__tagline">Kostenlose Open-Source-Bearbeitung für die Astrofotografie.</p>
+    </div>
+    <div class="site-footer__links">
+      <nav aria-label="Links im Seitenfuß"><ul><li><a href="../home/index.html">Startseite</a></li><li><a href="../funzionalita/index.html">Funktionen</a></li><li><a href="index.html">Dokumentation</a></li><li><a href="../faq/index.html">FAQ</a></li><li><a href="../download/index.html">Download</a></li><li><a href="https://github.com/Ft2801/AstroT">GitHub</a></li><li><a href="mailto:fabiot2801@gmail.com">Email</a></li></ul></nav>
+      <p class="site-footer__copy">Copyright © <span data-current-year>2026</span> Fabio Tempera</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

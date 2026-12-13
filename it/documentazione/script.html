@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AstroT · Preprocessing con gli script — Dalle cartelle all’immagine finita</title>
+<meta name="description" content="Gli script di preprocessing di AstroT calibrano, allineano e impilano le pose in un solo passaggio, per camere a colori, monocromatiche, Seestar e mosaici.">
+<meta name="keywords" content="astrofotografia, software astrofotografia, astrofotografia gratis, free astrophotography software, elaborazione immagini astronomiche, elaborazione immagini del cielo, immagini astronomiche, processing astronomical images, deep sky imaging, cielo profondo, astronomical image processing software, imaging astronomico, AstroT, software gratuito, software gratuito astrofotografia, open source, freeware, gratis, Windows, macOS, Linux, image stacking, stacking immagini, allineamento immagini, calibrazione flat dark bias, registrazione stelle, drizzle, reiezione outlier, SER, AVI, combinare pose, ridurre rumore">
+<meta name="author" content="Fabio Tempera">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#0d0d0d">
+<meta name="color-scheme" content="dark">
+<meta name="format-detection" content="telephone=no">
+<meta name="application-name" content="AstroT">
+<meta name="apple-mobile-web-app-title" content="AstroT">
+<link rel="canonical" href="https://ft2801.github.io/AstroT-website/it/documentazione/script.html">
+<link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/script.html">
+<link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/script.html">
+<link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/script.html">
+<link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/script.html">
+<link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/script.html">
+<link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/script.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AstroT">
+<meta property="og:locale" content="it_IT">
+<meta property="og:url" content="https://ft2801.github.io/AstroT-website/it/documentazione/script.html">
+<meta property="og:title" content="AstroT · Preprocessing con gli script — Dalle cartelle all’immagine finita">
+<meta property="og:description" content="Gli script di preprocessing di AstroT calibrano, allineano e impilano le pose in un solo passaggio, per camere a colori, monocromatiche, Seestar e mosaici.">
+<meta property="og:image" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta property="og:image:secure_url" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AstroT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AstroT · Preprocessing con gli script — Dalle cartelle all’immagine finita">
+<meta name="twitter:description" content="Gli script di preprocessing di AstroT calibrano, allineano e impilano le pose in un solo passaggio, per camere a colori, monocromatiche, Seestar e mosaici.">
+<meta name="twitter:image" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta name="twitter:image:alt" content="AstroT">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../../favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<link rel="manifest" href="../../site.webmanifest">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://ft2801.github.io/AstroT-website/#website","url":"https://ft2801.github.io/AstroT-website/","name":"AstroT","inLanguage":"it","publisher":{"@id":"https://ft2801.github.io/AstroT-website/#person"}},{"@type":"WebPage","@id":"https://ft2801.github.io/AstroT-website/it/documentazione/script.html#webpage","url":"https://ft2801.github.io/AstroT-website/it/documentazione/script.html","name":"AstroT · Preprocessing con gli script — Dalle cartelle all’immagine finita","description":"Gli script di preprocessing di AstroT calibrano, allineano e impilano le pose in un solo passaggio, per camere a colori, monocromatiche, Seestar e mosaici.","inLanguage":"it","isPartOf":{"@id":"https://ft2801.github.io/AstroT-website/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ft2801.github.io/AstroT-website/"},{"@type":"ListItem","position":2,"name":"Documentazione","item":"https://ft2801.github.io/AstroT-website/it/documentazione/index.html"},{"@type":"ListItem","position":3,"name":"Preprocessing con gli script","item":"https://ft2801.github.io/AstroT-website/it/documentazione/script.html"}]},{"@type":"TechArticle","headline":"Preprocessing con gli script","description":"Gli script di preprocessing di AstroT calibrano, allineano e impilano le pose in un solo passaggio, per camere a colori, monocromatiche, Seestar e mosaici.","inLanguage":"it","dateModified":"2026-12-19","author":{"@type":"Person","name":"Fabio Tempera"},"publisher":{"@type":"Organization","name":"AstroT","logo":{"@type":"ImageObject","url":"https://ft2801.github.io/AstroT-website/assets/img/logo.svg"}},"mainEntityOfPage":"https://ft2801.github.io/AstroT-website/it/documentazione/script.html"}]}</script>
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preload" href="../../assets/fonts/space-grotesk-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="../../assets/fonts/space-grotesk-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/basecoat.min.css">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<script src="../../assets/js/lenis.min.js" defer></script>
+<script src="../../assets/js/main.js" defer></script>
+</head>
+<body class="page-guida script">
+<div class="preloader" id="preloader" role="status">
+  <span class="visually-hidden">Caricamento</span>
+  <span class="spinner" aria-hidden="true"></span>
+</div>
+<header class="site-header">
+  <nav class="navbar" aria-label="Navigazione">
+    <div class="wrap navbar__inner">
+      <a class="brand" href="../../index.html">Astro<span class="brand__accent">T</span></a>
+      <ul class="navlinks"><li><a href="../../index.html">Home</a></li><li><a href="../funzionalita/index.html">Funzionalità</a></li><li><a href="../documentazione/index.html" aria-current="page">Documentazione</a></li><li><a href="../faq/index.html">FAQ</a></li></ul>
+      <div class="nav-actions">
+        <div class="lang" data-language>
+          <button class="lang__toggle" type="button" aria-expanded="false" aria-controls="lang-menu" aria-label="Lingua corrente: italiano">
+            <span aria-hidden="true">IT</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <ul class="lang__menu" id="lang-menu"><li><a href="script.html" lang="it" hreflang="it" aria-current="true"><span>Italiano</span><span class="lang__code" aria-hidden="true">IT</span></a></li><li><a href="../../en/documentazione/script.html" lang="en" hreflang="en"><span>English</span><span class="lang__code" aria-hidden="true">EN</span></a></li><li><a href="../../es/documentazione/script.html" lang="es" hreflang="es"><span>Español</span><span class="lang__code" aria-hidden="true">ES</span></a></li><li><a href="../../fr/documentazione/script.html" lang="fr" hreflang="fr"><span>Français</span><span class="lang__code" aria-hidden="true">FR</span></a></li><li><a href="../../de/documentazione/script.html" lang="de" hreflang="de"><span>Deutsch</span><span class="lang__code" aria-hidden="true">DE</span></a></li></ul>
+        </div>
+        <a class="btn btn--primary nav-download" href="../download/index.html">Download</a>
+        <button class="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false"
+          aria-label="Apri menu" data-label-open="Apri menu" data-label-close="Chiudi menu">
+          <svg class="icon menu-toggle__open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h16"/><path d="M4 6h16"/><path d="M4 18h16"/></svg>
+          <svg class="icon menu-toggle__close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+</header>
+<div class="menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu di navigazione">
+  <nav class="menu__nav" aria-label="Pagine del sito"><a class="menu__link" href="../../index.html">Home</a><a class="menu__link" href="../funzionalita/index.html">Funzionalità</a><a class="menu__link" href="../documentazione/index.html" aria-current="page">Documentazione</a><a class="menu__link" href="../faq/index.html">FAQ</a></nav>
+</div>
+<main class="page" id="contenuto">
+  <div class="wrap">
+    <header class="page-head">
+      <p class="eyebrow">AstroT / Documentazione / Preprocessing con gli script</p>
+      <h1>Preprocessing con gli script</h1>
+      <p class="lead">Gli script di preprocessing eseguono da soli conversione, calibrazione, registrazione e stacking. Basta mettere le pose nelle cartelle giuste e scegliere lo script adatto alla camera.</p>
+      <a class="back-link" href="index.html">← Torna alla Documentazione</a>
+    </header>
+    <div class="guide">
+      <nav class="guide__index" aria-label="Indice della guida">
+        <h2>In questa guida</h2>
+        <ol><li><a href="#cartelle">Preparare le cartelle</a></li><li><a href="#scegliere">Scegliere lo script</a></li><li><a href="#eseguire">Eseguire lo script</a></li><li><a href="#risultato">Dove finiscono i file</a></li><li><a href="#mosaici">I mosaici</a></li></ol>
+      </nav>
+      <article class="guide__content">
+      <section class="guide__section" id="cartelle">
+        <h2>Preparare le cartelle</h2>
+<p>Gli script lavorano nella cartella di lavoro, quella dell’icona a forma di casa in alto a sinistra; la cartella attuale è scritta in basso a destra nella finestra principale. Dentro la cartella di lavoro crea queste sottocartelle:</p>
+<ul class="list"><li><strong>lights</strong>: le pose del soggetto;</li><li><strong>darks</strong>: i dark, con la stessa posa e temperatura dei light;</li><li><strong>flats</strong>: i flat;</li><li><strong>biases</strong>: i bias (offset).</li></ul>
+<p>Se ti manca un tipo di frame, scegli uno script che non lo usa: lo Script Runner elenca le cartelle mancanti prima di partire.</p>
+      </section>
+      <section class="guide__section" id="scegliere">
+        <h2>Scegliere lo script</h2>
+<ul class="list"><li><strong>OSC_Preprocessing</strong>: camera a colori, con flat, dark e bias.</li><li><strong>Mono_Preprocessing</strong>: camera monocromatica, con flat, dark e bias.</li><li><strong>Seestar_Preprocessing</strong>: immagini dei telescopi Seestar; servono solo i light (togli prima i file JPG).</li><li><strong>OSC_Mosaic_Preprocessing</strong>, <strong>Mono_Mosaic_Preprocessing</strong> e <strong>Seestar_Mosaic_Preprocessing</strong>: mosaici di più pannelli.</li><li>Varianti: <strong>_WithoutFlat</strong> usa solo i dark, <strong>_NoFlat</strong> bias e dark, <strong>_WithoutDark</strong> senza dark, <strong>_WithoutDBF</strong> nessun frame di calibrazione, <strong>_Master_Dark_Bias</strong> master dark e bias già pronti nella cartella masters, <strong>_BGE</strong> aggiunge l’estrazione del fondo, <strong>_BayerDrizzle</strong> impila con il drizzle dei dati CFA.</li><li>Altri script: <strong>OSC_Extract_Ha</strong> e <strong>OSC_Extract_HaOIII</strong> estraggono l’H-alfa e l’OIII da una camera a colori con filtro duale; <strong>OSC_Startrail</strong> e <strong>StarTrails_WithoutDBF</strong> creano le scie stellari; <strong>RGB_Composition</strong> unisce tre canali; <strong>Star_Reduction_MTF</strong> riduce le stelle.</li></ul>
+      </section>
+      <section class="guide__section" id="eseguire">
+        <h2>Eseguire lo script</h2>
+<ol class="steps"><li><strong>Apri la finestra</strong><p><strong>Stacking &gt; Esegui Script...</strong> La finestra <strong>Script</strong> mostra a sinistra gli <strong>Script Disponibili</strong> e a destra l’<strong>Anteprima Script</strong> con il testo dello script selezionato.</p></li><li><strong>Avvia</strong><p>seleziona lo script e premi <strong>Esegui Script</strong>, oppure fai doppio clic sul suo nome: lo script si apre nello Script Runner.</p></li><li><strong>Controlla e lancia</strong><p>lo Script Runner mostra il testo che verrà eseguito, modifiche comprese, e segnala le cartelle che mancano. L’uscita e il pannello Console mostrano ogni passo.</p></li></ol>
+<p>Gli stessi script sono anche nel pannello Script sul lato destro della finestra principale.</p>
+      </section>
+      <section class="guide__section" id="risultato">
+        <h2>Dove finiscono i file</h2>
+<ul class="list"><li><strong>masters</strong>: i master di bias, dark e flat;</li><li><strong>process</strong>: i frame convertiti, calibrati (pp_) e registrati (r_pp_);</li><li><strong>result.fit</strong>: l’immagine finale, nella cartella di lavoro. Lo script per i mosaici Seestar dà al file un nome con soggetto, numero di pose, esposizione, temperatura e data.</li></ul>
+<p>Il risultato è un’immagine lineare a 32 bit: continua con la guida “Stretch e colore”.</p>
+      </section>
+      <section class="guide__section" id="mosaici">
+        <h2>I mosaici</h2>
+<p>Gli script per i mosaici calibrano i pannelli, collocano ognuno sul cielo con il plate solving e sfumano i bordi dove si sovrappongono. Per questo i light devono avere nell’intestazione le coordinate approssimative, la lunghezza focale e la dimensione dei pixel, come salvano di solito i programmi di acquisizione.</p>
+      </section>
+        <p><a href="index.html">Torna alla Documentazione <span aria-hidden="true">→</span></a></p>
+      </article>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <div>
+      <p class="site-footer__name"><img class="site-footer__logo" src="../../assets/img/logo.svg" alt="" width="736" height="701"><span class="brand">Astro<span class="brand__accent">T</span></span></p>
+      <p class="site-footer__tagline">Elaborazione astrofotografica gratuita e open source.</p>
+    </div>
+    <div class="site-footer__links">
+      <nav aria-label="Collegamenti footer"><ul><li><a href="../../index.html">Home</a></li><li><a href="../funzionalita/index.html">Funzionalità</a></li><li><a href="../documentazione/index.html">Documentazione</a></li><li><a href="../faq/index.html">FAQ</a></li><li><a href="../download/index.html">Download</a></li><li><a href="https://github.com/Ft2801/AstroT">GitHub</a></li><li><a href="mailto:fabiot2801@gmail.com">Email</a></li></ul></nav>
+      <p class="site-footer__copy">Copyright © <span data-current-year>2026</span> Fabio Tempera</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

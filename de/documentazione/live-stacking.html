@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AstroT · Live-Stacking — Stapeln während der Aufnahme</title>
+<meta name="description" content="Das Live-Stacking von AstroT stapelt die Aufnahmen, während die Kamera sie macht: überwachter Ordner, Master, Qualitätsgrenzen, Gewichte und die Filter einer Monokamera.">
+<meta name="keywords" content="Astrofotografie Software, Astrofotografie kostenlos, Bearbeitung astronomischer Bilder, astronomische Bildbearbeitung, deep sky processing, Bildbearbeitungssoftware, AstroT, kostenlose Software, Open Source, Windows macOS Linux, Stacking Software, Stacking, Bildausrichtung, Flat Dark Bias Kalibrierung, Sternregistrierung, Drizzle, Ausreißerfilter, SER, AVI, Rauschen reduzieren">
+<meta name="author" content="Fabio Tempera">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#0d0d0d">
+<meta name="color-scheme" content="dark">
+<meta name="format-detection" content="telephone=no">
+<meta name="application-name" content="AstroT">
+<meta name="apple-mobile-web-app-title" content="AstroT">
+<link rel="canonical" href="https://ft2801.github.io/AstroT-website/de/documentazione/live-stacking.html">
+<link rel="alternate" hreflang="it" href="https://ft2801.github.io/AstroT-website/it/documentazione/live-stacking.html">
+<link rel="alternate" hreflang="en" href="https://ft2801.github.io/AstroT-website/en/documentazione/live-stacking.html">
+<link rel="alternate" hreflang="es" href="https://ft2801.github.io/AstroT-website/es/documentazione/live-stacking.html">
+<link rel="alternate" hreflang="fr" href="https://ft2801.github.io/AstroT-website/fr/documentazione/live-stacking.html">
+<link rel="alternate" hreflang="de" href="https://ft2801.github.io/AstroT-website/de/documentazione/live-stacking.html">
+<link rel="alternate" hreflang="x-default" href="https://ft2801.github.io/AstroT-website/it/documentazione/live-stacking.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AstroT">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://ft2801.github.io/AstroT-website/de/documentazione/live-stacking.html">
+<meta property="og:title" content="AstroT · Live-Stacking — Stapeln während der Aufnahme">
+<meta property="og:description" content="Das Live-Stacking von AstroT stapelt die Aufnahmen, während die Kamera sie macht: überwachter Ordner, Master, Qualitätsgrenzen, Gewichte und die Filter einer Monokamera.">
+<meta property="og:image" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta property="og:image:secure_url" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AstroT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AstroT · Live-Stacking — Stapeln während der Aufnahme">
+<meta name="twitter:description" content="Das Live-Stacking von AstroT stapelt die Aufnahmen, während die Kamera sie macht: überwachter Ordner, Master, Qualitätsgrenzen, Gewichte und die Filter einer Monokamera.">
+<meta name="twitter:image" content="https://ft2801.github.io/AstroT-website/assets/img/og-home.webp">
+<meta name="twitter:image:alt" content="AstroT">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../../favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<link rel="manifest" href="../../site.webmanifest">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://ft2801.github.io/AstroT-website/#website","url":"https://ft2801.github.io/AstroT-website/","name":"AstroT","inLanguage":"de","publisher":{"@id":"https://ft2801.github.io/AstroT-website/#person"}},{"@type":"WebPage","@id":"https://ft2801.github.io/AstroT-website/de/documentazione/live-stacking.html#webpage","url":"https://ft2801.github.io/AstroT-website/de/documentazione/live-stacking.html","name":"AstroT · Live-Stacking — Stapeln während der Aufnahme","description":"Das Live-Stacking von AstroT stapelt die Aufnahmen, während die Kamera sie macht: überwachter Ordner, Master, Qualitätsgrenzen, Gewichte und die Filter einer Monokamera.","inLanguage":"de","isPartOf":{"@id":"https://ft2801.github.io/AstroT-website/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://ft2801.github.io/AstroT-website/de/home/index.html"},{"@type":"ListItem","position":2,"name":"Dokumentation","item":"https://ft2801.github.io/AstroT-website/de/documentazione/index.html"},{"@type":"ListItem","position":3,"name":"Live-Stacking","item":"https://ft2801.github.io/AstroT-website/de/documentazione/live-stacking.html"}]},{"@type":"TechArticle","headline":"Live-Stacking","description":"Das Live-Stacking von AstroT stapelt die Aufnahmen, während die Kamera sie macht: überwachter Ordner, Master, Qualitätsgrenzen, Gewichte und die Filter einer Monokamera.","inLanguage":"de","dateModified":"2026-12-19","author":{"@type":"Person","name":"Fabio Tempera"},"publisher":{"@type":"Organization","name":"AstroT","logo":{"@type":"ImageObject","url":"https://ft2801.github.io/AstroT-website/assets/img/logo.svg"}},"mainEntityOfPage":"https://ft2801.github.io/AstroT-website/de/documentazione/live-stacking.html"}]}</script>
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preload" href="../../assets/fonts/space-grotesk-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="../../assets/fonts/space-grotesk-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/basecoat.min.css">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<script src="../../assets/js/lenis.min.js" defer></script>
+<script src="../../assets/js/main.js" defer></script>
+</head>
+<body class="page-guida live-stacking">
+<div class="preloader" id="preloader" role="status">
+  <span class="visually-hidden">Caricamento</span>
+  <span class="spinner" aria-hidden="true"></span>
+</div>
+<header class="site-header">
+  <nav class="navbar" aria-label="Navigation">
+    <div class="wrap navbar__inner">
+      <a class="brand" href="../home/index.html">Astro<span class="brand__accent">T</span></a>
+      <ul class="navlinks"><li><a href="../home/index.html">Startseite</a></li><li><a href="../funzionalita/index.html">Funktionen</a></li><li><a href="index.html" aria-current="page">Dokumentation</a></li><li><a href="../faq/index.html">FAQ</a></li></ul>
+      <div class="nav-actions">
+        <div class="lang" data-language>
+          <button class="lang__toggle" type="button" aria-expanded="false" aria-controls="lang-menu" aria-label="Aktuelle Sprache: Deutsch">
+            <span aria-hidden="true">DE</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <ul class="lang__menu" id="lang-menu"><li><a href="../../it/documentazione/live-stacking.html" lang="it" hreflang="it"><span>Italiano</span><span class="lang__code" aria-hidden="true">IT</span></a></li><li><a href="../../en/documentazione/live-stacking.html" lang="en" hreflang="en"><span>English</span><span class="lang__code" aria-hidden="true">EN</span></a></li><li><a href="../../es/documentazione/live-stacking.html" lang="es" hreflang="es"><span>Español</span><span class="lang__code" aria-hidden="true">ES</span></a></li><li><a href="../../fr/documentazione/live-stacking.html" lang="fr" hreflang="fr"><span>Français</span><span class="lang__code" aria-hidden="true">FR</span></a></li><li><a href="live-stacking.html" lang="de" hreflang="de" aria-current="true"><span>Deutsch</span><span class="lang__code" aria-hidden="true">DE</span></a></li></ul>
+        </div>
+        <a class="btn btn--primary nav-download" href="../download/index.html">Download</a>
+        <button class="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false"
+          aria-label="Menü öffnen" data-label-open="Menü öffnen" data-label-close="Menü schließen">
+          <svg class="icon menu-toggle__open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h16"/><path d="M4 6h16"/><path d="M4 18h16"/></svg>
+          <svg class="icon menu-toggle__close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+</header>
+<div class="menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Navigationsmenü">
+  <nav class="menu__nav" aria-label="Seiten der Website"><a class="menu__link" href="../home/index.html">Startseite</a><a class="menu__link" href="../funzionalita/index.html">Funktionen</a><a class="menu__link" href="index.html" aria-current="page">Dokumentation</a><a class="menu__link" href="../faq/index.html">FAQ</a></nav>
+</div>
+<main class="page" id="contenuto">
+  <div class="wrap">
+    <header class="page-head">
+      <p class="eyebrow">AstroT / Dokumentation / Live-Stacking</p>
+      <h1>Live-Stacking</h1>
+      <p class="lead">Das Live-Stacking verfolgt den Ordner, in dem das Aufnahmeprogramm die Aufnahmen speichert: Jede neue Aufnahme wird kalibriert, an der ersten ausgerichtet und zum Stapel hinzugefügt, der während der Nacht auf dem Bildschirm wächst.</p>
+      <a class="back-link" href="index.html">← Zurück zur Dokumentation</a>
+    </header>
+    <div class="guide">
+      <nav class="guide__index" aria-label="Inhalt der Anleitung">
+        <h2>In dieser Anleitung</h2>
+        <ol><li><a href="#aprire">Das Fenster öffnen</a></li><li><a href="#cartella">Ordner und Kalibrierung</a></li><li><a href="#qualita">Bildqualität</a></li><li><a href="#filtri">Filter einer Monokamera</a></li><li><a href="#sessione">Die Sitzung starten und verfolgen</a></li></ol>
+      </nav>
+      <article class="guide__content">
+      <section class="guide__section" id="aprire">
+        <h2>Das Fenster öffnen</h2>
+<p>Öffne <strong>Stacking &gt; Live-Stacking...</strong> Das Fenster heißt <strong>Live-Stacking</strong>: Links sind die Einstellungen, rechts der Status der Sitzung und das Diagramm der Bilder.</p>
+      </section>
+      <section class="guide__section" id="cartella">
+        <h2>Ordner und Kalibrierung</h2>
+<ul class="list"><li><strong>Überwachter Ordner</strong>: Wähle mit <strong>Durchsuchen...</strong> den Ordner, in den das Aufnahmeprogramm die Aufnahmen schreibt. Eine Aufnahme wird erst gelesen, wenn sie vollständig geschrieben ist.</li><li><strong>Kalibrierung</strong>: <strong>Master-Dark</strong> und <strong>Master-Flat</strong> sind optional; sind sie gesetzt, kalibrieren sie jede Aufnahme vor dem Stacking.</li><li><strong>Registrierung</strong>: <strong>Drehung erlauben (Feldrotation, Meridianflip)</strong> registriert die Aufnahmen auch mit Drehung, für azimutale Montierungen und nach dem Meridian-Flip.</li></ul>
+      </section>
+      <section class="guide__section" id="qualita">
+        <h2>Bildqualität</h2>
+<p>In der Gruppe <strong>Bildqualität</strong> kannst du die schlechtesten Aufnahmen weglassen: durchziehende Wolken, Wind, verlorener Fokus, Nachführfehler.</p>
+<ul class="list"><li><strong>Bilder mit einer FWHM (px) über diesem Wert auslassen</strong>: zu breite Sterne (Standard 8.0).</li><li><strong>Bilder mit einer Rundheit unter diesem Wert auslassen</strong>: verzogene Sterne (Standard 0.60; 1 ist ein perfekter Kreis).</li><li><strong>Bilder mit weniger Sternen als diesem Wert auslassen</strong>: Wolken oder Tau (Standard 20).</li><li><strong>Bilder nach der Schärfe ihrer Sterne gewichten</strong>: Eine Aufnahme mit doppelt so breiten Sternen zählt ein Viertel.</li></ul>
+<p>Die Grenzen sind standardmäßig aus. Das erste Bild ist die Referenz und wird immer behalten.</p>
+      </section>
+      <section class="guide__section" id="filtri">
+        <h2>Filter einer Monokamera</h2>
+<p>Mit <strong>Ein Stack pro Filter (Monokamera), in Farbe angezeigt</strong> kommt jede Aufnahme in den Stapel ihres Filters, gelesen aus dem Schlüsselwort FILTER im Header. Jeder Stapel ist am ersten Bild ausgerichtet, und die Stapel werden gemeinsam in Farbe gezeigt.</p>
+<ul class="list"><li><strong>Palette</strong> Natürlich (aus den vorhandenen Filtern) nutzt L, R, G, B, Ha, OIII und SII so, wie sie sind;</li><li>SHO (Hubble) legt SII in Rot, Ha in Grün und OIII in Blau;</li><li>HOO legt Ha in Rot und OIII in Grün und Blau.</li></ul>
+      </section>
+      <section class="guide__section" id="sessione">
+        <h2>Die Sitzung starten und verfolgen</h2>
+<ol class="steps"><li><strong>Starten</strong><p>klicke auf <strong>Start</strong>. Der Stapel öffnet sich in einem Bildfenster und wird mit jeder Aufnahme aktualisiert.</p></li><li><strong>Status verfolgen</strong><p>die Gruppe <strong>Status</strong> zeigt die integrierten Bilder, die verworfenen und das Protokoll der Sitzung.</p></li><li><strong>Aufnahmen prüfen</strong><p>in der Gruppe <strong>Einzelbild</strong> zeigt das Diagramm die in <strong>Messwert</strong> gewählte Messgröße (FWHM, Rundheit, Sterne, Hintergrund oder Gewicht) jeder Aufnahme; weggelassene sind rot, und ein Klick auf einen Punkt zeigt seine Werte. Die Messwerte erscheinen ab dem zweiten Bild.</p></li><li><strong>Speichern</strong><p><strong>Stack speichern...</strong> speichert den Stapel jederzeit; Stopp beendet die Sitzung.</p></li></ol>
+      </section>
+        <p><a href="index.html">Zurück zur Dokumentation <span aria-hidden="true">→</span></a></p>
+      </article>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <div>
+      <p class="site-footer__name"><img class="site-footer__logo" src="../../assets/img/logo.svg" alt="" width="736" height="701"><span class="brand">Astro<span class="brand__accent">T</span></span></p>
+      <p class="site-footer__tagline">Kostenlose Open-Source-Bearbeitung für die Astrofotografie.</p>
+    </div>
+    <div class="site-footer__links">
+      <nav aria-label="Links im Seitenfuß"><ul><li><a href="../home/index.html">Startseite</a></li><li><a href="../funzionalita/index.html">Funktionen</a></li><li><a href="index.html">Dokumentation</a></li><li><a href="../faq/index.html">FAQ</a></li><li><a href="../download/index.html">Download</a></li><li><a href="https://github.com/Ft2801/AstroT">GitHub</a></li><li><a href="mailto:fabiot2801@gmail.com">Email</a></li></ul></nav>
+      <p class="site-footer__copy">Copyright © <span data-current-year>2026</span> Fabio Tempera</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
