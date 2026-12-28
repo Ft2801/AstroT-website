@@ -1,7 +1,7 @@
 {
   "name": "AstroT",
   "short_name": "AstroT",
-  "description": "AstroT è una suite gratuita e open source per elaborare immagini astronomiche.",
+  "description": "AstroT è un software astronomico gratuito e open source per l’astrofotografia.",
   "lang": "it",
   "start_url": "./",
   "scope": "./",
