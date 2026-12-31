@@ -1434,6 +1434,15 @@ code {
     overflow: visible;
   }
 
+  .release h1 {
+    font-size: clamp(2.1rem, 11vw, 2.7rem);
+    white-space: nowrap;
+  }
+
+  .release h1 br {
+    display: none;
+  }
+
   .release__grid {
     grid-template-columns: minmax(0, 1fr);
     gap: 32px;
